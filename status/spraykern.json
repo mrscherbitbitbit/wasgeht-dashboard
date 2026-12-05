@@ -2,51 +2,46 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T19:51:00+01:00",
+ "aktualisiert": "2026-12-05T20:30:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-05T20:40:00+01:00",
+ "bis": "2026-12-06T08:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.310 (0.311 bereit)"
+  "0.311 auf der Brille"
  ],
- "wecker": "Bau 0.311 starten",
- "wecker_zeit": "2026-12-05T20:10:00+01:00",
- "jetzt": "Letztes Feld der alten Stufe 2 läuft. Danach Bau 0.311 (Testbilder in echter Größe) und neuer sauberer Durchgang.",
+ "wecker": "Erste Felder 0.311 prüfen",
+ "wecker_zeit": "2026-12-05T20:45:00+01:00",
+ "jetzt": "Neuer Durchgang auf 0.311: echte Bildgrößen, 8 Sprüher je Feld, Innenring zuerst. Plan „Innenring only“ wartet auf Martin.",
  "schritte": [
   [
-   "Stufe 1 leer (0.310): 63 grün, 1 gelb, 0 rot",
+   "Sprüh-Fix bestätigt: 72 B/s bis Feld G2 (vorher 24)",
    "fertig",
-   "17:40"
+   "20:05"
   ],
   [
-   "Mitte klein: 8 Sprüher 72 B/s",
+   "0.311 auf der Brille (Testbilder echte Größe)",
    "fertig",
-   "18:00"
+   "20:26"
   ],
   [
-   "Graffiti-Größen von Martin, 28 Bilder neu „freigelegt“",
-   "fertig",
-   "19:48"
-  ],
-  [
-   "Stufe 2 Teil 1 (alte Bilder) zu Ende",
+   "Oceanwide 8 Sprüher",
    "laeuft",
-   "bis ~20:10"
+   "ab 20:30"
   ],
   [
-   "Bau 0.311 – echte Größen, Pausen, Anordnung",
+   "Neuer Durchgang: 64 Felder, Innenring zuerst (~11 h)",
    "wartet",
-   "~20:10"
+   "ab ~20:45"
   ],
   [
-   "Neuer Durchgang: 64 Felder, 8 Sprüher, echte Bilder (~11 h)",
-   "wartet",
-   "ab ~20:40"
+   "Plan „Innenring only“ (0.312)",
+   "nutzer",
+   "20:14"
   ],
   [
    "Stadt maximal + Dauer + Neustart",
    "wartet",
-   "danach"
+   "morgen früh"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
