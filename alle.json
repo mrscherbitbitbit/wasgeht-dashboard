@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T10:17:53+00:00",
+ "gebaut": "2026-12-05T10:34:27+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -365,30 +365,30 @@
    "chat": "Zone 0511 – Malstand & Malwerkstatt",
    "projekt": "Zone 0511",
    "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
-   "aktualisiert": "2026-12-05T10:38:00+01:00",
+   "aktualisiert": "2026-12-05T11:35:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Gemini-Bilder",
-    "22/72"
+    "27/72"
    ],
-   "wecker": "Sa 05.12., 21:12",
-   "wecker_zeit": "2026-12-05T21:12:00+01:00",
-   "jetzt": "Gemini malt in Wellen weiter. Karte liegt jetzt in GTA 0511 (gta0511.pages.dev/zone0511/).",
+   "wecker": "Sa 12:30",
+   "wecker_zeit": "2026-12-05T12:30:00+01:00",
+   "jetzt": "Gemini wartet aufs Stundenlimit und malt dann weiter. Zwischenstand liegt als kreislauf_gemini.html im Spiel-Ordner.",
    "schritte": [
     [
-     "Karte in GTA 0511 abgelegt (0.4.50a)",
+     "Zombies in GTA 0511 abgelegt (0.4.50b)",
      "fertig",
-     "10:37"
+     "11:10"
     ],
     [
-     "Gemini-Nachbau: 22 von 72",
+     "Gemini-Zwischenstand (27 Bilder) auf den PC",
+     "fertig",
+     "11:33"
+    ],
+    [
+     "Gemini-Nachbau: restliche 45 Bilder",
      "laeuft",
-     "bis ~14:00"
-    ],
-    [
-     "Gemini-Fassung kreislauf_gemini.html auf den PC",
-     "wartet",
-     "danach"
+     "bis ~15:00"
     ],
     [
      "Sounds aussuchen",
@@ -403,7 +403,7 @@
    ],
    "ziel": "Karte, Nacht und Laufzyklen fertig malen",
    "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
-   "bis": "2026-12-05T14:00:00+01:00",
+   "bis": "2026-12-05T15:00:00+01:00",
    "datei": "zone-0511.json"
   }
  ]
