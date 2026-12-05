@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T10:41:53+00:00",
+ "gebaut": "2026-12-05T10:55:51+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -310,39 +310,34 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-05T10:54:00+01:00",
+   "aktualisiert": "2026-12-05T11:56:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-05T14:30:00+01:00",
+   "bis": "2026-12-05T15:10:00+01:00",
    "kennzahl": [
     "Version",
-    "0.309 · CJ 63/64 grün"
+    "0.309 · CJ-Felder 3/64"
    ],
-   "wecker": "Schwarm-Test prüfen",
-   "wecker_zeit": "2026-12-05T11:14:00+01:00",
-   "jetzt": "Testkette läuft: Schwarm (8 Sprüher), dann jedes CJ-Feld A1–H8 einzeln.",
+   "wecker": "Brille frei melden",
+   "wecker_zeit": "2026-12-05T14:50:00+01:00",
+   "jetzt": "CJ-Felder Reihe 1–2 laufen (~14 min je Feld). Danach 60 min Brillen-Pause für Martin (ab ~15:05), dann weiter.",
    "schritte": [
     [
-     "0.309 gebaut + aufgespielt",
+     "Schwarm-Test: EW2 99 %, EW3 100 % angekommen",
      "fertig",
-     "10:36"
+     "11:04"
     ],
     [
-     "CJ-Karte 0.309: 63 grün, 1 gelb",
-     "fertig",
-     "10:48"
-    ],
-    [
-     "Dashboard aktualisiert",
-     "fertig",
-     "10:52"
-    ],
-    [
-     "Schwarm-Test 8 Sprüher",
+     "CJ-Felder Reihe 1–2",
      "laeuft",
-     "10:49"
+     "11:04"
     ],
     [
-     "Felder A1–H8 (4 Teile)",
+     "Brillen-Pause Martin (60 min)",
+     "nutzer",
+     "~15:05"
+    ],
+    [
+     "Oceanwide-Nachtest + Reihe 3–8",
      "wartet",
      ""
     ],
