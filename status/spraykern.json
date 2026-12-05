@@ -2,16 +2,16 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T04:29:00+01:00",
+ "aktualisiert": "2026-12-05T04:57:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-05T04:58:00+01:00",
+ "bis": "2026-12-05T05:45:00+01:00",
  "kennzahl": [
   "Auf der Brille",
-  "0.307 (0.308 im Bau)"
+  "0.308"
  ],
- "wecker": "04:45 (Bau prüfen)",
- "wecker_zeit": "2026-12-05T04:45:00+01:00",
- "jetzt": "0.308 wird gebaut: Renderskala im CJ höchstens 1,0, Nebel reagiert doppelt so schnell.",
+ "wecker": "05:10 (Karte prüfen)",
+ "wecker_zeit": "2026-12-05T05:10:00+01:00",
+ "jetzt": "0.308 drauf (14,4 min Bau). Karte 64 CJ-Felder läuft, danach Neustart 1:1 + Backjump.",
  "schritte": [
   [
    "8 Sprüher in allen Orten: Stationen 71,6–72 B/s, Cité 52,9",
@@ -24,14 +24,14 @@
    "04:26"
   ],
   [
-   "0.308 bauen (Renderskala-Grenze im CJ)",
-   "laeuft",
-   "bis ~04:58"
+   "0.308 gebaut (14,4 min) und aufgespielt",
+   "fertig",
+   "04:51"
   ],
   [
-   "Karte 64 Felder auf 0.308",
-   "wartet",
-   "~05:12"
+   "Karte 64 Felder auf 0.308, dann Neustart 1:1",
+   "laeuft",
+   "bis ~05:45"
   ],
   [
    "Neustart 1:1, CJ ganz bemalt, jeder Ort ganz bemalt",
