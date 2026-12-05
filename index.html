@@ -51,7 +51,7 @@ button:hover{border-color:var(--leise)}
   <button type="button" data-f="" aria-pressed="true">Alle</button>
   <button type="button" data-f="laeuft" aria-pressed="false">Läuft</button>
   <button type="button" data-f="wartet_auf_dich" aria-pressed="false">Wartet auf dich</button>
-  <button type="button" data-f="alt" aria-pressed="false">Veraltet</button>
+  <button type="button" data-f="alt" aria-pressed="false">Hängt vielleicht</button>
 </div>
 <section class="raster" id="raster" aria-live="polite"></section>
 </main>
@@ -59,14 +59,14 @@ button:hover{border-color:var(--leise)}
 const ZUSTAND = { laeuft: 'läuft', wartet_auf_dich: 'wartet auf dich', pause: 'Pause', fertig: 'fertig' };
 const SYMBOL = { fertig: 'ti-check', laeuft: 'ti-player-play', wartet: 'ti-clock', nutzer: 'ti-user' };
 const RANG = { laeuft: 0, wartet_auf_dich: 1, pause: 2, fertig: 3 };
-const ALT_MIN = 30;
+const ALT_MIN = 90, PUFFER_MIN = 20;
 const REPO = 'mrscherbitbitbit/wasgeht-dashboard', QUELLE = 'https://api.github.com/repos/' + REPO + '/contents/alle.json';
 let daten = [], filter = '';
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const alter = (iso) => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return isNaN(m) ? null : m; };
 const alterText = (m) => m == null ? '?' : m < 1 ? 'gerade eben' : m < 60 ? 'vor ' + m + ' min' : m < 1440 ? 'vor ' + Math.round(m / 60) + ' h' : 'vor ' + Math.round(m / 1440) + ' Tagen';
 const uhr = (d) => d.toLocaleString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
-const istAlt = (s) => s.zustand === 'laeuft' && (alter(s.aktualisiert) ?? 0) > ALT_MIN;
+const istAlt = (s) => { if (s.zustand !== 'laeuft') return false; const b = s.bis ? alter(s.bis) : null; return b != null ? b > PUFFER_MIN : (alter(s.aktualisiert) ?? 0) > ALT_MIN; };
 
 async function laden() {
   const knopf = document.getElementById('neu'); knopf.disabled = true;
@@ -89,7 +89,7 @@ function zeichnen() {
   const wecker = daten.map((s) => s.wecker_zeit && new Date(s.wecker_zeit)).filter((d) => d && d > Date.now()).sort((a, b) => a - b)[0];
   const kachel = (name, wert) => { const k = el('div', 'zahl'); k.append(el('div', 'n', name), el('div', 'w', wert)); return k; };
   lage.replaceChildren(kachel('Chats', String(daten.length)), kachel('Läuft gerade', String(n('laeuft'))), kachel('Wartet auf dich', String(n('wartet_auf_dich'))),
-    kachel('Veraltet (> ' + ALT_MIN + ' min)', String(alt)), kachel('Nächster Wecker', wecker ? uhr(wecker) : '—'));
+    kachel('Hängt vielleicht', String(alt)), kachel('Nächster Wecker', wecker ? uhr(wecker) : '—'));
   const liste = daten.filter((s) => !filter || (filter === 'alt' ? istAlt(s) : s.zustand === filter && !istAlt(s)))
     .sort((a, b) => (istAlt(b) - istAlt(a)) || ((RANG[a.zustand] ?? 9) - (RANG[b.zustand] ?? 9)) || (new Date(b.aktualisiert) - new Date(a.aktualisiert)));
   const raster = document.getElementById('raster');

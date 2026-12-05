@@ -30,3 +30,9 @@ Zeiten immer aus dem Uhr-Werkzeug (Europe/Berlin), nie erfunden. `wecker_zeit` n
 
 ## Cloudflare Pages
 Projekt `wasgeht-dashboard`, Git-verbunden, Framework „None“, kein Build-Befehl, Ausgabe `/`, Build-Beobachtung nur `index.html`.
+
+## Wann ein Chat meldet (Token sparen)
+Keine Statuskarte in jeder Antwort. Ein Chat schreibt seine Datei nur an Wendepunkten:
+lange Arbeit beginnt (mit `bis` = erwartetes Ende, ISO), Arbeit fertig, wartet auf Martin, Wecker gestellt.
+Der Knopf „Aktualisieren“ holt den zuletzt gemeldeten Stand – er kann keinen Chat wecken.
+„hängt?“ erscheint bei `laeuft`, wenn `bis` mehr als 20 min vorbei ist (ohne `bis`: nach 90 min ohne Meldung).
