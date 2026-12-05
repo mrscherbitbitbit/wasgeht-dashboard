@@ -1,0 +1,59 @@
+{
+ "gebaut": "2026-12-05T01:13:58+00:00",
+ "chats": [
+  {
+   "chat": "Junky Island – Regie",
+   "projekt": "Junky Island",
+   "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
+   "aktualisiert": "2026-12-05T02:12:00+01:00",
+   "zustand": "wartet_auf_dich",
+   "kennzahl": [
+    "Junky-Version",
+    "0.4.50"
+   ],
+   "wecker": "Fr 11.12., 20:40",
+   "wecker_zeit": "2026-12-11T20:40:00+01:00",
+   "jetzt": "Nichts läuft – wartet auf dich (anspielen, vier Fragen).",
+   "schritte": [
+    [
+     "Professor-Coups + Maya (0.4.49)",
+     "fertig",
+     "03.12."
+    ],
+    [
+     "Bines Taxi in Akt 4 (0.4.50)",
+     "fertig",
+     "04.12."
+    ],
+    [
+     "Fortschritts-Dashboard",
+     "fertig",
+     "05.12."
+    ],
+    [
+     "Anspielen: Professor, Maya, Taxi",
+     "nutzer",
+     "wartet auf dich"
+    ],
+    [
+     "Fragen: Carl, Maya in Akt 2, Mayas Farbe, Spielform Akt 6",
+     "nutzer",
+     "wartet auf deine Antwort"
+    ],
+    [
+     "3 Bilder malen + einbauen (2 Karten, Chromdose)",
+     "wartet",
+     "Fr 11.12., 20:40"
+    ],
+    [
+     "Danach: Figurenrunde, Krümel, Gerüst Akt 6",
+     "wartet",
+     "offen"
+    ]
+   ],
+   "ziel": "Ziel: Akt 6 (Coup im Ihme-Zentrum)",
+   "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc",
+   "datei": "junky-island.json"
+  }
+ ]
+}

@@ -4,8 +4,9 @@ Live: https://wasgeht-dashboard.pages.dev · Martin (05.12.2026, 02:07): „vers
 
 ## So funktioniert es
 - Jeder Chat, der den Skill **regiestatus** nutzt, legt seine Karte zusätzlich als `status/<chat-kürzel>.json` hier ab und pusht direkt auf `main` (nur die eigene Datei anfassen; vorher `git pull --rebase`).
-- Cloudflare Pages baut bei jedem Push neu (`python3 bauen.py`, Ausgabe `site`) – etwa eine Minute später ist der Stand online.
-- Der Knopf „Aktualisieren“ lädt den neuesten Stand nach; die Seite lädt außerdem alle 2 Minuten von selbst.
+- Eine GitHub-Action fasst bei jedem Push alle Dateien zu `alle.json` zusammen (`bauen.py`, etwa 20 Sekunden). Die Seite lädt `alle.json` direkt über die GitHub-API – Cloudflare muss dafür nicht neu bauen (Build-Beobachtung nur `index.html`).
+- Das Repo ist öffentlich (Martin 05.12., 02:20), weil die Seite ohnehin öffentlich ist. Keine Geheimnisse, keine Schlüssel, keine Spoiler in die Statusdateien schreiben.
+- Der Knopf „Aktualisieren“ lädt den neuesten Stand nach; die Seite lädt außerdem alle 3 Minuten von selbst.
 - Rote Karte „hängt?“: Der Chat sagt „läuft“, hat sich aber seit über 30 Minuten nicht gemeldet.
 
 ## Format `status/<kürzel>.json`
@@ -27,5 +28,5 @@ Live: https://wasgeht-dashboard.pages.dev · Martin (05.12.2026, 02:07): „vers
 ```
 Zeiten immer aus dem Uhr-Werkzeug (Europe/Berlin), nie erfunden. `wecker_zeit` nur, wenn wirklich ein Wecker gestellt ist, sonst weglassen und `"wecker": "kein Wecker"`.
 
-## Neu bauen lokal
-`python3 bauen.py` → `site/`
+## Cloudflare Pages
+Projekt `wasgeht-dashboard`, Git-verbunden, Framework „None“, kein Build-Befehl, Ausgabe `/`, Build-Beobachtung nur `index.html`.

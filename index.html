@@ -60,6 +60,7 @@ const ZUSTAND = { laeuft: 'läuft', wartet_auf_dich: 'wartet auf dich', pause: '
 const SYMBOL = { fertig: 'ti-check', laeuft: 'ti-player-play', wartet: 'ti-clock', nutzer: 'ti-user' };
 const RANG = { laeuft: 0, wartet_auf_dich: 1, pause: 2, fertig: 3 };
 const ALT_MIN = 30;
+const REPO = 'mrscherbitbitbit/wasgeht-dashboard', QUELLE = 'https://api.github.com/repos/' + REPO + '/contents/alle.json';
 let daten = [], filter = '';
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const alter = (iso) => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return isNaN(m) ? null : m; };
@@ -70,10 +71,11 @@ const istAlt = (s) => s.zustand === 'laeuft' && (alter(s.aktualisiert) ?? 0) > A
 async function laden() {
   const knopf = document.getElementById('neu'); knopf.disabled = true;
   try {
-    const r = await fetch('alle.json?t=' + Date.now(), { cache: 'no-store' });
+    let r = await fetch(QUELLE + '?ref=main&t=' + Date.now(), { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } });
+    if (!r.ok) r = await fetch('https://raw.githubusercontent.com/' + REPO + '/main/alle.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
     const j = await r.json(); daten = Array.isArray(j) ? j : (j.chats || []);
-    document.getElementById('geladen').textContent = 'geladen ' + new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + (j.gebaut ? ' · Stand der Seite ' + uhr(new Date(j.gebaut)) : '');
+    document.getElementById('geladen').textContent = 'geladen ' + new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + (j.gebaut ? ' · zusammengefasst ' + uhr(new Date(j.gebaut)) : '');
     zeichnen();
   } catch (e) {
     document.getElementById('raster').replaceChildren(el('div', 'fehler', 'Konnte die Daten nicht laden (' + e.message + '). Gleich noch mal auf „Aktualisieren“ tippen.'));
@@ -119,7 +121,7 @@ document.getElementById('neu').addEventListener('click', laden);
 for (const b of document.querySelectorAll('#filter button')) b.addEventListener('click', () => {
   for (const x of document.querySelectorAll('#filter button')) x.setAttribute('aria-pressed', String(x === b)); filter = b.dataset.f; zeichnen();
 });
-laden(); setInterval(laden, 120000); setInterval(zeichnen, 60000);
+laden(); setInterval(laden, 180000); setInterval(zeichnen, 60000);
 </script>
 </body>
 </html>

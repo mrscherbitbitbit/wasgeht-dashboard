@@ -1,0 +1,27 @@
+# Fasst die Statusdateien der Chats zu alle.json zusammen (die Seite lädt alle.json direkt über die GitHub-API).
+name: Status zusammenfassen
+on:
+  push:
+    branches: [main]
+    paths: ['status/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zusammenfassen
+  cancel-in-progress: false
+jobs:
+  zusammenfassen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 bauen.py
+      - name: alle.json hochladen
+        run: |
+          git config user.name "wasgeht-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add alle.json
+          git diff --cached --quiet && exit 0
+          git commit -m "alle.json aktualisiert"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin main && exit 0; sleep 3; done
+          exit 1
