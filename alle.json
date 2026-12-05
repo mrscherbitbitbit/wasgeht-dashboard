@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T01:22:31+00:00",
+ "gebaut": "2026-12-05T01:28:47+00:00",
  "chats": [
   {
    "chat": "Junky Island – Regie",
@@ -59,6 +59,61 @@
    "ziel": "Ziel: Akt 6 (Coup im Ihme-Zentrum)",
    "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc",
    "datei": "junky-island.json"
+  },
+  {
+   "chat": "SprayKern – Regie",
+   "projekt": "SprayKern",
+   "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
+   "aktualisiert": "2026-12-05T02:28:00+01:00",
+   "zustand": "laeuft",
+   "bis": "2026-12-05T03:15:00+01:00",
+   "kennzahl": [
+    "Auf der Brille",
+    "0.306"
+   ],
+   "wecker": "02:45 (Test-Kontrolle)",
+   "wecker_zeit": "2026-12-05T02:45:00+01:00",
+   "jetzt": "Testlauf t_schwarm306 (8 Sprüher in allen 10 Orten) läuft seit 01:59, danach Messung CJ-Innenstadt.",
+   "schritte": [
+    [
+     "0.306 Grundnetz: CJ-Rückblick 301.000 statt 627.000 Dreiecke, 71,8 B/s",
+     "fertig",
+     "01:39"
+    ],
+    [
+     "Karte 64 CJ-Felder: 48 grün, 8 gelb, 8 rot (52–58 B/s am Innenring)",
+     "fertig",
+     "01:52"
+    ],
+    [
+     "8 Sprüher in allen Orten, Fotos Grundnetz an/aus",
+     "laeuft",
+     "bis ~03:00"
+    ],
+    [
+     "Innenstadt messen (Skala, Sichtweite 150/120)",
+     "wartet",
+     "~03:10"
+    ],
+    [
+     "0.307 „CJ-Innenstadt flüssig“ bauen + Karte neu",
+     "wartet",
+     "~04:00"
+    ],
+    [
+     "Neustart 1:1, CJ ganz bemalt, jeder Ort ganz bemalt",
+     "wartet",
+     "bis ~09:00"
+    ],
+    [
+     "Rundreise, Standardtest, Bericht",
+     "wartet",
+     "bis 11:45"
+    ]
+   ],
+   "ziel": "Alpha-Ende 05.12. 12:00",
+   "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+   "datei": "spraykern.json"
   }
  ]
 }
