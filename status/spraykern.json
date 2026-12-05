@@ -2,41 +2,46 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T11:56:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-05T15:10:00+01:00",
+ "aktualisiert": "2026-12-05T16:52:00+01:00",
+ "zustand": "pause",
+ "bis": "",
  "kennzahl": [
   "Version",
-  "0.309 · CJ-Felder 3/64"
+  "0.309 (0.310 bereit)"
  ],
- "wecker": "Brille frei melden",
- "wecker_zeit": "2026-12-05T14:50:00+01:00",
- "jetzt": "CJ-Felder Reihe 1–2 laufen (~14 min je Feld). Danach 60 min Brillen-Pause für Martin (ab ~15:05), dann weiter.",
+ "wecker": "Brille zurück, dann Bau 0.310",
+ "wecker_zeit": "2026-12-05T17:27:00+01:00",
+ "jetzt": "Brillen-Pause für Martin bis 17:25. Danach Bau 0.310 und alle CJ-Tests neu.",
  "schritte": [
   [
-   "Schwarm-Test: EW2 99 %, EW3 100 % angekommen",
+   "CJ-Felder Reihe 1–2 (16 Felder) fertig",
    "fertig",
-   "11:04"
+   "16:25"
   ],
   [
-   "CJ-Felder Reihe 1–2",
+   "Befund: Sprühen wird mit jedem Feld langsamer (72 → 24 B/s), Fix in 0.310",
+   "fertig",
+   "16:45"
+  ],
+  [
+   "Teststand-Dashboard aktualisiert",
+   "fertig",
+   "16:50"
+  ],
+  [
+   "Brillen-Pause für Martin",
    "laeuft",
-   "11:04"
+   "bis 17:25"
   ],
   [
-   "Brillen-Pause Martin (60 min)",
-   "nutzer",
-   "~15:05"
-  ],
-  [
-   "Oceanwide-Nachtest + Reihe 3–8",
+   "Bau 0.310 (Mitte klein + Sprüh-Fix)",
    "wartet",
-   ""
+   "~17:27"
   ],
   [
-   "Vollmalen CJ + Orte",
+   "Alle CJ-Tests neu auf 0.310",
    "wartet",
-   ""
+   "ab ~17:45"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
