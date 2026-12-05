@@ -2,7 +2,7 @@
  "chat": "SprayKern – Zug-Chat",
  "projekt": "SprayKern Züge",
  "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
- "aktualisiert": "2026-12-05T10:09:00+01:00",
+ "aktualisiert": "2026-12-05T10:18:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Fertig",
@@ -33,12 +33,12 @@
    "am Ende"
   ],
   [
-   "Ordnerliste für die Regie",
+   "Cut: Endliste für die Regie",
    "wartet",
-   "danach"
+   "So 12:00"
   ]
  ],
- "ziel": "Ziel: alle 82 Züge als v17 in Zuege_Neu_Max",
+ "ziel": "Cut So 12:00 – Ende der Alpha, Endliste für die Regie",
  "dashboard": "",
  "bis": "2026-12-06T10:00:00+01:00"
 }
