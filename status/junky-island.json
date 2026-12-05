@@ -2,7 +2,7 @@
  "chat": "Junky Island – Regie",
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
- "aktualisiert": "2026-12-05T02:21:00+01:00",
+ "aktualisiert": "2026-12-05T02:24:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Junky-Version",
@@ -24,6 +24,11 @@
   ],
   [
    "Fortschritts-Dashboard",
+   "fertig",
+   "05.12."
+  ],
+  [
+   "Was-geht-Seite live (wasgeht-dashboard.pages.dev)",
    "fertig",
    "05.12."
   ],
