@@ -2,7 +2,7 @@
  "chat": "Monopoly Enschede – Regie",
  "projekt": "Monopoly Enschede",
  "link": "https://claude.ai/code/session_018Ru99Mq7QLmkkN8wWPfAi7",
- "aktualisiert": "2026-12-05T02:29:00+01:00",
+ "aktualisiert": "2026-12-05T09:50:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Neue Bretter",
@@ -10,32 +10,37 @@
  ],
  "wecker": "keiner",
  "wecker_zeit": "",
- "jetzt": "Nichts läuft – wartet auf eure Erinnerungen in der Brett-Werkstatt.",
+ "jetzt": "Brett-Werkstatt ist online (/brettwerkstatt), Georg kann mitmachen.",
  "schritte": [
-  [
-   "Sound-Auswahl eingebaut",
-   "fertig",
-   "04.12."
-  ],
-  [
-   "Brett-Werkstatt (Zocker, IGS)",
-   "fertig",
-   "05.12. 01:43"
-  ],
   [
    "Brett „Wir zwei“ ergänzt",
    "fertig",
    "05.12. 02:01"
   ],
   [
-   "Erinnerungen sammeln, auf „bereit zum Malen“ setzen",
+   "Repo für Georg vorbereitet",
+   "fertig",
+   "05.12. 09:35"
+  ],
+  [
+   "Brett-Werkstatt online unter /brettwerkstatt",
+   "fertig",
+   "05.12. 09:50"
+  ],
+  [
+   "Georg auf GitHub einladen, Team-Code weitergeben",
    "nutzer",
    ""
   ],
   [
-   "Bilder malen mit der Malwerkstatt",
+   "Erinnerungen sammeln, auf „bereit zum Malen“",
+   "nutzer",
+   ""
+  ],
+  [
+   "Bilder malen (Malwerkstatt)",
    "wartet",
-   "ab 21 Uhr nach Startsignal"
+   "ab 21 Uhr"
   ],
   [
    "Spiel: „Brett wählen“ + 2 Kartenstapel",
