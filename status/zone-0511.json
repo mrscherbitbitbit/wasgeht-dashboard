@@ -2,15 +2,15 @@
  "chat": "Zone 0511 – Malstand & Malwerkstatt",
  "projekt": "Zone 0511",
  "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
- "aktualisiert": "2026-12-05T15:41:00+01:00",
+ "aktualisiert": "2026-12-05T17:35:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Gemini-Zusatzbilder",
-  "6/111"
+  "7/111"
  ],
- "wecker": "Sa 17:30 Gemini-Check",
- "wecker_zeit": "2026-12-05T17:30:00+01:00",
- "jetzt": "Gemini malt Zusatzbilder zur Abnahme (6 fertig, Pause wegen Gemini-Limit).",
+ "wecker": "Sa 19:30 Gemini-Check",
+ "wecker_zeit": "2026-12-05T19:30:00+01:00",
+ "jetzt": "Gemini malt Zusatzbilder zur Abnahme (7 fertig). Bremse im Hintergrund-Tab behoben.",
  "schritte": [
   [
    "Zombies in GTA 0511 abgelegt (0.4.50b)",
@@ -50,5 +50,5 @@
  ],
  "ziel": "Karte, Nacht und Laufzyklen fertig malen",
  "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
- "bis": "2026-12-05T17:50:00+01:00"
+ "bis": "2026-12-05T19:50:00+01:00"
 }
