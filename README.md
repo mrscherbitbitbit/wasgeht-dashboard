@@ -16,12 +16,12 @@ Live: https://wasgeht-dashboard.pages.dev · Martin (05.12.2026, 02:07): „vers
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_…",
  "aktualisiert": "2026-12-05T02:12:00+01:00",
- "zustand": "laeuft | wartet_auf_dich | pause | fertig",
+ "zustand": "laeuft | wartet_auf_dich | wartet_auf_chatgpt | pause | fertig",
  "kennzahl": ["Junky-Version", "0.4.50"],
  "wecker": "Fr 11.12., 20:40",
  "wecker_zeit": "2026-12-11T20:40:00+01:00",
  "jetzt": "Ein Satz, was gerade läuft.",
- "schritte": [["Text", "fertig | laeuft | wartet | nutzer", "Zeit"]],
+ "schritte": [["Text", "fertig | laeuft | wartet | nutzer | chatgpt", "Zeit"]],
  "ziel": "Ziel: …",
  "dashboard": "https://… (optional)"
 }
@@ -36,3 +36,5 @@ Keine Statuskarte in jeder Antwort. Ein Chat schreibt seine Datei nur an Wendepu
 lange Arbeit beginnt (mit `bis` = erwartetes Ende, ISO), Arbeit fertig, wartet auf Martin, Wecker gestellt.
 Der Knopf „Aktualisieren“ holt den zuletzt gemeldeten Stand – er kann keinen Chat wecken.
 „hängt?“ erscheint bei `laeuft`, wenn `bis` mehr als 20 min vorbei ist (ohne `bis`: nach 90 min ohne Meldung).
+
+`wartet_auf_chatgpt`: der Chat wartet auf Bilder oder Antworten aus ChatGPT (z. B. Malwerkstatt). Schritt-Art `chatgpt` = dieser Schritt hängt an ChatGPT.
