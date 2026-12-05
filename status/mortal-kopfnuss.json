@@ -1,0 +1,53 @@
+{
+ "chat": "Mortal Kopfnuss – Webversion (MK Neuu)",
+ "projekt": "Mortal Kopfnuss",
+ "link": "https://claude.ai/code/session_018Ru99Lv32wPuwBiDmMHwV1",
+ "aktualisiert": "2026-12-05T02:29:00+01:00",
+ "zustand": "wartet_auf_dich",
+ "kennzahl": [
+  "Gesamt fertig",
+  "88,5 %"
+ ],
+ "wecker": "keiner",
+ "wecker_zeit": "",
+ "jetzt": "Nichts läuft – wartet auf deine Antwort: Was stört an der Grafik am meisten?",
+ "schritte": [
+  [
+   "Galerie-Bilder neu gerendert (167)",
+   "fertig",
+   "05.12. 01:13"
+  ],
+  [
+   "Fortschritts-Dashboard gebaut",
+   "fertig",
+   "05.12. 01:45"
+  ],
+  [
+   "Look-Richtung klären",
+   "nutzer",
+   "jetzt"
+  ],
+  [
+   "Galerie mit neuem Look veröffentlichen",
+   "wartet",
+   "~20 Min."
+  ],
+  [
+   "Leo comichaft neu einfärben (Meshy)",
+   "wartet",
+   "~1 Std."
+  ],
+  [
+   "Yokozunami: Bauchhaut-Segel reparieren",
+   "wartet",
+   "~1 Std."
+  ],
+  [
+   "Später: Yoko-Extras, Nikos Jackenfleck, nächster Promi",
+   "wartet",
+   "offen"
+  ]
+ ],
+ "ziel": "Grafik, die vom Hocker haut",
+ "dashboard": "https://claude.ai/artifact/9eQcaTJAnn46WLAFbVMnFh"
+}
