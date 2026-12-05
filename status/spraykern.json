@@ -2,43 +2,53 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T09:41:00+01:00",
- "zustand": "wartet_auf_dich",
- "bis": "",
+ "aktualisiert": "2026-12-05T10:38:00+01:00",
+ "zustand": "laeuft",
+ "bis": "2026-12-05T11:20:00+01:00",
  "kennzahl": [
   "Auf der Brille",
-  "0.308"
+  "0.309"
  ],
- "wecker": "09:50 (Brille prüfen)",
- "wecker_zeit": "2026-12-05T09:50:00+01:00",
- "jetzt": "PC wieder da, aber die Brille ist nicht verbunden – bitte Quest einschalten/aufwecken (Power-Taste), am Kabel lassen.",
+ "wecker": "10:50 (Karte prüfen)",
+ "wecker_zeit": "2026-12-05T10:50:00+01:00",
+ "jetzt": "0.309 drauf (CJ Bildschärfe fest 0,9). Karte 64 Felder läuft, danach Sprüh-Test EW2/EW3/Oceanwide und jedes CJ-Feld mit 8 Sprühern.",
  "schritte": [
   [
-   "0.308: Karte 57 grün, 7 gelb",
-   "fertig",
-   "05:08"
-  ],
-  [
-   "Neustart 1:1: EW5 700/700, Cité 1065/1065 ✔ · Backjump ✔",
+   "Neustart 1:1 + Backjump ✔ (0.308)",
    "fertig",
    "05:19"
   ],
   [
-   "PC 05:29–09:35 aus, Brille seitdem weg",
-   "nutzer",
-   "Brille einschalten"
+   "0.309 gebaut (17,7 min) und aufgespielt",
+   "fertig",
+   "10:36"
   ],
   [
-   "Karte mit Skala 0,9 (t_karte308b), dann 0.309",
-   "wartet",
-   "nach der Brille"
+   "Karte 64 Felder auf 0.309",
+   "laeuft",
+   "bis ~10:50"
   ],
   [
-   "t_standard + Bericht",
+   "Sprüh-Test neu: EW2, EW3, Oceanwide",
    "wartet",
-   "bis 11:45"
+   "~11:15"
+  ],
+  [
+   "Jedes CJ-Feld: 8 Sprüher (4 Teile, ~6,5 h)",
+   "wartet",
+   "bis ~18:00"
+  ],
+  [
+   "CJ ganz bemalt + jeder Ort ganz bemalt",
+   "wartet",
+   "bis ~22:00"
+  ],
+  [
+   "Rundreise, Standardtest, reparieren, wieder testen",
+   "wartet",
+   "bis 06.12. 12:00"
   ]
  ],
- "ziel": "Alpha-Ende 05.12. 12:00",
+ "ziel": "Alpha-Ende 06.12. 12:00 (Martin: um 24 h verschoben)",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
