@@ -1,0 +1,48 @@
+{
+ "chat": "Knastgame – Regie",
+ "projekt": "KnastLife",
+ "link": "https://claude.ai/code/project/chan_01ByCjWibEKoFQhmP2kte5vB",
+ "aktualisiert": "2026-12-05T02:30:00+01:00",
+ "zustand": "pause",
+ "kennzahl": [
+  "Bilder gemalt",
+  "15 / 293"
+ ],
+ "wecker": "keiner",
+ "wecker_zeit": "",
+ "jetzt": "Nichts läuft – Malen startet Fr 11.12. um 21 Uhr.",
+ "schritte": [
+  [
+   "11 Innenräume als Pixel-Szene",
+   "fertig",
+   "04.12."
+  ],
+  [
+   "Testkit, Statistik, Protokoll",
+   "fertig",
+   "04.12."
+  ],
+  [
+   "Fortschritts-Dashboard",
+   "fertig",
+   "05.12."
+  ],
+  [
+   "Malen Teil 1 (97 Bilder)",
+   "wartet",
+   "Fr 11.12. 21:00"
+  ],
+  [
+   "Malen Teil 2 und 3",
+   "wartet",
+   "Sa/So 21:00"
+  ],
+  [
+   "Lagerstraße, Freischalten, Karte, Live",
+   "wartet",
+   "danach"
+  ]
+ ],
+ "ziel": "Alle Bilder bis So 13.12.",
+ "dashboard": "https://claude.ai/artifact/BDzVCXgxhHACC1gC557oKW"
+}
