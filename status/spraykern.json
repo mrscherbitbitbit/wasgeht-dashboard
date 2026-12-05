@@ -2,41 +2,46 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T17:04:00+01:00",
+ "aktualisiert": "2026-12-05T17:29:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-05T17:30:00+01:00",
+ "bis": "2026-12-05T19:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.310 im Bau"
+  "0.310 auf der Brille"
  ],
- "wecker": "Bau 0.310 prüfen",
- "wecker_zeit": "2026-12-05T17:29:00+01:00",
- "jetzt": "Bau 0.310 läuft (Mitte klein + Sprüh-Fix), danach alle CJ-Tests neu.",
+ "wecker": "Tests 0.310 auswerten",
+ "wecker_zeit": "2026-12-05T17:45:00+01:00",
+ "jetzt": "0.310 auf der Brille (17:25). Tests laufen: Karte, Mitte klein, dann alle CJ-Felder.",
  "schritte": [
   [
-   "CJ-Felder Reihe 1–2 (16 Felder) fertig",
-   "fertig",
-   "16:25"
-  ],
-  [
-   "Befund: Sprühen wird mit jedem Feld langsamer (72 → 24 B/s), Fix in 0.310",
+   "Befund: Sprühen wird mit jedem Feld langsamer, Fix in 0.310",
    "fertig",
    "16:35"
   ],
   [
-   "Teststand-Dashboard + Logbuch aktualisiert",
-   "fertig",
-   "16:40"
-  ],
-  [
    "Bau 0.310 (Mitte klein + Sprüh-Fix)",
-   "laeuft",
-   "ab 17:03"
+   "fertig",
+   "17:25"
   ],
   [
-   "Alle CJ-Tests neu auf 0.310",
+   "c_karte310: alle 64 Felder leer",
+   "laeuft",
+   "ab 17:29"
+  ],
+  [
+   "c_mitte310: Turm/Barre Fotos, Fahrstuhl, 8 Sprüher",
    "wartet",
-   "ab ~17:30"
+   "~17:45"
+  ],
+  [
+   "d_feld310_1–4: jedes CJ-Feld",
+   "wartet",
+   "ab ~18:00"
+  ],
+  [
+   "Oceanwide, ganz bemalt, Etagen-Test",
+   "wartet",
+   "danach"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
