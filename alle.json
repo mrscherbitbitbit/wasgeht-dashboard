@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T03:57:16+00:00",
+ "gebaut": "2026-12-05T04:31:54+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -335,41 +335,41 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-05T04:57:00+01:00",
-   "zustand": "laeuft",
-   "bis": "2026-12-05T05:45:00+01:00",
+   "aktualisiert": "2026-12-05T05:32:00+01:00",
+   "zustand": "pause",
+   "bis": "",
    "kennzahl": [
     "Auf der Brille",
     "0.308"
    ],
-   "wecker": "05:10 (Karte prüfen)",
-   "wecker_zeit": "2026-12-05T05:10:00+01:00",
-   "jetzt": "0.308 drauf (14,4 min Bau). Karte 64 CJ-Felder läuft, danach Neustart 1:1 + Backjump.",
+   "wecker": "05:40 (PC erneut versuchen)",
+   "wecker_zeit": "2026-12-05T05:40:00+01:00",
+   "jetzt": "PC seit ~05:30 nicht erreichbar (Brücke getrennt) – Tests t_neu308 und t_karte308b laufen dort evtl. weiter; ich versuche es alle 10 min.",
    "schritte": [
     [
-     "8 Sprüher in allen Orten: Stationen 71,6–72 B/s, Cité 52,9",
-     "fertig",
-     "03:29"
-    ],
-    [
-     "0.307: Sichtweite folgt GPU – Karte: 0 rot (vorher 8), 53 grün, 11 gelb",
+     "0.307: Sichtweite folgt GPU – Karte 0 rot, 53 grün",
      "fertig",
      "04:26"
     ],
     [
-     "0.308 gebaut (14,4 min) und aufgespielt",
+     "0.308: Karte 57 grün, 7 gelb (D3/E3/D5 ~61,5 B/s)",
      "fertig",
-     "04:51"
+     "05:08"
     ],
     [
-     "Karte 64 Felder auf 0.308, dann Neustart 1:1",
+     "Neustart 1:1 (t_neu308), dann Karte mit Skala 0,9 (t_karte308b)",
      "laeuft",
-     "bis ~05:45"
+     "PC nicht erreichbar"
     ],
     [
-     "Neustart 1:1, CJ ganz bemalt, jeder Ort ganz bemalt",
+     "0.309 (CJ Skala fest 0,9) – fertig geschrieben",
      "wartet",
-     "bis ~10:00"
+     "nach t_karte308b"
+    ],
+    [
+     "CJ ganz bemalt, jeder Ort ganz bemalt",
+     "wartet",
+     "bis ~10:30"
     ],
     [
      "Rundreise, Standardtest, Bericht",
