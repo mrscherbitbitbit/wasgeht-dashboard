@@ -2,21 +2,16 @@
  "chat": "Junky Island – Regie",
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
- "aktualisiert": "2026-12-05T13:43:00+01:00",
+ "aktualisiert": "2026-12-05T16:58:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Junky-Version",
-  "0.4.54"
+  "0.4.55"
  ],
  "wecker": "Fr 11.12., 20:40",
  "wecker_zeit": "2026-12-11T20:40:00+01:00",
- "jetzt": "Entwicklermodus ist drin – wartet aufs Anspielen.",
+ "jetzt": "Spielführer mit Warum/Wo/So geht’s und Vorspulen ist drin – wartet aufs Anspielen.",
  "schritte": [
-  [
-   "Bines Taxi in Akt 4 (0.4.50)",
-   "fertig",
-   "04.12."
-  ],
   [
    "Was-geht-Seite live",
    "fertig",
@@ -26,6 +21,11 @@
    "Entwicklermodus für alle Akte (0.4.54)",
    "fertig",
    "13:43"
+  ],
+  [
+   "Spielführer: Warum, Wo, So geht’s, Vorspulen (0.4.55)",
+   "fertig",
+   "16:58"
   ],
   [
    "Anspielen: Entwicklermodus, Professor, Maya, Taxi",
