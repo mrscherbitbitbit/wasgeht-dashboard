@@ -1,58 +1,49 @@
 {
- "gebaut": "2026-12-05T12:09:07+00:00",
+ "gebaut": "2026-12-05T12:16:02+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
    "projekt": "Archiv I:",
    "link": "https://claude.ai/code/session_018Ru99Khxz1M81QvZmxEReT",
-   "aktualisiert": "2026-12-05T11:52:00+01:00",
+   "aktualisiert": "2026-12-05T13:16:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
-    "Gesichter erkannt",
-    "24.302"
+    "Unbekannte Gesichtergruppen",
+    "37"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Gesichtserkennung fertig, Vorschläge sind im Betrachter – wartet auf dich zum Bestätigen.",
+   "jetzt": "Betrachter hat neuen Reiter „Wer ist das?“ – wartet auf Benennen und Korrekturen.",
    "schritte": [
     [
-     "Fortschritts-Dashboard",
+     "Gesichtserkennung gelaufen (24.302 Gesichter)",
      "fertig",
-     "05.12. 01:42"
+     "04:27"
     ],
     [
-     "Gesichtserkennung: 43.319 Fotos durchsucht",
+     "Reiter „Wer ist das?“ + feinere Anlässe",
      "fertig",
-     "05.12. 04:27"
+     "13:15"
     ],
     [
-     "Vorschläge im Betrachter (✓ / ×)",
+     "Fortschritts-Dashboard aktualisiert",
      "fertig",
-     "05.12. 11:50"
+     "13:15"
     ],
     [
-     "Vorschläge stichprobenartig bestätigen",
+     "Gruppen benennen, Vorschläge prüfen, Korrekturen sichern",
      "nutzer",
-     "wartet auf dich"
+     ""
     ],
     [
-     "89 Prüffälle im Betrachter entscheiden",
-     "nutzer",
-     "wartet auf dich"
-    ],
-    [
-     "Korrekturen einarbeiten, Anlässe neu bilden",
+     "Korrekturen einarbeiten, Erkennung neu lernen",
      "wartet",
-     "danach"
-    ],
-    [
-     "Später: Telegram, zweites Backup",
-     "wartet",
-     "2027"
+     ""
     ]
    ],
    "ziel": "Alles auf I: erfasst und geordnet",
    "dashboard": "https://claude.ai/artifact/XZwt5TzkHwCk9m2Z9U72Dz",
+   "bis": "",
    "datei": "archiv-i.json"
   },
   {
