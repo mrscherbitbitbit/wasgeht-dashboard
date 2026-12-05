@@ -2,15 +2,15 @@
  "chat": "Zone 0511 – Malstand & Malwerkstatt",
  "projekt": "Zone 0511",
  "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
- "aktualisiert": "2026-12-05T13:27:00+01:00",
- "zustand": "pause",
+ "aktualisiert": "2026-12-05T13:32:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
-  "Zusatzbilder",
+  "Gemini-Zusatzbilder",
   "0/35"
  ],
- "wecker": "Sa 21:12 Malwerkstatt-Neustart",
- "wecker_zeit": "2026-12-05T21:12:00+01:00",
- "jetzt": "35 Zusatzbilder (Porträts, Zombie-Steckbriefe, Ereignisse, Ladebilder, Titel, Menüs) stehen bereit. ChatGPT malt ab 21:12, Abnahme bis Mo abends.",
+ "wecker": "Sa 16:40 Gemini-Check",
+ "wecker_zeit": "2026-12-05T16:40:00+01:00",
+ "jetzt": "Gemini malt 35 Zusatzbilder zur Abnahme (wartet gerade auf Gemini-Limit). ChatGPT-Malwerkstatt startet 21:12 neu.",
  "schritte": [
   [
    "Zombies in GTA 0511 abgelegt (0.4.50b)",
@@ -33,22 +33,22 @@
    "12:12"
   ],
   [
-   "35 Zusatzbilder geplant",
+   "35 Zusatzbilder für Gemini geplant",
    "fertig",
-   "13:27"
+   "13:30"
   ],
   [
-   "Zusatzbilder malen (ChatGPT)",
-   "wartet",
-   "ab 21:12"
+   "Gemini malt Zusatzbilder",
+   "laeuft",
+   "bis Mo"
   ],
   [
    "Abnahme durch Martin",
    "nutzer",
-   "bis Mo"
+   "Mo abends"
   ]
  ],
  "ziel": "Karte, Nacht und Laufzyklen fertig malen",
  "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
- "bis": ""
+ "bis": "2026-12-07T20:00:00+01:00"
 }
