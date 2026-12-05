@@ -2,53 +2,48 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T10:38:00+01:00",
+ "aktualisiert": "2026-12-05T10:54:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-05T11:20:00+01:00",
+ "bis": "2026-12-05T14:30:00+01:00",
  "kennzahl": [
-  "Auf der Brille",
-  "0.309"
+  "Version",
+  "0.309 · CJ 63/64 grün"
  ],
- "wecker": "10:50 (Karte prüfen)",
- "wecker_zeit": "2026-12-05T10:50:00+01:00",
- "jetzt": "0.309 drauf (CJ Bildschärfe fest 0,9). Karte 64 Felder läuft, danach Sprüh-Test EW2/EW3/Oceanwide und jedes CJ-Feld mit 8 Sprühern.",
+ "wecker": "Schwarm-Test prüfen",
+ "wecker_zeit": "2026-12-05T11:14:00+01:00",
+ "jetzt": "Testkette läuft: Schwarm (8 Sprüher), dann jedes CJ-Feld A1–H8 einzeln.",
  "schritte": [
   [
-   "Neustart 1:1 + Backjump ✔ (0.308)",
-   "fertig",
-   "05:19"
-  ],
-  [
-   "0.309 gebaut (17,7 min) und aufgespielt",
+   "0.309 gebaut + aufgespielt",
    "fertig",
    "10:36"
   ],
   [
-   "Karte 64 Felder auf 0.309",
+   "CJ-Karte 0.309: 63 grün, 1 gelb",
+   "fertig",
+   "10:48"
+  ],
+  [
+   "Dashboard aktualisiert",
+   "fertig",
+   "10:52"
+  ],
+  [
+   "Schwarm-Test 8 Sprüher",
    "laeuft",
-   "bis ~10:50"
+   "10:49"
   ],
   [
-   "Sprüh-Test neu: EW2, EW3, Oceanwide",
+   "Felder A1–H8 (4 Teile)",
    "wartet",
-   "~11:15"
+   ""
   ],
   [
-   "Jedes CJ-Feld: 8 Sprüher (4 Teile, ~6,5 h)",
+   "Vollmalen CJ + Orte",
    "wartet",
-   "bis ~18:00"
-  ],
-  [
-   "CJ ganz bemalt + jeder Ort ganz bemalt",
-   "wartet",
-   "bis ~22:00"
-  ],
-  [
-   "Rundreise, Standardtest, reparieren, wieder testen",
-   "wartet",
-   "bis 06.12. 12:00"
+   ""
   ]
  ],
- "ziel": "Alpha-Ende 06.12. 12:00 (Martin: um 24 h verschoben)",
+ "ziel": "Alpha-Ende 6.12. 12:00",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
