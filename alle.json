@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T08:48:45+00:00",
+ "gebaut": "2026-12-05T09:05:10+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -374,33 +374,33 @@
    "chat": "Zone 0511 – Malstand & Malwerkstatt",
    "projekt": "Zone 0511",
    "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
-   "aktualisiert": "2026-12-05T09:30:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-05T10:08:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Gemini-Bilder",
-    "11/72"
+    "19/72"
    ],
    "wecker": "Sa 05.12., 21:12",
    "wecker_zeit": "2026-12-05T21:12:00+01:00",
-   "jetzt": "Gemini-Nachbau pausiert: dein PC bzw. die Claude-App ist nicht verbunden. Bitte Claude-Desktop-App am PC öffnen.",
+   "jetzt": "Gemini malt in Wellen (Limit ~12 Bilder/Stunde, wartet dazwischen automatisch). Karten-Export ist fertig zum Starten.",
    "schritte": [
     [
-     "Gemini-Vergleichsblatt (11 Bilder)",
+     "Karten-Export (Bat + Betrachter + karte.json)",
      "fertig",
-     "09:30"
+     "10:05"
     ],
     [
-     "Claude-App am PC öffnen, damit es weitergeht",
+     "Gemini-Nachbau: 19 von 72",
+     "laeuft",
+     "bis ~13:30"
+    ],
+    [
+     "„Zone 0511 - Karte exportieren.bat“ starten",
      "nutzer",
      "offen"
     ],
     [
-     "Gemini-Nachbau: restliche 61 Bilder in Wellen",
-     "wartet",
-     "danach"
-    ],
-    [
-     "Gemini-Fassung des Spiels (kreislauf_gemini.html) auf den PC",
+     "Gemini-Fassung kreislauf_gemini.html auf den PC",
      "wartet",
      "danach"
     ],
@@ -417,6 +417,7 @@
    ],
    "ziel": "Karte, Nacht und Laufzyklen fertig malen",
    "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
+   "bis": "2026-12-05T13:30:00+01:00",
    "datei": "zone-0511.json"
   }
  ]
