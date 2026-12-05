@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T21:42:36+00:00",
+ "gebaut": "2026-12-05T22:00:28+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -325,15 +325,15 @@
    "chat": "Zone 0511 – Malstand & Malwerkstatt",
    "projekt": "Zone 0511",
    "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
-   "aktualisiert": "2026-12-05T22:45:00+01:00",
+   "aktualisiert": "2026-12-05T23:05:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Malrunde heute Nacht",
     "~88 Bilder geplant"
    ],
-   "wecker": "Sa 22:54 abholen & einbauen",
-   "wecker_zeit": "2026-12-05T22:54:00+01:00",
-   "jetzt": "ChatGPT malt in 2 Chats: 52 Kartenkacheln (Kern, dann Ring) und 28 Nachtbilder. Einbau alle ~2 Stunden.",
+   "wecker": "So 01:00 abholen & einbauen",
+   "wecker_zeit": "2026-12-06T01:00:00+01:00",
+   "jetzt": "Nachtrunde läuft in einem Chat: erst 28 Nachtbilder, dann 52 Kartenkacheln. Ein Chat lehnte Kacheln ab und wird nicht mehr benutzt.",
    "schritte": [
     [
      "Zombies in GTA 0511 abgelegt (0.4.50b)",
@@ -373,7 +373,7 @@
    ],
    "ziel": "Karte, Nacht und Laufzyklen fertig malen",
    "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
-   "bis": "2026-12-06T08:00:00+01:00",
+   "bis": "2026-12-06T01:20:00+01:00",
    "datei": "zone-0511.json"
   }
  ]
