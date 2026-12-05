@@ -2,22 +2,16 @@
  "chat": "SprayKern – Zug-Chat",
  "projekt": "SprayKern Züge",
  "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
- "aktualisiert": "2026-12-05T02:36:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-06T02:00:00+01:00",
+ "aktualisiert": "2026-12-05T07:07:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Fertig seit 16:30",
   "23 Züge, 70 offen"
  ],
- "wecker": "Sa 07:06 (Log prüfen)",
- "wecker_zeit": "2026-12-05T07:06:00+01:00",
- "jetzt": "Dein PC baut New York R30 Oliv; bis 02:35 keine neuen Fehler.",
+ "wecker": "Sa 10:08 (Log prüfen)",
+ "wecker_zeit": "2026-12-05T10:08:00+01:00",
+ "jetzt": "Dein PC war um 07:07 nicht erreichbar (Ruhezustand oder Claude-App zu?). Ob er weiterbaut, sehe ich nicht.",
  "schritte": [
-  [
-   "Flirts, Jazz, X60: Höhe korrigiert, neu eingereiht",
-   "fertig",
-   "02:11"
-  ],
   [
    "Montreal MR-73 geliefert",
    "fertig",
@@ -29,24 +23,24 @@
    "02:33"
   ],
   [
+   "PC aufwecken, Claude-App öffnen",
+   "nutzer",
+   "wartet auf dich"
+  ],
+  [
    "New York (17 Züge)",
-   "laeuft",
-   "bis ~07:00"
+   "wartet",
+   "läuft vermutlich"
   ],
   [
    "Log prüfen, Fehler neu einreihen",
    "wartet",
-   "07:06"
+   "10:08"
   ],
   [
-   "Oslo, Paris, Prag, Rabat …",
+   "Oslo bis Wien + v17b-Neubauten",
    "wartet",
-   "bis ~Sa 14:00"
-  ],
-  [
-   "Rom bis Wien + v17b-Neubauten",
-   "wartet",
-   "bis ~So 02:00"
+   "bis ~So"
   ],
   [
    "Ordnerliste für die Regie",
