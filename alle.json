@@ -1,6 +1,65 @@
 {
- "gebaut": "2026-12-05T01:30:00+00:00",
+ "gebaut": "2026-12-05T01:31:18+00:00",
  "chats": [
+  {
+   "chat": "Archiv I: – Sortieren und Erfassen",
+   "projekt": "Archiv I:",
+   "link": "https://claude.ai/code/session_018Ru99Khxz1M81QvZmxEReT",
+   "aktualisiert": "2026-12-05T02:30:00+01:00",
+   "zustand": "wartet_auf_dich",
+   "kennzahl": [
+    "Archiv fertig",
+    "80 %"
+   ],
+   "wecker": "keiner",
+   "wecker_zeit": "",
+   "jetzt": "Nichts läuft – wartet auf dich (Prüffälle, Lebensabschnitte).",
+   "schritte": [
+    [
+     "Alle 583 Außen-Bögen gelesen",
+     "fertig",
+     "05.12. 00:58"
+    ],
+    [
+     "Neuer Betrachter mit Filtern",
+     "fertig",
+     "05.12. 01:14"
+    ],
+    [
+     "Fortschritts-Dashboard",
+     "fertig",
+     "05.12. 01:42"
+    ],
+    [
+     "89 Prüffälle im Betrachter entscheiden",
+     "nutzer",
+     "wartet auf dich"
+    ],
+    [
+     "Geburtsjahr und Lebensabschnitte nennen",
+     "nutzer",
+     "wartet auf dich"
+    ],
+    [
+     "Gesichtserkennung ja oder nein",
+     "nutzer",
+     "wartet auf dich"
+    ],
+    [
+     "Korrekturen einarbeiten, Anlässe neu bilden",
+     "wartet",
+     "danach ~1 Std."
+    ],
+    [
+     "Später: Telegram, zweites Backup",
+     "wartet",
+     "2027"
+    ]
+   ],
+   "ziel": "Alles auf I: erfasst und geordnet",
+   "dashboard": "https://claude.ai/artifact/XZwt5TzkHwCk9m2Z9U72Dz",
+   "datei": "archiv-i.json"
+  },
   {
    "chat": "Junky Island – Regie",
    "projekt": "Junky Island",
@@ -59,6 +118,55 @@
    "ziel": "Ziel: Akt 6 (Coup im Ihme-Zentrum)",
    "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc",
    "datei": "junky-island.json"
+  },
+  {
+   "chat": "Knastgame – Regie",
+   "projekt": "KnastLife",
+   "link": "https://claude.ai/code/project/chan_01ByCjWibEKoFQhmP2kte5vB",
+   "aktualisiert": "2026-12-05T02:30:00+01:00",
+   "zustand": "pause",
+   "kennzahl": [
+    "Bilder gemalt",
+    "15 / 293"
+   ],
+   "wecker": "keiner",
+   "wecker_zeit": "",
+   "jetzt": "Nichts läuft – Malen startet Fr 11.12. um 21 Uhr.",
+   "schritte": [
+    [
+     "11 Innenräume als Pixel-Szene",
+     "fertig",
+     "04.12."
+    ],
+    [
+     "Testkit, Statistik, Protokoll",
+     "fertig",
+     "04.12."
+    ],
+    [
+     "Fortschritts-Dashboard",
+     "fertig",
+     "05.12."
+    ],
+    [
+     "Malen Teil 1 (97 Bilder)",
+     "wartet",
+     "Fr 11.12. 21:00"
+    ],
+    [
+     "Malen Teil 2 und 3",
+     "wartet",
+     "Sa/So 21:00"
+    ],
+    [
+     "Lagerstraße, Freischalten, Karte, Live",
+     "wartet",
+     "danach"
+    ]
+   ],
+   "ziel": "Alle Bilder bis So 13.12.",
+   "dashboard": "https://claude.ai/artifact/BDzVCXgxhHACC1gC557oKW",
+   "datei": "knastlife.json"
   },
   {
    "chat": "Monopoly Enschede – Regie",
