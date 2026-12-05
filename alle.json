@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T01:28:47+00:00",
+ "gebaut": "2026-12-05T01:29:01+00:00",
  "chats": [
   {
    "chat": "Junky Island – Regie",
@@ -59,6 +59,66 @@
    "ziel": "Ziel: Akt 6 (Coup im Ihme-Zentrum)",
    "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc",
    "datei": "junky-island.json"
+  },
+  {
+   "chat": "SprayKern – Zug-Chat",
+   "projekt": "SprayKern Züge",
+   "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
+   "aktualisiert": "2026-12-05T02:29:00+01:00",
+   "zustand": "laeuft",
+   "bis": "2026-12-06T02:00:00+01:00",
+   "kennzahl": [
+    "Fertig seit 16:30",
+    "21 Züge, 72 offen"
+   ],
+   "wecker": "Sa 02:35 (Log prüfen)",
+   "wecker_zeit": "2026-12-05T02:35:00+01:00",
+   "jetzt": "Dein PC baut Züge (v4-Fenster offen lassen), gerade Montreal MR-73.",
+   "schritte": [
+    [
+     "Milano M1–M5 geliefert (8 Züge)",
+     "fertig",
+     "01:13"
+    ],
+    [
+     "Minsk Metro geliefert",
+     "fertig",
+     "01:58"
+    ],
+    [
+     "Flirts, Jazz, X60: Höhe korrigiert, neu eingereiht",
+     "fertig",
+     "02:11"
+    ],
+    [
+     "Montreal MR-73 bauen",
+     "laeuft",
+     "bis ~02:20"
+    ],
+    [
+     "Log prüfen, Fehler neu einreihen",
+     "wartet",
+     "02:35"
+    ],
+    [
+     "Moskau, New York (17), Oslo, Paris, Prag",
+     "wartet",
+     "bis ~Sa 14:00"
+    ],
+    [
+     "Rom bis Wien + v17b-Neubauten",
+     "wartet",
+     "bis ~So 02:00"
+    ],
+    [
+     "Ordnerliste für die Regie",
+     "wartet",
+     "danach"
+    ]
+   ],
+   "ziel": "Ziel: alle 82 Züge als v17 in Zuege_Neu_Max",
+   "dashboard": "",
+   "datei": "spraykern-zugbau.json"
   },
   {
    "chat": "SprayKern – Regie",
