@@ -2,30 +2,25 @@
  "chat": "Zone 0511 – Malstand & Malwerkstatt",
  "projekt": "Zone 0511",
  "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
- "aktualisiert": "2026-12-05T10:08:00+01:00",
+ "aktualisiert": "2026-12-05T10:38:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Gemini-Bilder",
-  "19/72"
+  "22/72"
  ],
  "wecker": "Sa 05.12., 21:12",
  "wecker_zeit": "2026-12-05T21:12:00+01:00",
- "jetzt": "Gemini malt in Wellen (Limit ~12 Bilder/Stunde, wartet dazwischen automatisch). Karten-Export ist fertig zum Starten.",
+ "jetzt": "Gemini malt in Wellen weiter. Karte liegt jetzt in GTA 0511 (gta0511.pages.dev/zone0511/).",
  "schritte": [
   [
-   "Karten-Export (Bat + Betrachter + karte.json)",
+   "Karte in GTA 0511 abgelegt (0.4.50a)",
    "fertig",
-   "10:05"
+   "10:37"
   ],
   [
-   "Gemini-Nachbau: 19 von 72",
+   "Gemini-Nachbau: 22 von 72",
    "laeuft",
-   "bis ~13:30"
-  ],
-  [
-   "„Zone 0511 - Karte exportieren.bat“ starten",
-   "nutzer",
-   "offen"
+   "bis ~14:00"
   ],
   [
    "Gemini-Fassung kreislauf_gemini.html auf den PC",
@@ -45,5 +40,5 @@
  ],
  "ziel": "Karte, Nacht und Laufzyklen fertig malen",
  "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
- "bis": "2026-12-05T13:30:00+01:00"
+ "bis": "2026-12-05T14:00:00+01:00"
 }
