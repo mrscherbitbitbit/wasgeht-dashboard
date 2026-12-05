@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T22:03:32+00:00",
+ "gebaut": "2026-12-05T22:59:26+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,35 +285,35 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-05T23:04:00+01:00",
-   "zustand": "laeuft",
-   "bis": "2026-12-05T23:25:00+01:00",
+   "aktualisiert": "2026-12-05T23:59:00+01:00",
+   "zustand": "wartet_auf_dich",
+   "bis": "",
    "kennzahl": [
     "Version",
-    "0.312 im Bau"
+    "0.312 auf der Brille"
    ],
-   "wecker": "Erste Felder 0.311 prüfen",
-   "wecker_zeit": "2026-12-05T20:45:00+01:00",
-   "jetzt": "Version 0.312 (Teleport wie Kingspray) wird gebaut; nebenbei Concrete World neu aus dem Baukasten.",
+   "wecker": "Prüfung 00:12",
+   "wecker_zeit": "2026-12-06T00:12:00+01:00",
+   "jetzt": "Concrete World Baukasten fertig: 6.704 Modelle, Gleise, Gelände, Zonen – Martin baut und gibt Feedback.",
    "schritte": [
     [
-     "Concrete World v1 (Kreuz NW, Containerhafen, Yards versetzt) in 3D_Vorschau",
+     "Teleport 0.312 gebaut und auf der Brille",
      "fertig",
-     "23:00"
+     "23:24"
     ],
     [
-     "Test c_echt311_1 beendet",
+     "Baukasten in concrete_world.html (Modelle, Gleise, Gelände, Zonen)",
      "fertig",
-     "23:02"
+     "23:50"
     ],
     [
-     "0.312 Teleport bauen + aufspielen",
-     "laeuft",
-     ""
+     "Leitern in den Gassen aus dem Baukasten",
+     "fertig",
+     "23:58"
     ],
     [
-     "Innenstadt mit Katalog-Häusern, Gassen, Dachkram",
-     "wartet",
+     "Martin legt feste Teile fest (Zonen, Stationen, Yards)",
+     "nutzer",
      ""
     ]
    ],
