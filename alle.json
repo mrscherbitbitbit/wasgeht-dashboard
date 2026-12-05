@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T18:31:30+00:00",
+ "gebaut": "2026-12-05T18:50:45+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,44 +285,49 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-05T18:06:00+01:00",
+   "aktualisiert": "2026-12-05T19:51:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-05T23:30:00+01:00",
+   "bis": "2026-12-05T20:40:00+01:00",
    "kennzahl": [
-    "Härtetest CJ",
-    "Stufe 2 von 5"
+    "Version",
+    "0.310 (0.311 bereit)"
    ],
-   "wecker": "Feld A1 auswerten",
-   "wecker_zeit": "2026-12-05T18:20:00+01:00",
-   "jetzt": "Härtetest Concrete Jungle: Stufe 2 – je Feld 8 Sprüher, Farbe bleibt liegen.",
+   "wecker": "Bau 0.311 starten",
+   "wecker_zeit": "2026-12-05T20:10:00+01:00",
+   "jetzt": "Letztes Feld der alten Stufe 2 läuft. Danach Bau 0.311 (Testbilder in echter Größe) und neuer sauberer Durchgang.",
    "schritte": [
     [
-     "0.310 auf der Brille",
-     "fertig",
-     "17:25"
-    ],
-    [
-     "Stufe 1 leer: 63 grün, 1 gelb, 0 rot",
+     "Stufe 1 leer (0.310): 63 grün, 1 gelb, 0 rot",
      "fertig",
      "17:40"
     ],
     [
-     "Mitte klein: Turm 12/Barre 5, 8 Sprüher 72 B/s",
+     "Mitte klein: 8 Sprüher 72 B/s",
      "fertig",
      "18:00"
     ],
     [
-     "Stufe 2: 64 Felder mit 8 Sprühern, Stadt füllt sich",
+     "Graffiti-Größen von Martin, 28 Bilder neu „freigelegt“",
+     "fertig",
+     "19:48"
+    ],
+    [
+     "Stufe 2 Teil 1 (alte Bilder) zu Ende",
      "laeuft",
-     "ab 18:01"
+     "bis ~20:10"
     ],
     [
-     "Stufe 3–5: halb voll, maximal voll, Dauer/Neustart",
+     "Bau 0.311 – echte Größen, Pausen, Anordnung",
      "wartet",
-     "ab ~23:30"
+     "~20:10"
     ],
     [
-     "Andere Orte ganz bemalt, Etagen-Test",
+     "Neuer Durchgang: 64 Felder, 8 Sprüher, echte Bilder (~11 h)",
+     "wartet",
+     "ab ~20:40"
+    ],
+    [
+     "Stadt maximal + Dauer + Neustart",
      "wartet",
      "danach"
     ]
