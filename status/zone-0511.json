@@ -2,15 +2,15 @@
  "chat": "Zone 0511 – Malstand & Malwerkstatt",
  "projekt": "Zone 0511",
  "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
- "aktualisiert": "2026-12-05T21:15:00+01:00",
- "zustand": "pause",
+ "aktualisiert": "2026-12-05T21:41:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
-  "Gemini",
-  "abgebrochen"
+  "Abendrunde ChatGPT",
+  "15/28"
  ],
- "wecker": "Malwerkstatt-Neustart (ChatGPT)",
- "wecker_zeit": "2026-12-05T21:12:00+01:00",
- "jetzt": "Gemini endgültig abgebrochen. Nur noch die Abendrunden mit ChatGPT.",
+ "wecker": "Sa 22:09 Abendrunde prüfen",
+ "wecker_zeit": "2026-12-05T22:09:00+01:00",
+ "jetzt": "ChatGPT malt in 3 Chats: Ringkacheln, Nachtbilder, danach Zombie-Laufzyklen 3–7.",
  "schritte": [
   [
    "Zombies in GTA 0511 abgelegt (0.4.50b)",
@@ -31,9 +31,14 @@
    "Gemini endgültig abgebrochen",
    "fertig",
    "21:08"
+  ],
+  [
+   "ChatGPT-Abendrunde gestartet",
+   "laeuft",
+   "21:25"
   ]
  ],
  "ziel": "Karte, Nacht und Laufzyklen fertig malen",
  "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
- "bis": ""
+ "bis": "2026-12-05T22:40:00+01:00"
 }
