@@ -2,58 +2,47 @@
  "chat": "Zone 0511 – Malstand & Malwerkstatt",
  "projekt": "Zone 0511",
  "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
- "aktualisiert": "2026-12-05T03:47:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-05T09:30:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Karte fertig",
-  "13,7 %"
+  "Gemini-Bilder",
+  "11/72"
  ],
  "wecker": "Sa 05.12., 21:12",
  "wecker_zeit": "2026-12-05T21:12:00+01:00",
- "jetzt": "Vergleich ChatGPT gegen Gemini: Gemini malt 3 Bilder mit denselben Prompts (Nacht, Tag, Laufzyklus).",
+ "jetzt": "Gemini-Nachbau pausiert: dein PC bzw. die Claude-App ist nicht verbunden. Bitte Claude-Desktop-App am PC öffnen.",
  "schritte": [
   [
-   "Malstand-Dashboard v2 online",
+   "Gemini-Vergleichsblatt (11 Bilder)",
    "fertig",
-   "05.12. 00:20"
+   "09:30"
   ],
   [
-   "Skill Fortschritts-Dashboard",
-   "fertig",
-   "05.12. 01:07"
-  ],
-  [
-   "Gemini-Vergleich: 3 Bilder malen, Vergleichsbild bauen",
-   "laeuft",
-   "bis ~04:30"
-  ],
-  [
-   "Sounds aussuchen (Bat starten, ankreuzen, „Auswahl übernehmen“)",
+   "Claude-App am PC öffnen, damit es weitergeht",
    "nutzer",
    "offen"
   ],
   [
-   "Gewählte Sounds ins Spiel einbauen",
-   "wartet",
-   "nach deiner Auswahl"
-  ],
-  [
-   "Malwerkstatt neu starten (19 Aufträge + Laufzyklen)",
-   "wartet",
-   "21:12"
-  ],
-  [
-   "Bilder abholen, einbauen, Dashboard aktualisieren",
-   "wartet",
-   "~22:30"
-  ],
-  [
-   "Laufzyklen zombie_3–7 ins Spiel",
+   "Gemini-Nachbau: restliche 61 Bilder in Wellen",
    "wartet",
    "danach"
+  ],
+  [
+   "Gemini-Fassung des Spiels (kreislauf_gemini.html) auf den PC",
+   "wartet",
+   "danach"
+  ],
+  [
+   "Sounds aussuchen",
+   "nutzer",
+   "offen"
+  ],
+  [
+   "Malwerkstatt (ChatGPT) neu starten",
+   "wartet",
+   "21:12"
   ]
  ],
  "ziel": "Karte, Nacht und Laufzyklen fertig malen",
- "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
- "bis": "2026-12-05T04:30:00+01:00"
+ "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA"
 }
