@@ -2,16 +2,16 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T16:52:00+01:00",
- "zustand": "pause",
- "bis": "",
+ "aktualisiert": "2026-12-05T17:04:00+01:00",
+ "zustand": "laeuft",
+ "bis": "2026-12-05T17:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.309 (0.310 bereit)"
+  "0.310 im Bau"
  ],
- "wecker": "Brille zurück, dann Bau 0.310",
- "wecker_zeit": "2026-12-05T17:27:00+01:00",
- "jetzt": "Brillen-Pause für Martin bis 17:25. Danach Bau 0.310 und alle CJ-Tests neu.",
+ "wecker": "Bau 0.310 prüfen",
+ "wecker_zeit": "2026-12-05T17:29:00+01:00",
+ "jetzt": "Bau 0.310 läuft (Mitte klein + Sprüh-Fix), danach alle CJ-Tests neu.",
  "schritte": [
   [
    "CJ-Felder Reihe 1–2 (16 Felder) fertig",
@@ -21,27 +21,22 @@
   [
    "Befund: Sprühen wird mit jedem Feld langsamer (72 → 24 B/s), Fix in 0.310",
    "fertig",
-   "16:45"
+   "16:35"
   ],
   [
-   "Teststand-Dashboard aktualisiert",
+   "Teststand-Dashboard + Logbuch aktualisiert",
    "fertig",
-   "16:50"
-  ],
-  [
-   "Brillen-Pause für Martin",
-   "laeuft",
-   "bis 17:25"
+   "16:40"
   ],
   [
    "Bau 0.310 (Mitte klein + Sprüh-Fix)",
-   "wartet",
-   "~17:27"
+   "laeuft",
+   "ab 17:03"
   ],
   [
    "Alle CJ-Tests neu auf 0.310",
    "wartet",
-   "ab ~17:45"
+   "ab ~17:30"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
