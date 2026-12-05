@@ -2,43 +2,32 @@
  "chat": "SprayKern – Zug-Chat",
  "projekt": "SprayKern Züge",
  "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
- "aktualisiert": "2026-12-05T15:08:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-05T18:00:00+01:00",
+ "zustand": "fertig",
  "kennzahl": [
-  "Fertig (Runde v4)",
-  "36 geliefert, ~51 offen"
+  "Im Cut",
+  "82 Züge (35 offen für später)"
  ],
- "wecker": "Sa 18:05 (Cut)",
- "wecker_zeit": "2026-12-05T18:05:00+01:00",
- "jetzt": "Cut auf heute 18:00 vorgezogen. 3D-Vorschau (alle Züge zum Durchblättern) liegt bereit: Zugvorschau_bauen.bat.",
+ "wecker": "",
+ "wecker_zeit": "",
+ "jetzt": "Cut um 17:20. 82 Züge im Cut, alle in der 3D-Vorschau. Liste: Zuege_Neu_Max\\Cut_2026-12-05_Liste.txt.",
  "schritte": [
   [
-   "New York R44 bis R211",
+   "Bau bis Prag Metro M1",
    "fertig",
-   "12:46"
+   "16:18"
   ],
   [
-   "3D-Vorschau gebaut und getestet",
+   "3D-Vorschau: 82 Züge",
    "fertig",
-   "15:05"
+   "17:05"
   ],
   [
-   "Bau bis 18:00",
-   "laeuft",
-   "~21 min je Zug"
-  ],
-  [
-   "Zugbau-Fenster schließen, Zugvorschau_bauen.bat starten",
-   "nutzer",
+   "Cut-Liste für die Regie",
+   "fertig",
    "18:00"
-  ],
-  [
-   "Cut: Endliste für die Regie",
-   "wartet",
-   "18:05"
   ]
  ],
- "ziel": "Cut Sa 18:00 – Endliste für die Regie + 3D-Vorschau aller Züge",
- "dashboard": "",
- "bis": "2026-12-05T18:00:00+01:00"
+ "ziel": "Cut gemacht – Ende Alpha",
+ "dashboard": ""
 }
