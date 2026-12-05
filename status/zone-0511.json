@@ -2,15 +2,15 @@
  "chat": "Zone 0511 – Malstand & Malwerkstatt",
  "projekt": "Zone 0511",
  "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
- "aktualisiert": "2026-12-05T02:29:00+01:00",
- "zustand": "pause",
+ "aktualisiert": "2026-12-05T02:49:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Karte fertig",
   "13,7 %"
  ],
  "wecker": "Sa 05.12., 21:12",
  "wecker_zeit": "2026-12-05T21:12:00+01:00",
- "jetzt": "Nichts läuft – ChatGPT-Limit bis 21:09, Warteschlangen gesichert.",
+ "jetzt": "Wartet auf dich: Sounds aussuchen (Datei „Zone 0511 - Sounds aussuchen.bat“ im Ordner Zone0511\\Sounds). Malwerkstatt-Pause bis 21:09.",
  "schritte": [
   [
    "Malstand-Dashboard v2 online",
@@ -21,6 +21,16 @@
    "Skill Fortschritts-Dashboard",
    "fertig",
    "05.12. 01:07"
+  ],
+  [
+   "Sounds aussuchen (Bat starten, ankreuzen, „Auswahl übernehmen“)",
+   "nutzer",
+   "offen"
+  ],
+  [
+   "Gewählte Sounds ins Spiel einbauen",
+   "wartet",
+   "nach deiner Auswahl"
   ],
   [
    "Malwerkstatt neu starten (19 Aufträge + Laufzyklen)",
