@@ -1,11 +1,11 @@
 {
- "gebaut": "2026-12-05T01:48:30+00:00",
+ "gebaut": "2026-12-05T02:01:11+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
    "projekt": "Archiv I:",
    "link": "https://claude.ai/code/session_018Ru99Khxz1M81QvZmxEReT",
-   "aktualisiert": "2026-12-05T02:30:00+01:00",
+   "aktualisiert": "2026-12-05T03:03:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Archiv fertig",
@@ -13,13 +13,8 @@
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Nichts läuft – wartet auf dich (Prüffälle, Lebensabschnitte).",
+   "jetzt": "Gesichtserkennung ist vorbereitet – wartet, bis du GESICHTER_ERKENNEN.cmd startest.",
    "schritte": [
-    [
-     "Alle 583 Außen-Bögen gelesen",
-     "fertig",
-     "05.12. 00:58"
-    ],
     [
      "Neuer Betrachter mit Filtern",
      "fertig",
@@ -31,24 +26,29 @@
      "05.12. 01:42"
     ],
     [
+     "Gesichtserkennung vorbereitet (läuft lokal)",
+     "fertig",
+     "05.12. 03:02"
+    ],
+    [
+     "GESICHTER_ERKENNEN.cmd starten (~2–4 Std.)",
+     "nutzer",
+     "wartet auf dich"
+    ],
+    [
      "89 Prüffälle im Betrachter entscheiden",
      "nutzer",
      "wartet auf dich"
     ],
     [
-     "Geburtsjahr und Lebensabschnitte nennen",
-     "nutzer",
-     "wartet auf dich"
-    ],
-    [
-     "Gesichtserkennung ja oder nein",
-     "nutzer",
-     "wartet auf dich"
+     "Namensvorschläge in den Betrachter einbauen",
+     "wartet",
+     "nach dem Lauf"
     ],
     [
      "Korrekturen einarbeiten, Anlässe neu bilden",
      "wartet",
-     "danach ~1 Std."
+     "danach"
     ],
     [
      "Später: Telegram, zweites Backup",
