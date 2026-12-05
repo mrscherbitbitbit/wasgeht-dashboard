@@ -3,71 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
 <title>Was geht – alle Chats</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%232fbf71'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%234cc9b0'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
-:root{--bg:#f4f3ef;--karte:#fff;--rand:rgba(0,0,0,.09);--text:#1d1d1b;--leise:#6b6a66;--stumm:#8d8c87;--neutral:#efeee9;--ok:#1f9d5b;--akzent:#2b6fd6;--warn:#b7791f;--rot:#c8443b;--lila:#7a55d6;--radius:8px}
-@media (prefers-color-scheme:dark){:root{--bg:#141414;--karte:#1f1f1f;--rand:rgba(255,255,255,.08);--text:#ececec;--leise:#a3a3a3;--stumm:#7c7c7c;--neutral:#2a2a2a;--ok:#46c487;--akzent:#6ea6ff;--warn:#e3a94b;--rot:#f07a70;--lila:#b69bff}}
+:root{--bg:#14161a;--karte:#1e2127;--tief:#171a1f;--rand:#2c3038;--linie:#262a31;--text:#eceef2;--hell:#d5d9e0;--leise:#9aa1ad;--grau:#6b7280;
+--laeuft:#6ca6f0;--dich:#f5a04a;--gpt:#b69bff;--ok:#4cc9b0;--rot:#f07068}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:1200px;margin:0 auto;padding:20px 16px 40px}
-header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:14px}
-h1{font-size:22px;font-weight:500;margin:0}
-.unter{color:var(--leise);font-size:13px}
-button{font:inherit;font-size:14px;padding:7px 14px;border-radius:var(--radius);border:1px solid var(--rand);background:var(--karte);color:var(--text);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
-button:hover{border-color:var(--leise)}
-.lage{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:16px}
-.zahl{background:var(--neutral);border-radius:var(--radius);padding:8px 12px}
-.zahl .n{font-size:12px;color:var(--leise)}.zahl .w{font-size:17px;font-weight:500;line-height:1.3}
-.filter{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
-.filter button{padding:4px 10px;font-size:13px;border-radius:999px}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--dich)}a:hover{color:#ffc37f}
+main{max-width:1280px;margin:0 auto;padding:28px 20px 48px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-bottom:16px}
+h1{font:700 28px/1.1 "Space Grotesk",sans-serif;margin:0}
+.unter{color:var(--leise);font-size:13px;flex:1 1 200px}
+button{font:500 14px Inter,sans-serif;color:var(--text);background:var(--karte);border:1px solid var(--rand);border-radius:8px;padding:10px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+button:hover{border-color:var(--leise)}button:disabled{opacity:.6;cursor:wait}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filter button{min-height:36px;padding:6px 12px;border-radius:18px;font-size:13px;color:var(--hell)}
 .filter button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
-.raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;align-items:start}
-.karte{background:var(--karte);border:1px solid var(--rand);border-radius:12px;padding:14px 16px}
-.karte.alt{border-color:var(--rot)}
-.kopf{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
-.kopf .t{font-weight:500;font-size:15px}.kopf .t a{color:inherit;text-decoration:none}.kopf .t a:hover{text-decoration:underline}
-.kopf .s{font-size:12px;color:var(--leise);white-space:nowrap}
-.marke{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:1px;background:var(--neutral);color:var(--leise)}
-.marke.laeuft{color:var(--akzent)}.marke.wartet_auf_dich{color:var(--warn)}.marke.wartet_auf_chatgpt{color:var(--lila)}.marke.fertig{color:var(--ok)}.marke.alt{color:var(--rot)}
-.zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
-.jetzt{font-size:13px;margin-bottom:6px}.jetzt span{color:var(--leise)}
-.schritt{display:flex;gap:8px;padding:5px 0;border-top:1px solid var(--rand);font-size:13px}
-.schritt i{font-size:16px;line-height:1.3}.schritt .x{flex:1;min-width:0}.schritt .z{color:var(--stumm);white-space:nowrap}
-.fertig i{color:var(--ok)}.laeuft i{color:var(--akzent)}.wartet i{color:var(--stumm)}.nutzer i{color:var(--warn)}.chatgpt i{color:var(--lila)}
-.fuss{font-size:12px;color:var(--stumm);margin-top:8px}
-.leer,.fehler{padding:30px;text-align:center;color:var(--leise)}.fehler{color:var(--rot)}
+.filter .p{width:10px;height:10px;border-radius:5px;display:inline-block}
+.filter .c{color:var(--leise);font-size:12px}.filter button[aria-pressed="true"] .c{color:var(--grau)}
+.raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px;align-items:start}
+.karte{background:var(--karte);border:1px solid var(--rand);border-radius:16px;overflow:hidden}
+.streifen{height:6px}
+.innen{padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.kopf{display:flex;align-items:flex-start;gap:10px}.kopf>div{flex:1;min-width:0}
+.projekt{font-size:12px;color:var(--leise)}
+.chat{font:700 20px/1.2 "Space Grotesk",sans-serif;margin-top:2px;overflow-wrap:anywhere}.chat a{color:inherit;text-decoration:none}.chat a:hover{text-decoration:underline}
+.pille{font-size:12px;font-weight:600;border-radius:12px;padding:4px 10px;white-space:nowrap}
+.jetzt{font-size:15px;line-height:1.45}
+.bis{display:flex;align-items:center;gap:10px;font-size:12px;color:#b6bcc6}.bis b{font-weight:600}
+.balken{flex:1;height:4px;background:var(--rand);border-radius:2px;overflow:hidden}.balken span{display:block;height:4px;border-radius:2px}
+.zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.kasten{background:var(--tief);border-radius:10px;padding:10px 12px;min-width:0}
+.kasten .n{font-size:11px;color:var(--leise)}.kasten .w{font:700 20px/1.25 "Space Grotesk",sans-serif;margin-top:2px;overflow-wrap:anywhere}.kasten .w.klein{font-size:16px}.kasten .u{font-size:11px;color:var(--leise)}
+.plan .oben{display:flex;justify-content:space-between;font-size:12px;color:var(--leise);margin-bottom:6px}
+.stuecke{display:flex;gap:4px}.stuecke span{flex:1;height:6px;border-radius:3px}
+.schritt{display:flex;gap:10px;align-items:center;font-size:13px;padding:7px 0;border-top:1px solid var(--linie)}
+.punkt{width:22px;height:22px;border-radius:11px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:13px;border:1.5px solid}
+.schritt .x{flex:1;min-width:0}.schritt.fertig .x{color:var(--leise)}
+.schritt .z{font-size:12px;color:var(--leise);white-space:nowrap}
+.ziel{display:flex;gap:8px;font-size:12px;color:#b6bcc6;background:var(--tief);border-radius:10px;padding:8px 12px}.ziel span:first-child{color:var(--leise)}.ziel span:last-child{font-weight:500}
+.fuss{display:flex;align-items:center;gap:14px;font-size:13px;flex-wrap:wrap}.fuss a{font-weight:600}.fuss .zeit{margin-left:auto;font-size:12px;color:var(--leise)}
+.leer,.fehler{padding:40px;text-align:center;color:var(--leise)}.fehler{color:var(--rot)}
 </style>
 </head>
 <body>
 <main>
 <header>
-  <div><h1>Was geht</h1><div class="unter">Regie-Status aller Chats · <span id="geladen">wird geladen …</span></div></div>
+  <h1>Was geht</h1>
+  <div class="unter" id="geladen">wird geladen …</div>
   <button id="neu" type="button"><i class="ti ti-refresh" aria-hidden="true"></i>Aktualisieren</button>
 </header>
-<section class="lage" id="lage" aria-label="Lage"></section>
-<div class="filter" id="filter" role="group" aria-label="Filter">
-  <button type="button" data-f="" aria-pressed="true">Alle</button>
-  <button type="button" data-f="laeuft" aria-pressed="false">Läuft</button>
-  <button type="button" data-f="wartet_auf_dich" aria-pressed="false">Wartet auf dich</button>
-  <button type="button" data-f="wartet_auf_chatgpt" aria-pressed="false">Wartet auf ChatGPT</button>
-  <button type="button" data-f="alt" aria-pressed="false">Hängt vielleicht</button>
-</div>
+<div class="filter" id="filter" role="group" aria-label="Filter"></div>
 <section class="raster" id="raster" aria-live="polite"></section>
 </main>
 <script>
-const ZUSTAND = { laeuft: 'läuft', wartet_auf_dich: 'wartet auf dich', wartet_auf_chatgpt: 'wartet auf ChatGPT', pause: 'Pause', fertig: 'fertig' };
-const SYMBOL = { fertig: 'ti-check', laeuft: 'ti-player-play', wartet: 'ti-clock', nutzer: 'ti-user', chatgpt: 'ti-brush' };
-const RANG = { wartet_auf_dich: 0, laeuft: 1, wartet_auf_chatgpt: 2, pause: 3, fertig: 4 };
+const Z = {
+  laeuft: ['läuft', '--laeuft', '#0b1f3a'],
+  wartet_auf_dich: ['wartet auf dich', '--dich', '#2a1600'],
+  wartet_auf_chatgpt: ['wartet auf ChatGPT', '--gpt', '#1e1240'],
+  pause: ['Pause', '--grau', '#eceef2'],
+  fertig: ['fertig', '--ok', '#06231d'],
+  alt: ['hängt?', '--rot', '#3a0c09']
+};
+const S = { fertig: ['ti-check', '--ok', 1], laeuft: ['ti-player-play', '--laeuft', 0], wartet: ['ti-clock', '--grau', 0], nutzer: ['ti-user', '--dich', 1], chatgpt: ['ti-brush', '--gpt', 1] };
+const RANG = { alt: 0, wartet_auf_dich: 1, laeuft: 2, wartet_auf_chatgpt: 3, pause: 4, fertig: 5 };
 const ALT_MIN = 90, PUFFER_MIN = 20;
 const REPO = 'mrscherbitbitbit/wasgeht-dashboard', QUELLE = 'https://api.github.com/repos/' + REPO + '/contents/alle.json';
 let daten = [], filter = '';
+const v = (n) => 'var(' + n + ')';
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const alter = (iso) => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return isNaN(m) ? null : m; };
 const alterText = (m) => m == null ? '?' : m < 1 ? 'gerade eben' : m < 60 ? 'vor ' + m + ' min' : m < 1440 ? 'vor ' + Math.round(m / 60) + ' h' : 'vor ' + Math.round(m / 1440) + ' Tagen';
+const bisText = (m) => m < 60 ? m + ' min' : m < 1440 ? Math.round(m / 60) + ' h' : Math.round(m / 1440) + ' Tagen';
 const uhr = (d) => d.toLocaleString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
-const istAlt = (s) => { if (s.zustand !== 'laeuft' && s.zustand !== 'wartet_auf_chatgpt') return false; const b = s.bis ? alter(s.bis) : null; return b != null ? b > PUFFER_MIN : (alter(s.aktualisiert) ?? 0) > ALT_MIN; };
+const hhmm = (d) => d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+const laufend = (s) => s.zustand === 'laeuft' || s.zustand === 'wartet_auf_chatgpt';
+const istAlt = (s) => { if (!laufend(s)) return false; const b = s.bis ? alter(s.bis) : null; return b != null ? b > PUFFER_MIN : (alter(s.aktualisiert) ?? 0) > ALT_MIN; };
+const zustand = (s) => istAlt(s) ? 'alt' : (Z[s.zustand] ? s.zustand : 'pause');
+const link = (href, text) => { const a = el('a', null, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+const sicher = (u) => typeof u === 'string' && /^https:\/\//.test(u);
 
 async function laden() {
   const knopf = document.getElementById('neu'); knopf.disabled = true;
@@ -76,7 +95,7 @@ async function laden() {
     if (!r.ok) r = await fetch('https://raw.githubusercontent.com/' + REPO + '/main/alle.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
     const j = await r.json(); daten = Array.isArray(j) ? j : (j.chats || []);
-    document.getElementById('geladen').textContent = 'geladen ' + new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + (j.gebaut ? ' · zusammengefasst ' + uhr(new Date(j.gebaut)) : '');
+    document.getElementById('geladen').textContent = daten.length + (daten.length === 1 ? ' Chat' : ' Chats') + ' · geladen ' + hhmm(new Date());
     zeichnen();
   } catch (e) {
     document.getElementById('raster').replaceChildren(el('div', 'fehler', 'Konnte die Daten nicht laden (' + e.message + '). Gleich noch mal auf „Aktualisieren“ tippen.'));
@@ -84,44 +103,83 @@ async function laden() {
 }
 
 function zeichnen() {
-  const lage = document.getElementById('lage');
-  const n = (z) => daten.filter((s) => s.zustand === z && !istAlt(s)).length;
-  const alt = daten.filter(istAlt).length;
-  const wecker = daten.map((s) => s.wecker_zeit && new Date(s.wecker_zeit)).filter((d) => d && d > Date.now()).sort((a, b) => a - b)[0];
-  const kachel = (name, wert) => { const k = el('div', 'zahl'); k.append(el('div', 'n', name), el('div', 'w', wert)); return k; };
-  lage.replaceChildren(kachel('Chats', String(daten.length)), kachel('Läuft gerade', String(n('laeuft'))), kachel('Wartet auf dich', String(n('wartet_auf_dich'))), kachel('Wartet auf ChatGPT', String(n('wartet_auf_chatgpt'))),
-    kachel('Hängt vielleicht', String(alt)), kachel('Nächster Wecker', wecker ? uhr(wecker) : '—'));
-  const liste = daten.filter((s) => !filter || (filter === 'alt' ? istAlt(s) : s.zustand === filter && !istAlt(s)))
-    .sort((a, b) => (istAlt(b) - istAlt(a)) || ((RANG[a.zustand] ?? 9) - (RANG[b.zustand] ?? 9)) || (new Date(b.aktualisiert) - new Date(a.aktualisiert)));
+  const f = document.getElementById('filter');
+  const knopf = (key, name, farbe, zahl) => {
+    const b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(filter === key));
+    if (farbe) { const p = el('span', 'p'); p.style.background = v(farbe); b.append(p); }
+    b.append(name); if (zahl != null) b.append(el('span', 'c', String(zahl)));
+    b.addEventListener('click', () => { filter = key; zeichnen(); }); return b;
+  };
+  const anz = (k) => daten.filter((s) => zustand(s) === k).length;
+  f.replaceChildren(knopf('', 'Alle', null, daten.length), ...Object.keys(Z).filter((k) => k !== 'alt' || anz('alt')).map((k) => knopf(k, Z[k][0], Z[k][1], anz(k))));
+  const liste = daten.filter((s) => !filter || zustand(s) === filter)
+    .sort((a, b) => (RANG[zustand(a)] - RANG[zustand(b)]) || (new Date(b.aktualisiert) - new Date(a.aktualisiert)));
   const raster = document.getElementById('raster');
   if (!liste.length) { raster.replaceChildren(el('div', 'leer', daten.length ? 'Nichts in diesem Filter.' : 'Noch kein Chat hat einen Status geschickt.')); return; }
   raster.replaceChildren(...liste.map(karte));
 }
 
 function karte(s) {
-  const a = istAlt(s), k = el('article', 'karte' + (a ? ' alt' : ''));
-  const kopf = el('div', 'kopf'), t = el('span', 't');
-  if (s.link && /^https:\/\//.test(s.link)) { const l = el('a', null, s.chat || '?'); l.href = s.link; l.target = '_blank'; l.rel = 'noopener'; t.append(l); } else t.textContent = s.chat || '?';
-  const z = a ? 'alt' : s.zustand; t.append(el('span', 'marke ' + (z || ''), a ? 'hängt?' : (ZUSTAND[s.zustand] || s.zustand || '')));
-  kopf.append(t, el('span', 's', alterText(alter(s.aktualisiert)))); k.append(kopf);
-  const zwei = el('div', 'zwei'), kz = (n, w) => { const b = el('div', 'zahl'); b.append(el('div', 'n', n), el('div', 'w', w)); return b; };
-  zwei.append(kz((s.kennzahl || [])[0] || 'Kennzahl', (s.kennzahl || [])[1] || '—'), kz('Nächster Wecker', s.wecker || 'kein Wecker'));
-  k.append(zwei);
-  if (s.jetzt) { const j = el('div', 'jetzt'); j.append(el('span', null, 'Jetzt: '), s.jetzt); k.append(j); }
-  for (const [text, st, zeit] of (s.schritte || [])) {
-    const r = el('div', 'schritt ' + (st || 'wartet')); const i = el('i', 'ti ' + (SYMBOL[st] || 'ti-clock')); i.setAttribute('aria-hidden', 'true');
-    r.append(i, el('span', 'x', text), el('span', 'z', zeit || '')); k.append(r);
+  const z = zustand(s), [zName, zFarbe, zText] = Z[z];
+  const k = el('article', 'karte'), st = el('div', 'streifen'); st.style.background = v(zFarbe);
+  const innen = el('div', 'innen'); k.append(st, innen);
+
+  const kopf = el('div', 'kopf'), links = el('div');
+  if (s.projekt && s.projekt !== s.chat) links.append(el('div', 'projekt', s.projekt));
+  const chat = el('div', 'chat'); if (sicher(s.link)) chat.append(link(s.link, s.chat || '?')); else chat.textContent = s.chat || '?';
+  links.append(chat);
+  const pille = el('span', 'pille', zName); pille.style.background = v(zFarbe); pille.style.color = zText;
+  kopf.append(links, pille); innen.append(kopf);
+
+  if (s.jetzt) innen.append(el('div', 'jetzt', s.jetzt));
+
+  if (laufend(s) && s.bis) {
+    const ende = new Date(s.bis), start = new Date(s.aktualisiert);
+    if (!isNaN(ende)) {
+      const rest = Math.round((ende - Date.now()) / 60000);
+      const anteil = Math.max(0, Math.min(1, (Date.now() - start) / (ende - start || 1)));
+      const b = el('div', 'bis'), t = el('b', null, 'bis ~' + hhmm(ende)); t.style.color = v(zFarbe);
+      const bal = el('div', 'balken'), fill = el('span'); fill.style.width = Math.round(anteil * 100) + '%'; fill.style.background = v(zFarbe); bal.append(fill);
+      b.append(t, bal, el('span', null, rest >= 0 ? 'noch ' + bisText(rest) : bisText(-rest) + ' drüber')); innen.append(b);
+    }
   }
-  const fuss = [s.ziel, s.projekt && s.projekt !== s.chat ? 'Projekt: ' + s.projekt : null].filter(Boolean).join(' · ');
-  if (fuss) k.append(el('div', 'fuss', fuss));
-  if (s.dashboard && /^https:\/\//.test(s.dashboard)) { const d = el('div', 'fuss'); const l = el('a', null, 'Dashboard öffnen'); l.href = s.dashboard; l.target = '_blank'; l.rel = 'noopener'; l.style.color = 'inherit'; d.append(l); k.append(d); }
+
+  const zwei = el('div', 'zwei');
+  const kz = el('div', 'kasten'); kz.append(el('div', 'n', (s.kennzahl || [])[0] || 'Kennzahl'), el('div', 'w', (s.kennzahl || [])[1] || '—'));
+  const wk = el('div', 'kasten'); wk.append(el('div', 'n', 'Nächster Wecker'), el('div', 'w klein', s.wecker || 'kein Wecker'));
+  const wz = s.wecker_zeit ? new Date(s.wecker_zeit) : null;
+  if (wz && !isNaN(wz)) { const m = Math.round((wz - Date.now()) / 60000); wk.append(el('div', 'u', m > 0 ? 'in ' + bisText(m) : 'fällig')); }
+  zwei.append(kz, wk); innen.append(zwei);
+
+  const schritte = Array.isArray(s.schritte) ? s.schritte : [];
+  if (schritte.length) {
+    const plan = el('div', 'plan'), oben = el('div', 'oben'), fertig = schritte.filter((x) => x[1] === 'fertig').length;
+    oben.append(el('span', null, 'Plan'), el('span', null, fertig + ' von ' + schritte.length + ' fertig'));
+    const stuecke = el('div', 'stuecke');
+    for (const x of schritte) { const p = el('span'); p.style.background = x[1] === 'wartet' || !S[x[1]] ? v('--rand') : v(S[x[1]][1]); stuecke.append(p); }
+    plan.append(oben, stuecke); innen.append(plan);
+    const box = el('div');
+    for (const [text, art, zeit] of schritte) {
+      const [ic, farbe, voll] = S[art] || S.wartet;
+      const r = el('div', 'schritt ' + (S[art] ? art : 'wartet')), p = el('span', 'punkt'), i = el('i', 'ti ' + ic);
+      i.setAttribute('aria-hidden', 'true'); p.append(i); p.style.borderColor = v(farbe);
+      if (voll) { p.style.background = v(farbe); p.style.color = '#14161a'; } else p.style.color = v(farbe);
+      const zt = el('span', 'z', zeit || ''); if (art === 'nutzer' || art === 'chatgpt' || art === 'laeuft') zt.style.color = v(farbe);
+      r.append(p, el('span', 'x', text || ''), zt); box.append(r);
+    }
+    innen.append(box);
+  }
+
+  if (s.ziel) { const zi = el('div', 'ziel'); zi.append(el('span', null, 'Ziel'), el('span', null, String(s.ziel).replace(/^Ziel:\s*/, ''))); innen.append(zi); }
+
+  const fuss = el('div', 'fuss');
+  if (sicher(s.link)) fuss.append(link(s.link, 'Zum Chat'));
+  if (sicher(s.dashboard)) fuss.append(link(s.dashboard, 'Dashboard'));
+  fuss.append(el('span', 'zeit', alterText(alter(s.aktualisiert)))); innen.append(fuss);
   return k;
 }
 
 document.getElementById('neu').addEventListener('click', laden);
-for (const b of document.querySelectorAll('#filter button')) b.addEventListener('click', () => {
-  for (const x of document.querySelectorAll('#filter button')) x.setAttribute('aria-pressed', String(x === b)); filter = b.dataset.f; zeichnen();
-});
 laden(); setInterval(laden, 180000); setInterval(zeichnen, 60000);
 </script>
 </body>
