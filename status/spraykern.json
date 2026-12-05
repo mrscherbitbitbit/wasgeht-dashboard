@@ -2,46 +2,41 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T04:15:00+01:00",
+ "aktualisiert": "2026-12-05T04:29:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-05T04:30:00+01:00",
+ "bis": "2026-12-05T04:58:00+01:00",
  "kennzahl": [
   "Auf der Brille",
-  "0.307"
+  "0.307 (0.308 im Bau)"
  ],
- "wecker": "04:27 (Karte prüfen)",
- "wecker_zeit": "2026-12-05T04:27:00+01:00",
- "jetzt": "Karte 64 CJ-Felder auf 0.307 läuft (sind die 8 roten Felder jetzt grün?).",
+ "wecker": "04:45 (Bau prüfen)",
+ "wecker_zeit": "2026-12-05T04:45:00+01:00",
+ "jetzt": "0.308 wird gebaut: Renderskala im CJ höchstens 1,0, Nebel reagiert doppelt so schnell.",
  "schritte": [
   [
-   "Karte 64 CJ-Felder: 48 grün, 8 gelb, 8 rot (Innenring 52–58 B/s)",
-   "fertig",
-   "01:52"
-  ],
-  [
-   "8 Sprüher in allen Orten: Stationen 71,6–72 B/s, Cité 52,9, Farbe mit 0.306 sauber",
+   "8 Sprüher in allen Orten: Stationen 71,6–72 B/s, Cité 52,9",
    "fertig",
    "03:29"
   ],
   [
-   "Innenstadt gemessen: Sichtweite 150 m → 71,7 B/s, 120 m → GPU 7,7 ms",
+   "0.307: Sichtweite folgt GPU – Karte: 0 rot (vorher 8), 53 grün, 11 gelb",
    "fertig",
-   "03:32"
+   "04:26"
   ],
   [
-   "0.307 gebaut (24,0 min) und aufgespielt",
-   "fertig",
-   "04:13"
-  ],
-  [
-   "Karte 64 Felder neu auf 0.307",
+   "0.308 bauen (Renderskala-Grenze im CJ)",
    "laeuft",
-   "bis ~04:30"
+   "bis ~04:58"
+  ],
+  [
+   "Karte 64 Felder auf 0.308",
+   "wartet",
+   "~05:12"
   ],
   [
    "Neustart 1:1, CJ ganz bemalt, jeder Ort ganz bemalt",
    "wartet",
-   "bis ~09:30"
+   "bis ~10:00"
   ],
   [
    "Rundreise, Standardtest, Bericht",
