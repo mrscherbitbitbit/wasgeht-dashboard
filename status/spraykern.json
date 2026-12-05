@@ -2,44 +2,39 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T05:32:00+01:00",
- "zustand": "pause",
+ "aktualisiert": "2026-12-05T09:41:00+01:00",
+ "zustand": "wartet_auf_dich",
  "bis": "",
  "kennzahl": [
   "Auf der Brille",
   "0.308"
  ],
- "wecker": "05:40 (PC erneut versuchen)",
- "wecker_zeit": "2026-12-05T05:40:00+01:00",
- "jetzt": "PC seit ~05:30 nicht erreichbar (Brücke getrennt) – Tests t_neu308 und t_karte308b laufen dort evtl. weiter; ich versuche es alle 10 min.",
+ "wecker": "09:50 (Brille prüfen)",
+ "wecker_zeit": "2026-12-05T09:50:00+01:00",
+ "jetzt": "PC wieder da, aber die Brille ist nicht verbunden – bitte Quest einschalten/aufwecken (Power-Taste), am Kabel lassen.",
  "schritte": [
   [
-   "0.307: Sichtweite folgt GPU – Karte 0 rot, 53 grün",
-   "fertig",
-   "04:26"
-  ],
-  [
-   "0.308: Karte 57 grün, 7 gelb (D3/E3/D5 ~61,5 B/s)",
+   "0.308: Karte 57 grün, 7 gelb",
    "fertig",
    "05:08"
   ],
   [
-   "Neustart 1:1 (t_neu308), dann Karte mit Skala 0,9 (t_karte308b)",
-   "laeuft",
-   "PC nicht erreichbar"
+   "Neustart 1:1: EW5 700/700, Cité 1065/1065 ✔ · Backjump ✔",
+   "fertig",
+   "05:19"
   ],
   [
-   "0.309 (CJ Skala fest 0,9) – fertig geschrieben",
+   "PC 05:29–09:35 aus, Brille seitdem weg",
+   "nutzer",
+   "Brille einschalten"
+  ],
+  [
+   "Karte mit Skala 0,9 (t_karte308b), dann 0.309",
    "wartet",
-   "nach t_karte308b"
+   "nach der Brille"
   ],
   [
-   "CJ ganz bemalt, jeder Ort ganz bemalt",
-   "wartet",
-   "bis ~10:30"
-  ],
-  [
-   "Rundreise, Standardtest, Bericht",
+   "t_standard + Bericht",
    "wartet",
    "bis 11:45"
   ]
