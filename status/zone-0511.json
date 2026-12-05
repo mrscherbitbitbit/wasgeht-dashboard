@@ -1,0 +1,43 @@
+{
+ "chat": "Zone 0511 – Malstand & Malwerkstatt",
+ "projekt": "Zone 0511",
+ "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
+ "aktualisiert": "2026-12-05T02:29:00+01:00",
+ "zustand": "pause",
+ "kennzahl": [
+  "Karte fertig",
+  "13,7 %"
+ ],
+ "wecker": "Sa 05.12., 21:12",
+ "wecker_zeit": "2026-12-05T21:12:00+01:00",
+ "jetzt": "Nichts läuft – ChatGPT-Limit bis 21:09, Warteschlangen gesichert.",
+ "schritte": [
+  [
+   "Malstand-Dashboard v2 online",
+   "fertig",
+   "05.12. 00:20"
+  ],
+  [
+   "Skill Fortschritts-Dashboard",
+   "fertig",
+   "05.12. 01:07"
+  ],
+  [
+   "Malwerkstatt neu starten (19 Aufträge + Laufzyklen)",
+   "wartet",
+   "21:12"
+  ],
+  [
+   "Bilder abholen, einbauen, Dashboard aktualisieren",
+   "wartet",
+   "~22:30"
+  ],
+  [
+   "Laufzyklen zombie_3–7 ins Spiel",
+   "wartet",
+   "danach"
+  ]
+ ],
+ "ziel": "Karte, Nacht und Laufzyklen fertig malen",
+ "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA"
+}
