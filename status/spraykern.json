@@ -2,46 +2,36 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T20:30:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-06T08:30:00+01:00",
+ "aktualisiert": "2026-12-05T21:30:00+01:00",
+ "zustand": "wartet_auf_dich",
+ "bis": "",
  "kennzahl": [
   "Version",
-  "0.311 auf der Brille"
+  "0.311"
  ],
  "wecker": "Erste Felder 0.311 prüfen",
  "wecker_zeit": "2026-12-05T20:45:00+01:00",
- "jetzt": "Neuer Durchgang auf 0.311: echte Bildgrößen, 8 Sprüher je Feld, Innenring zuerst. Plan „Innenring only“ wartet auf Martin.",
+ "jetzt": "Tests angehalten – Welt wird erst fertig gebaut. Warte auf Martins Liste mit Welt-Änderungen.",
  "schritte": [
   [
-   "Sprüh-Fix bestätigt: 72 B/s bis Feld G2 (vorher 24)",
+   "Dashboard: Ampel mit 5 Stufen und 6 Fragen",
    "fertig",
-   "20:05"
+   "21:30"
   ],
   [
-   "0.311 auf der Brille (Testbilder echte Größe)",
+   "Tests angehalten (Teil 1 läuft bis ~22:50 aus)",
    "fertig",
-   "20:26"
+   "21:26"
   ],
   [
-   "Oceanwide 8 Sprüher",
-   "laeuft",
-   "ab 20:30"
-  ],
-  [
-   "Neuer Durchgang: 64 Felder, Innenring zuerst (~11 h)",
-   "wartet",
-   "ab ~20:45"
-  ],
-  [
-   "Plan „Innenring only“ (0.312)",
+   "Welt-Änderungen sammeln (Traumyard NO, Abfahrt + Brücken NW, Innenring only)",
    "nutzer",
-   "20:14"
+   ""
   ],
   [
-   "Stadt maximal + Dauer + Neustart",
+   "Welt fest bauen, dann alle Tests von 0",
    "wartet",
-   "morgen früh"
+   ""
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
