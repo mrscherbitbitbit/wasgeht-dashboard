@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T16:57:11+00:00",
+ "gebaut": "2026-12-05T17:04:59+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,44 +285,44 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-05T17:29:00+01:00",
+   "aktualisiert": "2026-12-05T18:06:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-05T19:30:00+01:00",
+   "bis": "2026-12-05T23:30:00+01:00",
    "kennzahl": [
-    "Version",
-    "0.310 auf der Brille"
+    "Härtetest CJ",
+    "Stufe 2 von 5"
    ],
-   "wecker": "Tests 0.310 auswerten",
-   "wecker_zeit": "2026-12-05T17:45:00+01:00",
-   "jetzt": "0.310 auf der Brille (17:25). Tests laufen: Karte, Mitte klein, dann alle CJ-Felder.",
+   "wecker": "Feld A1 auswerten",
+   "wecker_zeit": "2026-12-05T18:20:00+01:00",
+   "jetzt": "Härtetest Concrete Jungle: Stufe 2 – je Feld 8 Sprüher, Farbe bleibt liegen.",
    "schritte": [
     [
-     "Befund: Sprühen wird mit jedem Feld langsamer, Fix in 0.310",
-     "fertig",
-     "16:35"
-    ],
-    [
-     "Bau 0.310 (Mitte klein + Sprüh-Fix)",
+     "0.310 auf der Brille",
      "fertig",
      "17:25"
     ],
     [
-     "c_karte310: alle 64 Felder leer",
+     "Stufe 1 leer: 63 grün, 1 gelb, 0 rot",
+     "fertig",
+     "17:40"
+    ],
+    [
+     "Mitte klein: Turm 12/Barre 5, 8 Sprüher 72 B/s",
+     "fertig",
+     "18:00"
+    ],
+    [
+     "Stufe 2: 64 Felder mit 8 Sprühern, Stadt füllt sich",
      "laeuft",
-     "ab 17:29"
+     "ab 18:01"
     ],
     [
-     "c_mitte310: Turm/Barre Fotos, Fahrstuhl, 8 Sprüher",
+     "Stufe 3–5: halb voll, maximal voll, Dauer/Neustart",
      "wartet",
-     "~17:45"
+     "ab ~23:30"
     ],
     [
-     "d_feld310_1–4: jedes CJ-Feld",
-     "wartet",
-     "ab ~18:00"
-    ],
-    [
-     "Oceanwide, ganz bemalt, Etagen-Test",
+     "Andere Orte ganz bemalt, Etagen-Test",
      "wartet",
      "danach"
     ]
