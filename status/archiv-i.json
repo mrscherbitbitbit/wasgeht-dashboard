@@ -2,33 +2,33 @@
  "chat": "Archiv I: – Sortieren und Erfassen",
  "projekt": "Archiv I:",
  "link": "https://claude.ai/code/session_018Ru99Khxz1M81QvZmxEReT",
- "aktualisiert": "2026-12-05T03:03:00+01:00",
+ "aktualisiert": "2026-12-05T11:52:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Archiv fertig",
-  "80 %"
+  "Gesichter erkannt",
+  "24.302"
  ],
  "wecker": "keiner",
  "wecker_zeit": "",
- "jetzt": "Gesichtserkennung ist vorbereitet – wartet, bis du GESICHTER_ERKENNEN.cmd startest.",
+ "jetzt": "Gesichtserkennung fertig, Vorschläge sind im Betrachter – wartet auf dich zum Bestätigen.",
  "schritte": [
-  [
-   "Neuer Betrachter mit Filtern",
-   "fertig",
-   "05.12. 01:14"
-  ],
   [
    "Fortschritts-Dashboard",
    "fertig",
    "05.12. 01:42"
   ],
   [
-   "Gesichtserkennung vorbereitet (läuft lokal)",
+   "Gesichtserkennung: 43.319 Fotos durchsucht",
    "fertig",
-   "05.12. 03:02"
+   "05.12. 04:27"
   ],
   [
-   "GESICHTER_ERKENNEN.cmd starten (~2–4 Std.)",
+   "Vorschläge im Betrachter (✓ / ×)",
+   "fertig",
+   "05.12. 11:50"
+  ],
+  [
+   "Vorschläge stichprobenartig bestätigen",
    "nutzer",
    "wartet auf dich"
   ],
@@ -36,11 +36,6 @@
    "89 Prüffälle im Betrachter entscheiden",
    "nutzer",
    "wartet auf dich"
-  ],
-  [
-   "Namensvorschläge in den Betrachter einbauen",
-   "wartet",
-   "nach dem Lauf"
   ],
   [
    "Korrekturen einarbeiten, Anlässe neu bilden",
