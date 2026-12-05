@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-05T10:55:51+00:00",
+ "gebaut": "2026-12-05T11:11:41+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -355,30 +355,20 @@
    "chat": "Zone 0511 – Malstand & Malwerkstatt",
    "projekt": "Zone 0511",
    "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
-   "aktualisiert": "2026-12-05T11:35:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-05T12:12:00+01:00",
+   "zustand": "pause",
    "kennzahl": [
-    "Gemini-Bilder",
-    "27/72"
+    "Gemini-Versuch",
+    "abgebrochen"
    ],
-   "wecker": "Sa 12:30",
-   "wecker_zeit": "2026-12-05T12:30:00+01:00",
-   "jetzt": "Gemini wartet aufs Stundenlimit und malt dann weiter. Zwischenstand liegt als kreislauf_gemini.html im Spiel-Ordner.",
+   "wecker": "Sa 21:12 Malwerkstatt-Neustart",
+   "wecker_zeit": "2026-12-05T21:12:00+01:00",
+   "jetzt": "Gemini-Versuch abgebrochen, ChatGPT-Bilder bleiben. Malwerkstatt startet 21:12 neu.",
    "schritte": [
     [
      "Zombies in GTA 0511 abgelegt (0.4.50b)",
      "fertig",
      "11:10"
-    ],
-    [
-     "Gemini-Zwischenstand (27 Bilder) auf den PC",
-     "fertig",
-     "11:33"
-    ],
-    [
-     "Gemini-Nachbau: restliche 45 Bilder",
-     "laeuft",
-     "bis ~15:00"
     ],
     [
      "Sounds aussuchen",
@@ -389,11 +379,16 @@
      "Malwerkstatt (ChatGPT) neu starten",
      "wartet",
      "21:12"
+    ],
+    [
+     "Gemini-Vergleich abgebrochen (unbrauchbar)",
+     "fertig",
+     "12:12"
     ]
    ],
    "ziel": "Karte, Nacht und Laufzyklen fertig malen",
    "dashboard": "https://claude.ai/artifact/K4SoTvkHGiijwHM6USYMCA",
-   "bis": "2026-12-05T15:00:00+01:00",
+   "bis": "",
    "datei": "zone-0511.json"
   }
  ]
