@@ -2,45 +2,40 @@
  "chat": "SprayKern – Zug-Chat",
  "projekt": "SprayKern Züge",
  "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
- "aktualisiert": "2026-12-05T07:07:00+01:00",
+ "aktualisiert": "2026-12-05T09:40:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Fertig seit 16:30",
-  "23 Züge, 70 offen"
+  "Fertig",
+  "29 Züge, 65 offen"
  ],
  "wecker": "Sa 10:08 (Log prüfen)",
  "wecker_zeit": "2026-12-05T10:08:00+01:00",
- "jetzt": "Dein PC war um 07:07 nicht erreichbar (Ruhezustand oder Claude-App zu?). Ob er weiterbaut, sehe ich nicht.",
+ "jetzt": "PC ist um 05:29 abgestürzt (bei R38). R38 ist neu eingereiht. Wartet darauf, dass Martin die v4-bat neu startet.",
  "schritte": [
   [
-   "Montreal MR-73 geliefert",
+   "New York R30/R42/R10 geliefert",
    "fertig",
-   "02:18"
+   "05:05"
   ],
   [
-   "Moskau Metro geliefert",
+   "PC-Absturz bei R38",
    "fertig",
-   "02:33"
+   "05:29"
   ],
   [
-   "PC aufwecken, Claude-App öffnen",
+   "Zugbau_starten_v4.bat neu starten",
    "nutzer",
    "wartet auf dich"
   ],
   [
-   "New York (17 Züge)",
+   "New York R44 bis Wien",
    "wartet",
-   "läuft vermutlich"
+   "~20 min je Zug"
   ],
   [
-   "Log prüfen, Fehler neu einreihen",
+   "R38 Neubau (v4b)",
    "wartet",
-   "10:08"
-  ],
-  [
-   "Oslo bis Wien + v17b-Neubauten",
-   "wartet",
-   "bis ~So"
+   "am Ende"
   ],
   [
    "Ordnerliste für die Regie",
