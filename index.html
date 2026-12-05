@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Was geht – alle Chats</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%232fbf71'/></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+:root{--bg:#f4f3ef;--karte:#fff;--rand:rgba(0,0,0,.09);--text:#1d1d1b;--leise:#6b6a66;--stumm:#8d8c87;--neutral:#efeee9;--ok:#1f9d5b;--akzent:#2b6fd6;--warn:#b7791f;--rot:#c8443b;--radius:8px}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--karte:#1f1f1f;--rand:rgba(255,255,255,.08);--text:#ececec;--leise:#a3a3a3;--stumm:#7c7c7c;--neutral:#2a2a2a;--ok:#46c487;--akzent:#6ea6ff;--warn:#e3a94b;--rot:#f07a70}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1200px;margin:0 auto;padding:20px 16px 40px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:14px}
+h1{font-size:22px;font-weight:500;margin:0}
+.unter{color:var(--leise);font-size:13px}
+button{font:inherit;font-size:14px;padding:7px 14px;border-radius:var(--radius);border:1px solid var(--rand);background:var(--karte);color:var(--text);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+button:hover{border-color:var(--leise)}
+.lage{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:16px}
+.zahl{background:var(--neutral);border-radius:var(--radius);padding:8px 12px}
+.zahl .n{font-size:12px;color:var(--leise)}.zahl .w{font-size:17px;font-weight:500;line-height:1.3}
+.filter{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.filter button{padding:4px 10px;font-size:13px;border-radius:999px}
+.filter button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;align-items:start}
+.karte{background:var(--karte);border:1px solid var(--rand);border-radius:12px;padding:14px 16px}
+.karte.alt{border-color:var(--rot)}
+.kopf{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
+.kopf .t{font-weight:500;font-size:15px}.kopf .t a{color:inherit;text-decoration:none}.kopf .t a:hover{text-decoration:underline}
+.kopf .s{font-size:12px;color:var(--leise);white-space:nowrap}
+.marke{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:1px;background:var(--neutral);color:var(--leise)}
+.marke.laeuft{color:var(--akzent)}.marke.wartet_auf_dich{color:var(--warn)}.marke.fertig{color:var(--ok)}.marke.alt{color:var(--rot)}
+.zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.jetzt{font-size:13px;margin-bottom:6px}.jetzt span{color:var(--leise)}
+.schritt{display:flex;gap:8px;padding:5px 0;border-top:1px solid var(--rand);font-size:13px}
+.schritt i{font-size:16px;line-height:1.3}.schritt .x{flex:1;min-width:0}.schritt .z{color:var(--stumm);white-space:nowrap}
+.fertig i{color:var(--ok)}.laeuft i{color:var(--akzent)}.wartet i{color:var(--stumm)}.nutzer i{color:var(--warn)}
+.fuss{font-size:12px;color:var(--stumm);margin-top:8px}
+.leer,.fehler{padding:30px;text-align:center;color:var(--leise)}.fehler{color:var(--rot)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>Was geht</h1><div class="unter">Regie-Status aller Chats · <span id="geladen">wird geladen …</span></div></div>
+  <button id="neu" type="button"><i class="ti ti-refresh" aria-hidden="true"></i>Aktualisieren</button>
+</header>
+<section class="lage" id="lage" aria-label="Lage"></section>
+<div class="filter" id="filter" role="group" aria-label="Filter">
+  <button type="button" data-f="" aria-pressed="true">Alle</button>
+  <button type="button" data-f="laeuft" aria-pressed="false">Läuft</button>
+  <button type="button" data-f="wartet_auf_dich" aria-pressed="false">Wartet auf dich</button>
+  <button type="button" data-f="alt" aria-pressed="false">Veraltet</button>
+</div>
+<section class="raster" id="raster" aria-live="polite"></section>
+</main>
+<script>
+const ZUSTAND = { laeuft: 'läuft', wartet_auf_dich: 'wartet auf dich', pause: 'Pause', fertig: 'fertig' };
+const SYMBOL = { fertig: 'ti-check', laeuft: 'ti-player-play', wartet: 'ti-clock', nutzer: 'ti-user' };
+const RANG = { laeuft: 0, wartet_auf_dich: 1, pause: 2, fertig: 3 };
+const ALT_MIN = 30;
+let daten = [], filter = '';
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const alter = (iso) => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return isNaN(m) ? null : m; };
+const alterText = (m) => m == null ? '?' : m < 1 ? 'gerade eben' : m < 60 ? 'vor ' + m + ' min' : m < 1440 ? 'vor ' + Math.round(m / 60) + ' h' : 'vor ' + Math.round(m / 1440) + ' Tagen';
+const uhr = (d) => d.toLocaleString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+const istAlt = (s) => s.zustand === 'laeuft' && (alter(s.aktualisiert) ?? 0) > ALT_MIN;
+
+async function laden() {
+  const knopf = document.getElementById('neu'); knopf.disabled = true;
+  try {
+    const r = await fetch('alle.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json(); daten = Array.isArray(j) ? j : (j.chats || []);
+    document.getElementById('geladen').textContent = 'geladen ' + new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + (j.gebaut ? ' · Stand der Seite ' + uhr(new Date(j.gebaut)) : '');
+    zeichnen();
+  } catch (e) {
+    document.getElementById('raster').replaceChildren(el('div', 'fehler', 'Konnte die Daten nicht laden (' + e.message + '). Gleich noch mal auf „Aktualisieren“ tippen.'));
+  } finally { knopf.disabled = false; }
+}
+
+function zeichnen() {
+  const lage = document.getElementById('lage');
+  const n = (z) => daten.filter((s) => s.zustand === z && !istAlt(s)).length;
+  const alt = daten.filter(istAlt).length;
+  const wecker = daten.map((s) => s.wecker_zeit && new Date(s.wecker_zeit)).filter((d) => d && d > Date.now()).sort((a, b) => a - b)[0];
+  const kachel = (name, wert) => { const k = el('div', 'zahl'); k.append(el('div', 'n', name), el('div', 'w', wert)); return k; };
+  lage.replaceChildren(kachel('Chats', String(daten.length)), kachel('Läuft gerade', String(n('laeuft'))), kachel('Wartet auf dich', String(n('wartet_auf_dich'))),
+    kachel('Veraltet (> ' + ALT_MIN + ' min)', String(alt)), kachel('Nächster Wecker', wecker ? uhr(wecker) : '—'));
+  const liste = daten.filter((s) => !filter || (filter === 'alt' ? istAlt(s) : s.zustand === filter && !istAlt(s)))
+    .sort((a, b) => (istAlt(b) - istAlt(a)) || ((RANG[a.zustand] ?? 9) - (RANG[b.zustand] ?? 9)) || (new Date(b.aktualisiert) - new Date(a.aktualisiert)));
+  const raster = document.getElementById('raster');
+  if (!liste.length) { raster.replaceChildren(el('div', 'leer', daten.length ? 'Nichts in diesem Filter.' : 'Noch kein Chat hat einen Status geschickt.')); return; }
+  raster.replaceChildren(...liste.map(karte));
+}
+
+function karte(s) {
+  const a = istAlt(s), k = el('article', 'karte' + (a ? ' alt' : ''));
+  const kopf = el('div', 'kopf'), t = el('span', 't');
+  if (s.link && /^https:\/\//.test(s.link)) { const l = el('a', null, s.chat || '?'); l.href = s.link; l.target = '_blank'; l.rel = 'noopener'; t.append(l); } else t.textContent = s.chat || '?';
+  const z = a ? 'alt' : s.zustand; t.append(el('span', 'marke ' + (z || ''), a ? 'hängt?' : (ZUSTAND[s.zustand] || s.zustand || '')));
+  kopf.append(t, el('span', 's', alterText(alter(s.aktualisiert)))); k.append(kopf);
+  const zwei = el('div', 'zwei'), kz = (n, w) => { const b = el('div', 'zahl'); b.append(el('div', 'n', n), el('div', 'w', w)); return b; };
+  zwei.append(kz((s.kennzahl || [])[0] || 'Kennzahl', (s.kennzahl || [])[1] || '—'), kz('Nächster Wecker', s.wecker || 'kein Wecker'));
+  k.append(zwei);
+  if (s.jetzt) { const j = el('div', 'jetzt'); j.append(el('span', null, 'Jetzt: '), s.jetzt); k.append(j); }
+  for (const [text, st, zeit] of (s.schritte || [])) {
+    const r = el('div', 'schritt ' + (st || 'wartet')); const i = el('i', 'ti ' + (SYMBOL[st] || 'ti-clock')); i.setAttribute('aria-hidden', 'true');
+    r.append(i, el('span', 'x', text), el('span', 'z', zeit || '')); k.append(r);
+  }
+  const fuss = [s.ziel, s.projekt && s.projekt !== s.chat ? 'Projekt: ' + s.projekt : null].filter(Boolean).join(' · ');
+  if (fuss) k.append(el('div', 'fuss', fuss));
+  if (s.dashboard && /^https:\/\//.test(s.dashboard)) { const d = el('div', 'fuss'); const l = el('a', null, 'Dashboard öffnen'); l.href = s.dashboard; l.target = '_blank'; l.rel = 'noopener'; l.style.color = 'inherit'; d.append(l); k.append(d); }
+  return k;
+}
+
+document.getElementById('neu').addEventListener('click', laden);
+for (const b of document.querySelectorAll('#filter button')) b.addEventListener('click', () => {
+  for (const x of document.querySelectorAll('#filter button')) x.setAttribute('aria-pressed', String(x === b)); filter = b.dataset.f; zeichnen();
+});
+laden(); setInterval(laden, 120000); setInterval(zeichnen, 60000);
+</script>
+</body>
+</html>
