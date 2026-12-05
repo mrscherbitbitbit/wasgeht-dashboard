@@ -2,34 +2,34 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T21:30:00+01:00",
- "zustand": "wartet_auf_dich",
- "bis": "",
+ "aktualisiert": "2026-12-05T23:04:00+01:00",
+ "zustand": "laeuft",
+ "bis": "2026-12-05T23:25:00+01:00",
  "kennzahl": [
   "Version",
-  "0.311"
+  "0.312 im Bau"
  ],
  "wecker": "Erste Felder 0.311 prüfen",
  "wecker_zeit": "2026-12-05T20:45:00+01:00",
- "jetzt": "Tests angehalten – Welt wird erst fertig gebaut. Warte auf Martins Liste mit Welt-Änderungen.",
+ "jetzt": "Version 0.312 (Teleport wie Kingspray) wird gebaut; nebenbei Concrete World neu aus dem Baukasten.",
  "schritte": [
   [
-   "Dashboard: Ampel mit 5 Stufen und 6 Fragen",
+   "Concrete World v1 (Kreuz NW, Containerhafen, Yards versetzt) in 3D_Vorschau",
    "fertig",
-   "21:30"
+   "23:00"
   ],
   [
-   "Tests angehalten (Teil 1 läuft bis ~22:50 aus)",
+   "Test c_echt311_1 beendet",
    "fertig",
-   "21:26"
+   "23:02"
   ],
   [
-   "Welt-Änderungen sammeln (Traumyard NO, Abfahrt + Brücken NW, Innenring only)",
-   "nutzer",
+   "0.312 Teleport bauen + aufspielen",
+   "laeuft",
    ""
   ],
   [
-   "Welt fest bauen, dann alle Tests von 0",
+   "Innenstadt mit Katalog-Häusern, Gassen, Dachkram",
    "wartet",
    ""
   ]
