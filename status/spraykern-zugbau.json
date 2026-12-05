@@ -2,30 +2,30 @@
  "chat": "SprayKern – Zug-Chat",
  "projekt": "SprayKern Züge",
  "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
- "aktualisiert": "2026-12-05T10:18:00+01:00",
+ "aktualisiert": "2026-12-05T13:09:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
-  "Fertig",
-  "28 Züge, 65 offen"
+  "Fertig (Runde v4)",
+  "36 geliefert, ~51 offen"
  ],
- "wecker": "Sa 13:08 (Log prüfen)",
- "wecker_zeit": "2026-12-05T13:08:00+01:00",
- "jetzt": "Nach dem Absturz um 05:29 läuft der Bau seit 09:47 wieder (New York R44).",
+ "wecker": "Sa 17:08 (Log prüfen)",
+ "wecker_zeit": "2026-12-05T17:08:00+01:00",
+ "jetzt": "Läuft stabil seit 09:47, ~21 min pro Zug, kein Fehler. Gerade: New York R32.",
  "schritte": [
-  [
-   "New York R30/R42/R10 geliefert",
-   "fertig",
-   "05:05"
-  ],
   [
    "PC-Absturz, Neustart",
    "fertig",
    "09:47"
   ],
   [
-   "New York R44 bis Wien",
+   "New York R44 bis R211 (8 Züge)",
+   "fertig",
+   "12:46"
+  ],
+  [
+   "Rest bis Wien",
    "laeuft",
-   "~20 min je Zug"
+   "bis ~So 08:00"
   ],
   [
    "R38 Neubau (v4b)",
@@ -40,5 +40,5 @@
  ],
  "ziel": "Cut So 12:00 – Ende der Alpha, Endliste für die Regie",
  "dashboard": "",
- "bis": "2026-12-06T10:00:00+01:00"
+ "bis": "2026-12-06T08:30:00+01:00"
 }
