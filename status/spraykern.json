@@ -2,16 +2,16 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-05T03:40:00+01:00",
+ "aktualisiert": "2026-12-05T04:15:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-05T04:05:00+01:00",
+ "bis": "2026-12-05T04:30:00+01:00",
  "kennzahl": [
   "Auf der Brille",
-  "0.306 (0.307 im Bau)"
+  "0.307"
  ],
- "wecker": "03:52 (Bau prüfen)",
- "wecker_zeit": "2026-12-05T03:52:00+01:00",
- "jetzt": "0.307 „CJ-Innenstadt flüssig“ wird gebaut (Sichtweite folgt der GPU-Zeit), danach Karte neu.",
+ "wecker": "04:27 (Karte prüfen)",
+ "wecker_zeit": "2026-12-05T04:27:00+01:00",
+ "jetzt": "Karte 64 CJ-Felder auf 0.307 läuft (sind die 8 roten Felder jetzt grün?).",
  "schritte": [
   [
    "Karte 64 CJ-Felder: 48 grün, 8 gelb, 8 rot (Innenring 52–58 B/s)",
@@ -29,14 +29,14 @@
    "03:32"
   ],
   [
-   "0.307 bauen und aufspielen",
-   "laeuft",
-   "bis ~04:05"
+   "0.307 gebaut (24,0 min) und aufgespielt",
+   "fertig",
+   "04:13"
   ],
   [
    "Karte 64 Felder neu auf 0.307",
-   "wartet",
-   "~04:20"
+   "laeuft",
+   "bis ~04:30"
   ],
   [
    "Neustart 1:1, CJ ganz bemalt, jeder Ort ganz bemalt",
