@@ -2,15 +2,15 @@
  "chat": "SprayKern – Zug-Chat",
  "projekt": "SprayKern Züge",
  "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
- "aktualisiert": "2026-12-05T09:40:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-05T10:09:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Fertig",
-  "29 Züge, 65 offen"
+  "28 Züge, 65 offen"
  ],
- "wecker": "Sa 10:08 (Log prüfen)",
- "wecker_zeit": "2026-12-05T10:08:00+01:00",
- "jetzt": "PC ist um 05:29 abgestürzt (bei R38). R38 ist neu eingereiht. Wartet darauf, dass Martin die v4-bat neu startet.",
+ "wecker": "Sa 13:08 (Log prüfen)",
+ "wecker_zeit": "2026-12-05T13:08:00+01:00",
+ "jetzt": "Nach dem Absturz um 05:29 läuft der Bau seit 09:47 wieder (New York R44).",
  "schritte": [
   [
    "New York R30/R42/R10 geliefert",
@@ -18,18 +18,13 @@
    "05:05"
   ],
   [
-   "PC-Absturz bei R38",
+   "PC-Absturz, Neustart",
    "fertig",
-   "05:29"
-  ],
-  [
-   "Zugbau_starten_v4.bat neu starten",
-   "nutzer",
-   "wartet auf dich"
+   "09:47"
   ],
   [
    "New York R44 bis Wien",
-   "wartet",
+   "laeuft",
    "~20 min je Zug"
   ],
   [
@@ -44,5 +39,6 @@
   ]
  ],
  "ziel": "Ziel: alle 82 Züge als v17 in Zuege_Neu_Max",
- "dashboard": ""
+ "dashboard": "",
+ "bis": "2026-12-06T10:00:00+01:00"
 }
