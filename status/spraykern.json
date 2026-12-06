@@ -2,31 +2,31 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T03:24:00+01:00",
- "zustand": "wartet_auf_dich",
- "bis": "",
+ "aktualisiert": "2026-12-06T03:44:00+01:00",
+ "zustand": "laeuft",
+ "bis": "2026-12-06T04:05:00+01:00",
  "kennzahl": [
   "Version",
-  "0.313 gebaut"
+  "0.313 baut (Ausgänge zu)"
  ],
  "wecker": "Prüfung 00:12",
  "wecker_zeit": "2026-12-06T00:12:00+01:00",
- "jetzt": "0.313 Metro-Netz fertig gebaut (nur APK). Wartet auf die Brille (ca. 05:05) zum Aufspielen.",
+ "jetzt": "Metro-Netz: Decke mit Kollider, kein Weg nach oben. Bau + auf die Brille läuft.",
  "schritte": [
   [
-   "Baukasten: Höhe, Grundgerüst speichern, Speicherstände",
+   "Baukasten: Klick wählt feste Stücke direkt",
    "fertig",
-   "03:24"
+   "03:40"
   ],
   [
-   "0.313 mit Metro-Netz gebaut (25 Orte)",
+   "Metro: Ausgänge nach oben zu",
    "fertig",
-   "03:16"
+   "03:43"
   ],
   [
-   "Brille anstecken + Bescheid geben",
-   "nutzer",
-   ""
+   "Bau 0.313 + Brille",
+   "laeuft",
+   "03:43"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
