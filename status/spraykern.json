@@ -2,49 +2,49 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T11:47:00+01:00",
+ "aktualisiert": "2026-12-06T13:22:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T12:00:00+01:00",
+ "bis": "2026-12-06T13:45:00+01:00",
  "kennzahl": [
   "Version",
-  "0.327 im Bau"
+  "0.328 auf der Brille · 0.329 im Bau"
  ],
- "wecker": "11:53 Bau prüfen, dann Tests",
- "wecker_zeit": "2026-12-06T11:53:00+01:00",
- "jetzt": "Baut 0.327, danach Dauertest bis zu Martins Anspielen (frühestens 18 Uhr, eher morgen Abend)",
+ "wecker": "13:24 Bau prüfen, dann Tests",
+ "wecker_zeit": "2026-12-06T13:24:00+01:00",
+ "jetzt": "Baut 0.329 (Metro-Spots wählbar, Treppen-Blick frei); 0.330 mit Martins 3-Schichten-Himmel, Maschendraht- und Nass-Schicht-Fix ist vorbereitet",
  "schritte": [
   [
-   "0.326 auf der Brille",
+   "0.327 Grundgerüst + 20 Züge, 0.328 Zugbilder/Tore repariert",
    "fertig",
-   "11:15"
+   "12:40"
   ],
   [
-   "MR-Fehler gefunden und repariert",
+   "Test 0.328: Züge sauber, 2 neue Fehler gefunden",
    "fertig",
-   "11:33"
+   "12:58"
   ],
   [
-   "0.327 bauen",
+   "0.329 bauen",
    "laeuft",
-   "11:35"
+   "13:08"
   ],
   [
-   "0.327 testen: Grundgerüst, Tore, 20 Züge, Station 2, MR",
+   "Test Tore + Spots + MR (mehrere Züge)",
    "wartet",
    ""
   ],
   [
-   "Metro-Netz: jeder Ort einzeln in 5 Kategorien",
+   "0.330: 3-Schichten-Himmel, Maschendraht, Nass-Schicht",
    "wartet",
    ""
   ],
   [
-   "Martins Nacht-Notizen: 9 offene Punkte",
+   "8 Metro-Spots einzeln: 1 und 8 Sprüher",
    "wartet",
    ""
   ],
   [
-   "Dashboard + Bericht mit Bildern",
+   "Rest Nacht-Notizen (Glas, EW8, LIRR, Schacht, EW1)",
    "wartet",
    ""
   ],
