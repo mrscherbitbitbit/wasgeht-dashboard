@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T15:29:14+00:00",
+ "gebaut": "2026-12-06T15:45:57+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,16 +296,16 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T16:22:00+01:00",
+   "aktualisiert": "2026-12-06T16:47:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-06T16:50:00+01:00",
+   "bis": "2026-12-06T16:55:00+01:00",
    "kennzahl": [
     "Version",
-    "0.332 im Bau"
+    "0.332 auf der Brille"
    ],
    "wecker": "0.332 Bau prüfen",
    "wecker_zeit": "2026-12-06T16:47:00+01:00",
-   "jetzt": "Spielablauf von Martin aufgeschrieben (Operator\\Regie). 0.332 (Zug fährt ab, Raum mitnehmen) wird gebaut; danach 0.333 Start + Hauptmenü.",
+   "jetzt": "Test 0.332 (Zug fährt ab/kommt, Kasten tragen) läuft; danach 0.333 (Start 3-2-1, Smiley, Wand MR/VR/CJ) aufspielen.",
    "schritte": [
     [
      "0.331 Raum-Kasten + Himmel-Fix: Test grün",
@@ -313,32 +313,32 @@
      "16:05"
     ],
     [
-     "Spielablauf festgelegt (MR / VR / Concrete Jungle)",
+     "Spielablauf festgelegt (Operator\\Regie)",
      "fertig",
      "16:20"
     ],
     [
-     "0.332 bauen",
+     "0.332 auf der Brille",
+     "fertig",
+     "16:40"
+    ],
+    [
+     "Test MR-Kasten Teil 2",
      "laeuft",
-     "16:21"
+     "16:45"
     ],
     [
-     "Test MR Kasten Teil 2",
+     "0.333 Start + Hauptmenü-Wand (fertig vorbereitet)",
      "wartet",
      ""
     ],
     [
-     "0.333 Start: 3-2-1, Smiley, Wand mit MR/VR/CJ",
-     "wartet",
+     "Klänge holen: Operator\\Klaenge_holen.bat starten",
+     "nutzer",
      ""
     ],
     [
-     "0.334 Wand-Kreis · 0.335 Zug-Kreis",
-     "wartet",
-     ""
-    ],
-    [
-     "Spot-Tests 2–8",
+     "0.334 Wand-Kreis · Spot-Tests 2–8",
      "wartet",
      ""
     ],
