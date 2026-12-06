@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T19:50:22+00:00",
+ "gebaut": "2026-12-06T20:26:42+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,16 +296,16 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T20:50:00+01:00",
+   "aktualisiert": "2026-12-06T21:27:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-06T21:25:00+01:00",
+   "bis": "2026-12-06T22:45:00+01:00",
    "kennzahl": [
     "Version",
     "0.335 auf der Brille"
    ],
-   "wecker": "Spot 7 auswerten",
-   "wecker_zeit": "2026-12-06T21:00:00+01:00",
-   "jetzt": "Spot-Tests der Metro-Welt (7 von 8 durch, alle ~72 B/s). Danach heute Nacht: die 20 Züge als Pakete bauen, dann 0.336 „nur noch 20 Züge“.",
+   "wecker": "Paketbau der 20 Züge prüfen",
+   "wecker_zeit": "2026-12-06T21:57:00+01:00",
+   "jetzt": "Alle 8 Metro-Spots getestet (überall ~72 B/s, bemalbar). Jetzt baut der PC die 20 Züge als Pakete, danach 0.336 „nur noch diese 20 Züge“.",
    "schritte": [
     [
      "0.333 Start: 3-2-1, Smiley, Wand MR · VR · CONCRETE JUNGLE – grün",
@@ -323,19 +323,14 @@
      "18:26"
     ],
     [
-     "Spot-Tests Metro 1–6 (72 B/s, bemalbar; Yard-Starts zu weit → behoben in 0.336)",
+     "Spot-Tests Metro 1–8 (alle ~72 B/s, bemalbar; Yard-Starts zu weit → behoben in 0.336)",
      "fertig",
-     "20:36"
+     "21:25"
     ],
     [
-     "Spot-Tests 7–8 (Abstellgleise)",
+     "Die 20 Züge (v17) als Pakete bauen + auf die Brille",
      "laeuft",
-     "20:37"
-    ],
-    [
-     "Die 20 Züge (v17) als Pakete bauen + auf die Brille (über Nacht)",
-     "wartet",
-     ""
+     "21:26"
     ],
     [
      "0.336 Nur noch die 20 Züge überall · Yard 2/3 Start an den Zügen · Kreis-Schrift größer",
