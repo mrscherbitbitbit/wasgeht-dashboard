@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T20:26:42+00:00",
+ "gebaut": "2026-12-06T20:39:40+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -396,35 +396,35 @@
    "chat": "Zone 0511 – Malstand & Malwerkstatt",
    "projekt": "Zone 0511",
    "link": "https://claude.ai/code/session_018Ru99Q6Mym3YDRSBYcBdfM",
-   "aktualisiert": "2026-12-06T07:40:00+01:00",
+   "aktualisiert": "2026-12-06T21:40:00+01:00",
    "zustand": "pause",
    "kennzahl": [
     "Gemalte Kacheln",
-    "79 von 279 · Nacht 56"
+    "79 von 340 · Nacht 56"
    ],
-   "wecker": "Abendrunde 21:25 (3 Chats)",
-   "wecker_zeit": "2026-12-06T21:25:00+01:00",
-   "jetzt": "30 neue Nachtbilder eingebaut. ChatGPT-Limit bis 21:23, dann Abendrunde mit 55 Kacheln, 25 Nachtbildern, 3 Laufzyklen.",
+   "wecker": "Malrunde geht weiter Do 11:30",
+   "wecker_zeit": "2026-12-10T11:30:00+01:00",
+   "jetzt": "Malrunde auf Martins Wunsch pausiert. Geht am Donnerstag um 11:30 weiter.",
    "schritte": [
     [
-     "22 Kacheln + 3 Laufzyklen eingebaut",
-     "fertig",
-     "01:40"
-    ],
-    [
-     "30 Nachtbilder eingebaut (1 neu malen)",
+     "30 Nachtbilder eingebaut",
      "fertig",
      "07:35"
     ],
     [
-     "Dashboard aktualisiert",
+     "Karte auf Rechteck erweitert (340 Kacheln)",
      "fertig",
-     "07:40"
+     "10:05"
     ],
     [
-     "Abendrunde: 55 Kacheln, 25 Nacht, 3 Laufzyklen",
+     "Abendrunde gestartet, 4 Bilder fertig",
+     "fertig",
+     "21:38"
+    ],
+    [
+     "Rest: 46 Kacheln, 22 Nacht, 3 Laufzyklen",
      "wartet",
-     "21:25"
+     "Do 11:30"
     ]
    ],
    "ziel": "Karte, Nacht und Laufzyklen fertig malen",
