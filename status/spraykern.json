@@ -2,54 +2,49 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T13:22:00+01:00",
+ "aktualisiert": "2026-12-06T15:33:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T13:45:00+01:00",
+ "bis": "2026-12-06T16:15:00+01:00",
  "kennzahl": [
   "Version",
-  "0.328 auf der Brille · 0.329 im Bau"
+  "0.331 im Bau"
  ],
- "wecker": "13:24 Bau prüfen, dann Tests",
- "wecker_zeit": "2026-12-06T13:24:00+01:00",
- "jetzt": "Baut 0.329 (Metro-Spots wählbar, Treppen-Blick frei); 0.330 mit Martins 3-Schichten-Himmel, Maschendraht- und Nass-Schicht-Fix ist vorbereitet",
+ "wecker": "0.331 Bau prüfen",
+ "wecker_zeit": "2026-12-06T16:02:00+01:00",
+ "jetzt": "0.331 (MR-Raum-Kasten 3,3×3,3×2,5 m + Himmel-Fix) wird gebaut; danach MR-Test, dann Spot-Tests 2–8.",
  "schritte": [
   [
-   "0.327 Grundgerüst + 20 Züge, 0.328 Zugbilder/Tore repariert",
+   "0.330 Himmel mit 3 Schichten: 71,7 B/s, Parallaxe ✔",
    "fertig",
-   "12:40"
+   "14:38"
   ],
   [
-   "Test 0.328: Züge sauber, 2 neue Fehler gefunden",
+   "Spot Yard 1: 72 B/s, bemalbar ✔, Start zu weit von den Zügen",
    "fertig",
-   "12:58"
+   "15:02"
   ],
   [
-   "0.329 bauen",
+   "0.331 Raum-Kasten + Himmel-Fix bauen",
    "laeuft",
-   "13:08"
+   "15:31"
   ],
   [
-   "Test Tore + Spots + MR (mehrere Züge)",
+   "MR-Test Kasten + Himmel-Fotos",
    "wartet",
    ""
   ],
   [
-   "0.330: 3-Schichten-Himmel, Maschendraht, Nass-Schicht",
+   "Spot-Tests 2–8 (1 und 8 Sprüher)",
    "wartet",
    ""
   ],
   [
-   "8 Metro-Spots einzeln: 1 und 8 Sprüher",
+   "Zug wegrollen, Raum mitnehmen, Sound",
    "wartet",
    ""
   ],
   [
-   "Rest Nacht-Notizen (Glas, EW8, LIRR, Schacht, EW1)",
-   "wartet",
-   ""
-  ],
-  [
-   "Martin: anspielen (frühestens 18 Uhr)",
+   "Martin spielt an (ab 18 Uhr / morgen Abend)",
    "nutzer",
    ""
   ]
