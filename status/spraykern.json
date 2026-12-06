@@ -2,31 +2,36 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T03:44:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-06T04:05:00+01:00",
+ "aktualisiert": "2026-12-06T03:58:00+01:00",
+ "zustand": "wartet_auf_dich",
+ "bis": "",
  "kennzahl": [
   "Version",
-  "0.313 baut (Ausgänge zu)"
+  "0.313 fertig (APK)"
  ],
- "wecker": "Prüfung 00:12",
- "wecker_zeit": "2026-12-06T00:12:00+01:00",
- "jetzt": "Metro-Netz: Decke mit Kollider, kein Weg nach oben. Bau + auf die Brille läuft.",
+ "wecker": "Kulisse malen",
+ "wecker_zeit": "2026-12-06T21:28:00+01:00",
+ "jetzt": "0.313 Metro-Netz fertig gebaut, Brille nicht verbunden. 21:28 Kulissen-Bilder malen (ChatGPT-Limit bis 21:23).",
  "schritte": [
   [
-   "Baukasten: Klick wählt feste Stücke direkt",
+   "Baukasten: Straßenfarben, Klick wählt Stücke",
    "fertig",
-   "03:40"
+   "03:57"
   ],
   [
-   "Metro: Ausgänge nach oben zu",
+   "0.313 Metro-Netz, Ausgänge zu – gebaut",
    "fertig",
-   "03:43"
+   "03:57"
   ],
   [
-   "Bau 0.313 + Brille",
-   "laeuft",
-   "03:43"
+   "Brille per Kabel anstecken",
+   "nutzer",
+   ""
+  ],
+  [
+   "12 Kulissen-Bilder (ChatGPT)",
+   "wartet",
+   "21:28"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
