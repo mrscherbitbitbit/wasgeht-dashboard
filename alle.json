@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T04:42:47+00:00",
+ "gebaut": "2026-12-06T05:30:29+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,41 +285,46 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T05:43:00+01:00",
+   "aktualisiert": "2026-12-06T06:31:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-06T09:30:00+01:00",
+   "bis": "2026-12-06T10:30:00+01:00",
    "kennzahl": [
     "Version",
-    "0.315 im Bau, 0.316 bereit"
+    "0.316 auf der Brille, 0.317 im Bau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.315 (Foveation aus, Weitsicht 2 km, Yard 10 Gleise/6 Züge) wird gebaut; danach 0.316 Autobahn um den Außenring und großer Metro-Test (5 Kategorien).",
+   "jetzt": "0.317 Löscher-Vollfarbe wird gebaut; danach Metro-Test (5 Kategorien) und Löscher-Messung.",
    "schritte": [
     [
-     "0.314 Metro-Netz + Außenring auf der Brille",
+     "0.316 Autobahn + Foveation aus + Weitsicht auf der Brille",
      "fertig",
-     "05:09"
+     "06:19"
     ],
     [
-     "0.315 Foveation aus, Weitsicht, großes Yard",
+     "Sprachnotizen geholt (14 neu)",
+     "fertig",
+     "06:29"
+    ],
+    [
+     "0.317 Löscher: Kern in Vollfarbe",
      "laeuft",
-     "05:33"
+     "06:31"
     ],
     [
-     "0.316 Autobahn mit Lärmschutzwänden",
+     "Metro-Test A/B/C",
      "wartet",
      ""
     ],
     [
-     "Metro-Test A/B/C: flüssig, 8 Sprüher, bemalbar, ganz bemalt, Laden",
+     "Löscher-Messung 1/2,5/4,5 m",
      "wartet",
      ""
     ],
     [
      "3 Citybuilder-Vorschläge",
-     "wartet",
-     ""
+     "fertig",
+     "05:57"
     ]
    ],
    "ziel": "Alpha-Ende 6.12. 12:00",
