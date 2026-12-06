@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T00:06:21+00:00",
+ "gebaut": "2026-12-06T01:34:00+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,35 +285,35 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-05T23:59:00+01:00",
-   "zustand": "wartet_auf_dich",
-   "bis": "",
+   "aktualisiert": "2026-12-06T02:35:00+01:00",
+   "zustand": "laeuft",
+   "bis": "2026-12-06T03:05:00+01:00",
    "kennzahl": [
     "Version",
-    "0.312 auf der Brille"
+    "0.313 baut"
    ],
    "wecker": "Prüfung 00:12",
    "wecker_zeit": "2026-12-06T00:12:00+01:00",
-   "jetzt": "Concrete World Baukasten fertig: 6.704 Modelle, Gleise, Gelände, Zonen – Martin baut und gibt Feedback.",
+   "jetzt": "0.313 Metro-Netz wird gebaut (7 Stationen an einer Ringlinie, rollende Züge).",
    "schritte": [
     [
-     "Teleport 0.312 gebaut und auf der Brille",
+     "Baukasten: Stationen, Türme, Löschen, 7 neue Welten",
      "fertig",
-     "23:24"
+     "02:31"
     ],
     [
-     "Baukasten in concrete_world.html (Modelle, Gleise, Gelände, Zonen)",
+     "0.313 Metro-Netz auf den PC",
      "fertig",
-     "23:50"
+     "02:33"
     ],
     [
-     "Leitern in den Gassen aus dem Baukasten",
-     "fertig",
-     "23:58"
+     "Bauen + auf die Brille",
+     "laeuft",
+     "02:34"
     ],
     [
-     "Martin legt feste Teile fest (Zonen, Stationen, Yards)",
-     "nutzer",
+     "Lade-Prüfung",
+     "wartet",
      ""
     ]
    ],
