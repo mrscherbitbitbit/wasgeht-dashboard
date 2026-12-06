@@ -2,39 +2,34 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T04:23:00+01:00",
- "zustand": "wartet_auf_dich",
- "bis": "",
+ "aktualisiert": "2026-12-06T04:50:00+01:00",
+ "zustand": "laeuft",
+ "bis": "2026-12-06T05:05:00+01:00",
  "kennzahl": [
   "Version",
-  "0.313 gebaut, Brille: 0.312"
+  "0.314 baut"
  ],
  "wecker": "Kulisse malen (ChatGPT)",
  "wecker_zeit": "2026-12-06T21:28:00+01:00",
- "jetzt": "0.313 Metro-Netz fertig gebaut, wartet auf Brille per Kabel. Kulissen-Bilder laufen über Martins .bat (OpenAI-API). Baukasten: Straßen-Werkzeug, Grundgerüst, Speicherstände neu.",
+ "jetzt": "0.314 baut: Metro-Netz mit Außenring, 15 Züge, 3 Backjump-Spots, 3 Yards. Kommt auf die Brille, sobald sie steckt.",
  "schritte": [
   [
-   "Baukasten: Straßen in 6 Stilen, Grundgerüst, Höhe, Speicherstände",
+   "Kulisse in 3 Schichten: kulisse.html",
    "fertig",
-   "04:04"
+   "04:45"
   ],
   [
-   "0.313 Metro-Netz gebaut (Ausgänge zu, 25 Orte)",
+   "0.314 Außenring + 15 Züge gebaut (Blender)",
    "fertig",
-   "03:57"
+   "04:48"
   ],
   [
-   "Teststand-Dashboard aktualisiert",
-   "fertig",
-   "04:22"
+   "Bauen 0.314 + Brille",
+   "laeuft",
+   "04:49"
   ],
   [
-   "Kulisse_malen.bat starten (12 Bilder)",
-   "nutzer",
-   ""
-  ],
-  [
-   "Brille per Kabel anstecken → 0.313 aufspielen",
+   "Brille per Kabel anstecken",
    "nutzer",
    ""
   ]
