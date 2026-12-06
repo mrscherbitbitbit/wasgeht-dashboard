@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T08:02:59+00:00",
+ "gebaut": "2026-12-06T09:36:54+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,39 +285,44 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T09:40:00+01:00",
+   "aktualisiert": "2026-12-06T10:38:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-06T14:30:00+01:00",
+   "bis": "2026-12-06T11:10:00+01:00",
    "kennzahl": [
     "Version",
-    "0.320 auf der Brille"
+    "0.322 baut, 0.323–0.325 fertig"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Metro-Netz jetzt 72 Bilder/s (außer EW7 64) und alle Wände bemalbar; Test B (1 und 8 Sprüher) läuft, danach C (ganz bemalt, Laden) und Concrete Jungle.",
+   "jetzt": "0.322 (Projektor + MR mehrere Züge) baut; danach 0.323–0.325 in einem Bau: Menü aufgeräumt, Metro-Spots als kleine Level, Tasche weglegbar, MR-Zeitraffer.",
    "schritte": [
     [
-     "0.317 Löscher Vollfarbe + 0.319 weicher Nebel: 4,5 m 63 → 69 B/s",
+     "0.321 Projektor: Linien, unter dem Graffiti",
      "fertig",
-     "08:45"
+     "10:05"
     ],
     [
-     "0.320 Metro-Netz 72 B/s, alles bemalbar",
-     "fertig",
-     "09:18"
-    ],
-    [
-     "Test B: 1 und 8 Sprüher",
+     "0.322 MR: Pinn-Bild, bis 4 Züge an Wänden",
      "laeuft",
-     "09:25"
+     "10:27"
     ],
     [
-     "Test C: ganz bemalt + Laden gleich",
+     "0.323 Menü + 8 Metro-Spots",
      "wartet",
-     ""
+     "11:05"
     ],
     [
-     "Concrete Jungle Weitsicht",
+     "0.324 Tasche weglegbar, Menü nur von vorn",
+     "wartet",
+     "11:05"
+    ],
+    [
+     "0.325 MR: Striche + Zeitraffer",
+     "wartet",
+     "11:05"
+    ],
+    [
+     "Tests: Projektor, MR, Metro-Spots, B, C",
      "wartet",
      ""
     ]
