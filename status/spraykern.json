@@ -2,69 +2,54 @@
   "chat": "SprayKern – Regie",
   "projekt": "SprayKern",
   "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-  "aktualisiert": "2026-12-06T21:27:00+01:00",
+  "aktualisiert": "2026-12-06T23:46:00+01:00",
   "zustand": "laeuft",
-  "bis": "2026-12-06T22:45:00+01:00",
+  "bis": "2026-12-07T10:00:00+01:00",
   "kennzahl": [
     "Version",
-    "0.335 auf der Brille"
+    "0.336 auf der Brille"
   ],
-  "wecker": "Paketbau der 20 Züge prüfen",
-  "wecker_zeit": "2026-12-06T21:57:00+01:00",
-  "jetzt": "Alle 8 Metro-Spots getestet (überall ~72 B/s, bemalbar). Jetzt baut der PC die 20 Züge als Pakete, danach 0.336 „nur noch diese 20 Züge“.",
+  "wecker": "Nachtarbeit, Bericht um 10 Uhr",
+  "wecker_zeit": "2026-12-07T10:00:00+01:00",
+  "jetzt": "Nachtschicht bis 10 Uhr (Martin: ohne Zwischenberichte). 0.336 mit nur noch 20 Zügen ist drauf und wird getestet; danach Ortsliste, Fahrstuhl, Zug-Klänge, Concrete Jungle.",
   "schritte": [
     [
-      "0.333 Start: 3-2-1, Smiley, Wand MR · VR · CONCRETE JUNGLE – grün",
-      "fertig",
-      "17:19"
-    ],
-    [
-      "0.334 Wand-Kreis (2 s zeigen, Textur, Schieben, Zoom) – grün",
-      "fertig",
-      "17:52"
-    ],
-    [
-      "0.335 Zug-Kreis: STEHT / BACKJUMP, Himmel dahinter, echte Klänge – grün",
-      "fertig",
-      "18:26"
-    ],
-    [
-      "Spot-Tests Metro 1–8 (alle ~72 B/s, bemalbar; Yard-Starts zu weit → behoben in 0.336)",
+      "Spot-Tests Metro 1–8 (alle ~72 B/s, bemalbar)",
       "fertig",
       "21:25"
     ],
     [
-      "Die 20 Züge (v17) als Pakete bauen + auf die Brille",
+      "Die 20 Züge (v17) als Pakete auf der Brille (Einbau-Werkzeug repariert)",
+      "fertig",
+      "22:44"
+    ],
+    [
+      "0.336 Nur noch die 20 Züge · Yard 2/3 Start · Ruckler-Fix – Test läuft",
       "laeuft",
-      "21:26"
+      "23:14"
     ],
     [
-      "0.336 Nur noch die 20 Züge überall · Yard 2/3 Start an den Zügen · Kreis-Schrift größer",
+      "0.337 VR: Ortsliste der Metro-Welt mit Vorschaubild + Übersichtskarte",
       "wartet",
       ""
     ],
     [
-      "Ruckler bei 8 Sprühern untersuchen (14–78 je Spot)",
+      "0.338 Fahrstuhl: Kabine fährt mit an den Start, Türen auf, bleiben und taggen",
       "wartet",
       ""
     ],
     [
-      "0.337 VR: Single/Multi → Ortsliste der Metro-Welt mit Vorschaubild + Übersichtskarte",
+      "0.339 Echte Klänge: Zug kommt an / fährt ab (Montreal, New York)",
       "wartet",
       ""
     ],
     [
-      "0.338 Fahrstühle als Spots · Tür geht nach dem Laden auf, bleiben + taggen",
+      "0.340 Concrete Jungle neu: Metro-Welt + Stadt, Start in der Mitte, Kreis auf Wand/Zug",
       "wartet",
       ""
     ],
     [
-      "0.339 Concrete Jungle neu: Metro + Grundgerüst, Start in der Mitte, Kreis auf Wand/Zug",
-      "wartet",
-      ""
-    ],
-    [
-      "0.340 Klänge: Zug kommt/fährt (NYC, Montreal) beim Backjump",
+      "Blender-Briefkasten auf Martins PC (für Level-Arbeit über Nacht)",
       "wartet",
       ""
     ],
@@ -79,14 +64,14 @@
       ""
     ],
     [
-      "Multiplayer Coop: 10 Maler / 20 Zuschauer, Monitore zum Dazukommen, Online/Offline unter MEHR",
+      "Multiplayer Coop: 10 Maler / 20 Zuschauer, Monitore, Online/Offline unter MEHR",
       "wartet",
       ""
     ],
     [
-      "MR-Ideen: Gleisgasse, echte Fenster → Yard, Portal (später)",
+      "Bericht an Martin (zusammengefasst)",
       "wartet",
-      ""
+      "10:00"
     ],
     [
       "Martin spielt an (morgen Abend)",
