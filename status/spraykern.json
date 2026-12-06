@@ -2,44 +2,39 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T18:00:00+01:00",
+ "aktualisiert": "2026-12-06T18:28:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T18:30:00+01:00",
+ "bis": "2026-12-06T21:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.334 auf der Brille, 0.335 im Bau"
+  "0.335 auf der Brille"
  ],
- "wecker": "0.335 Bau prüfen",
- "wecker_zeit": "2026-12-06T18:22:00+01:00",
- "jetzt": "0.334 Wand-Kreis getestet (grün), Smiley ok; 0.335 (Zug-Kreis steht/Backjump, Himmel dahinter, echte Klänge) wird gebaut.",
+ "wecker": "Spot 2 auswerten",
+ "wecker_zeit": "2026-12-06T18:52:00+01:00",
+ "jetzt": "0.333–0.335 getestet (Start-Wand, Wand-Kreis, Zug-Kreis mit Backjump + Himmel). Jetzt Spot-Tests 2–8 einzeln.",
  "schritte": [
-  [
-   "0.333 Start 3-2-1 + Wand MR/VR/CJ: Test grün",
-   "fertig",
-   "17:19"
-  ],
   [
    "0.334 Wand-Kreis: Test grün",
    "fertig",
    "17:52"
   ],
   [
-   "0.335 Zug-Kreis + Klänge bauen",
+   "0.335 Zug-Kreis steht/Backjump + Himmel + Klänge: Test grün",
+   "fertig",
+   "18:26"
+  ],
+  [
+   "Spot-Tests 2–8 (1 und 8 Sprüher)",
    "laeuft",
-   "18:00"
+   "18:27"
   ],
   [
-   "Test Zug-Kreis (Backjump)",
+   "0.336 nur noch 20 Züge (auch als Wand-Züge)",
    "wartet",
    ""
   ],
   [
-   "Spot-Tests 2–8 (über Nacht)",
-   "wartet",
-   ""
-  ],
-  [
-   "0.336 nur noch 20 Züge (auch als Wand-Züge bauen)",
+   "0.337 VR-Ortsliste mit Vorschau + Karte",
    "wartet",
    ""
   ],
