@@ -2,30 +2,35 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T05:10:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-06T05:30:00+01:00",
+ "aktualisiert": "2026-12-06T05:22:00+01:00",
+ "zustand": "wartet_auf_dich",
+ "bis": "",
  "kennzahl": [
   "Version",
-  "0.314 auf der Brille"
+  "0.314 läuft: 72 B/s"
  ],
  "wecker": "Kulisse malen (ChatGPT)",
  "wecker_zeit": "2026-12-06T21:28:00+01:00",
- "jetzt": "0.314 (Metro-Netz + Außenring, 15 Züge) ist auf der Brille. Lade-Prüfung läuft.",
+ "jetzt": "0.314 Metro-Netz auf der Brille: lädt in 5,7 s, 72 Bilder/s, Züge rollen und halten. Startplatz liegt noch in einem engen Gang.",
  "schritte": [
   [
-   "0.314 gebaut + auf der Brille",
+   "0.314 auf der Brille",
    "fertig",
    "05:09"
   ],
   [
-   "Lade-Prüfung Metro-Netz (e_metro314)",
-   "laeuft",
-   "05:10"
+   "Lade-Prüfung: 5,7 s, 72 B/s, Züge halten",
+   "fertig",
+   "05:18"
   ],
   [
-   "Ergebnis ins Dashboard",
-   "wartet",
+   "Dashboard aktualisiert",
+   "fertig",
+   "05:22"
+  ],
+  [
+   "Martin spielt an",
+   "nutzer",
    ""
   ]
  ],
