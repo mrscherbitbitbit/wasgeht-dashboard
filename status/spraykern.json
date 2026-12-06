@@ -2,46 +2,36 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T10:38:00+01:00",
+ "aktualisiert": "2026-12-06T10:53:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T11:10:00+01:00",
+ "bis": "2026-12-06T11:15:00+01:00",
  "kennzahl": [
   "Version",
-  "0.322 baut, 0.323–0.325 fertig"
+  "0.322 drauf, 0.326 baut"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.322 (Projektor + MR mehrere Züge) baut; danach 0.323–0.325 in einem Bau: Menü aufgeräumt, Metro-Spots als kleine Level, Tasche weglegbar, MR-Zeitraffer.",
+ "jetzt": "0.323–0.326 in einem Bau: Menü + Metro-Spots, Tasche weglegbar, MR-Zeitraffer, Yards mit Weichen. Danach Tests und Grundgerüst über der Metrowelt.",
  "schritte": [
   [
-   "0.321 Projektor: Linien, unter dem Graffiti",
+   "0.322 MR: Pinn-Bild, bis 4 Züge",
    "fertig",
-   "10:05"
+   "10:49"
   ],
   [
-   "0.322 MR: Pinn-Bild, bis 4 Züge an Wänden",
+   "0.323–0.326 bauen",
    "laeuft",
-   "10:27"
-  ],
-  [
-   "0.323 Menü + 8 Metro-Spots",
-   "wartet",
-   "11:05"
-  ],
-  [
-   "0.324 Tasche weglegbar, Menü nur von vorn",
-   "wartet",
-   "11:05"
-  ],
-  [
-   "0.325 MR: Striche + Zeitraffer",
-   "wartet",
-   "11:05"
+   "10:52"
   ],
   [
    "Tests: Projektor, MR, Metro-Spots, B, C",
    "wartet",
    ""
+  ],
+  [
+   "Grundgerüst über die Metrowelt",
+   "nutzer",
+   "grundgeruest_metro.json fehlt noch"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
