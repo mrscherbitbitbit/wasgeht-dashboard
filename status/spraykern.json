@@ -2,44 +2,39 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T08:21:00+01:00",
+ "aktualisiert": "2026-12-06T09:40:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T11:30:00+01:00",
+ "bis": "2026-12-06T14:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.319 auf der Brille"
+  "0.320 auf der Brille"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Metro-Test auf 0.319: A (flüssig, bemalbar, Concrete Jungle), dann Löscher-Messung, B (1 und 8 Sprüher), C (ganz bemalt, Laden).",
+ "jetzt": "Metro-Netz jetzt 72 Bilder/s (außer EW7 64) und alle Wände bemalbar; Test B (1 und 8 Sprüher) läuft, danach C (ganz bemalt, Laden) und Concrete Jungle.",
  "schritte": [
   [
-   "0.317 Löscher Vollfarbe: 4,5 m 65 → 70 Bilder/s",
+   "0.317 Löscher Vollfarbe + 0.319 weicher Nebel: 4,5 m 63 → 69 B/s",
    "fertig",
-   "07:13"
+   "08:45"
   ],
   [
-   "0.318 Metro wieder flüssig, Tunnel bemalbar, Autobahn-Wände gedreht",
+   "0.320 Metro-Netz 72 B/s, alles bemalbar",
    "fertig",
-   "07:36"
+   "09:18"
   ],
   [
-   "0.319 Löscher-Nebel am Rand",
-   "fertig",
-   "08:20"
-  ],
-  [
-   "Test A Metro + CJ",
+   "Test B: 1 und 8 Sprüher",
    "laeuft",
-   "08:21"
+   "09:25"
   ],
   [
-   "Löscher-Messung",
+   "Test C: ganz bemalt + Laden gleich",
    "wartet",
    ""
   ],
   [
-   "Test B / C",
+   "Concrete Jungle Weitsicht",
    "wartet",
    ""
   ]
