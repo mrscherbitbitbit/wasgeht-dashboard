@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T10:35:45+00:00",
+ "gebaut": "2026-12-06T10:42:44+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,16 +285,16 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T11:35:00+01:00",
+   "aktualisiert": "2026-12-06T11:42:30+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-06T12:05:00+01:00",
+   "bis": "2026-12-06T12:00:00+01:00",
    "kennzahl": [
     "Version",
     "0.327 im Bau"
    ],
-   "wecker": "",
-   "wecker_zeit": "",
-   "jetzt": "Baut 0.327: Grundgerüst oben über dem Metro-Netz, 20 Zugtypen, Abstellgleise auf Betonpfeilern, Treppen-Tore hoch/runter",
+   "wecker": "11:53 Bau prüfen, dann Tests",
+   "wecker_zeit": "2026-12-06T11:53:00+01:00",
+   "jetzt": "Baut 0.327 (seit 11:35): Grundgerüst oben über dem Metro-Netz, 20 Zugtypen, Abstellgleise auf Betonpfeilern, Treppen hoch/runter, Station 2 wieder da, MR mehrere Züge",
    "schritte": [
     [
      "0.326 auf der Brille (Menü, Spots, Tasche, MR-Zeitraffer)",
@@ -302,7 +302,7 @@
      "11:15"
     ],
     [
-     "Test MR: Fehler gefunden – 2. Zug ersetzte den 1. (repariert)",
+     "MR-Test: Fehler gefunden – 2. Zug ersetzte den 1. (repariert)",
      "fertig",
      "11:33"
     ],
@@ -312,7 +312,12 @@
      "11:35"
     ],
     [
-     "0.327 testen (Tore, Züge oben, Station 2)",
+     "Test Metro + Grundgerüst (Tore, Züge oben, Station 2)",
+     "wartet",
+     ""
+    ],
+    [
+     "Test MR: mehrere Züge",
      "wartet",
      ""
     ],
