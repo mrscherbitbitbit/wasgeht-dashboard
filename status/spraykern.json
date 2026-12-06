@@ -2,46 +2,46 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T06:31:00+01:00",
+ "aktualisiert": "2026-12-06T08:21:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T10:30:00+01:00",
+ "bis": "2026-12-06T11:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.316 auf der Brille, 0.317 im Bau"
+  "0.319 auf der Brille"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.317 Löscher-Vollfarbe wird gebaut; danach Metro-Test (5 Kategorien) und Löscher-Messung.",
+ "jetzt": "Metro-Test auf 0.319: A (flüssig, bemalbar, Concrete Jungle), dann Löscher-Messung, B (1 und 8 Sprüher), C (ganz bemalt, Laden).",
  "schritte": [
   [
-   "0.316 Autobahn + Foveation aus + Weitsicht auf der Brille",
+   "0.317 Löscher Vollfarbe: 4,5 m 65 → 70 Bilder/s",
    "fertig",
-   "06:19"
+   "07:13"
   ],
   [
-   "Sprachnotizen geholt (14 neu)",
+   "0.318 Metro wieder flüssig, Tunnel bemalbar, Autobahn-Wände gedreht",
    "fertig",
-   "06:29"
+   "07:36"
   ],
   [
-   "0.317 Löscher: Kern in Vollfarbe",
+   "0.319 Löscher-Nebel am Rand",
+   "fertig",
+   "08:20"
+  ],
+  [
+   "Test A Metro + CJ",
    "laeuft",
-   "06:31"
+   "08:21"
   ],
   [
-   "Metro-Test A/B/C",
+   "Löscher-Messung",
    "wartet",
    ""
   ],
   [
-   "Löscher-Messung 1/2,5/4,5 m",
+   "Test B / C",
    "wartet",
    ""
-  ],
-  [
-   "3 Citybuilder-Vorschläge",
-   "fertig",
-   "05:57"
   ]
  ],
  "ziel": "Alpha-Ende 6.12. 12:00",
