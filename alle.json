@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T10:42:44+00:00",
+ "gebaut": "2026-12-06T10:45:15+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,7 +285,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T11:42:30+01:00",
+   "aktualisiert": "2026-12-06T11:47:00+01:00",
    "zustand": "laeuft",
    "bis": "2026-12-06T12:00:00+01:00",
    "kennzahl": [
@@ -294,15 +294,15 @@
    ],
    "wecker": "11:53 Bau prüfen, dann Tests",
    "wecker_zeit": "2026-12-06T11:53:00+01:00",
-   "jetzt": "Baut 0.327 (seit 11:35): Grundgerüst oben über dem Metro-Netz, 20 Zugtypen, Abstellgleise auf Betonpfeilern, Treppen hoch/runter, Station 2 wieder da, MR mehrere Züge",
+   "jetzt": "Baut 0.327, danach Dauertest bis zu Martins Anspielen (frühestens 18 Uhr, eher morgen Abend)",
    "schritte": [
     [
-     "0.326 auf der Brille (Menü, Spots, Tasche, MR-Zeitraffer)",
+     "0.326 auf der Brille",
      "fertig",
      "11:15"
     ],
     [
-     "MR-Test: Fehler gefunden – 2. Zug ersetzte den 1. (repariert)",
+     "MR-Fehler gefunden und repariert",
      "fertig",
      "11:33"
     ],
@@ -312,22 +312,32 @@
      "11:35"
     ],
     [
-     "Test Metro + Grundgerüst (Tore, Züge oben, Station 2)",
+     "0.327 testen: Grundgerüst, Tore, 20 Züge, Station 2, MR",
      "wartet",
      ""
     ],
     [
-     "Test MR: mehrere Züge",
+     "Metro-Netz: jeder Ort einzeln in 5 Kategorien",
      "wartet",
      ""
     ],
     [
-     "Martin: anspielen",
+     "Martins Nacht-Notizen: 9 offene Punkte",
+     "wartet",
+     ""
+    ],
+    [
+     "Dashboard + Bericht mit Bildern",
+     "wartet",
+     ""
+    ],
+    [
+     "Martin: anspielen (frühestens 18 Uhr)",
      "nutzer",
      ""
     ]
    ],
-   "ziel": "Alpha-Ende 6.12. 12:00",
+   "ziel": "Bis Martins Anspielen alles hart durchgetestet und die offenen Punkte behoben",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
    "datei": "spraykern.json"
   },
