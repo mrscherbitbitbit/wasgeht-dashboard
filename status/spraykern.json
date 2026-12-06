@@ -2,34 +2,34 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T02:35:00+01:00",
+ "aktualisiert": "2026-12-06T03:04:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T03:05:00+01:00",
+ "bis": "2026-12-06T03:25:00+01:00",
  "kennzahl": [
   "Version",
-  "0.313 baut"
+  "0.313 baut (2. Lauf)"
  ],
  "wecker": "Prüfung 00:12",
  "wecker_zeit": "2026-12-06T00:12:00+01:00",
- "jetzt": "0.313 Metro-Netz wird gebaut (7 Stationen an einer Ringlinie, rollende Züge).",
+ "jetzt": "0.313 Metro-Netz: zweiter Bau läuft (Zone lag erst im falschen Ordner). Baukasten hat jetzt Welt „Grundgerüst (fest)“.",
  "schritte": [
   [
-   "Baukasten: Stationen, Türme, Löschen, 7 neue Welten",
+   "Baukasten: Grundgerüst-Welt fest, Gelände-Flimmern weg",
    "fertig",
-   "02:31"
+   "03:04"
   ],
   [
-   "0.313 Metro-Netz auf den PC",
+   "1. Bau ohne Metro-Netz (falscher Ordner)",
    "fertig",
-   "02:33"
+   "02:55"
   ],
   [
-   "Bauen + auf die Brille",
+   "2. Bau 0.313 mit Metro-Netz",
    "laeuft",
-   "02:34"
+   "03:03"
   ],
   [
-   "Lade-Prüfung",
+   "Auf die Brille (Brille war aus)",
    "wartet",
    ""
   ]
