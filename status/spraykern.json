@@ -2,49 +2,44 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T17:17:00+01:00",
+ "aktualisiert": "2026-12-06T18:00:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-06T17:50:00+01:00",
+ "bis": "2026-12-06T18:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.333 auf der Brille"
+  "0.334 auf der Brille, 0.335 im Bau"
  ],
- "wecker": "",
- "wecker_zeit": "",
- "jetzt": "Test 0.333 (Start 3-2-1, Smiley, Wand MR/VR/CJ) läuft; danach 0.334 Wand-Kreis bauen, 0.335 Zug-Kreis + echte Klänge ist fertig vorbereitet.",
+ "wecker": "0.335 Bau prüfen",
+ "wecker_zeit": "2026-12-06T18:22:00+01:00",
+ "jetzt": "0.334 Wand-Kreis getestet (grün), Smiley ok; 0.335 (Zug-Kreis steht/Backjump, Himmel dahinter, echte Klänge) wird gebaut.",
  "schritte": [
   [
-   "0.332 Zug fährt ab: Test, 2 Fehler gefunden + behoben",
+   "0.333 Start 3-2-1 + Wand MR/VR/CJ: Test grün",
    "fertig",
-   "16:50"
+   "17:19"
   ],
   [
-   "Klänge geholt (4 × CC0)",
+   "0.334 Wand-Kreis: Test grün",
    "fertig",
-   "16:57"
+   "17:52"
   ],
   [
-   "0.333 auf der Brille",
-   "fertig",
-   "17:11"
-  ],
-  [
-   "Test Start + Hauptmenü-Wand",
+   "0.335 Zug-Kreis + Klänge bauen",
    "laeuft",
-   "17:16"
+   "18:00"
   ],
   [
-   "0.334 Wand-Kreis bauen",
+   "Test Zug-Kreis (Backjump)",
    "wartet",
    ""
   ],
   [
-   "0.335 Zug-Kreis (steht/Backjump) + Klänge",
+   "Spot-Tests 2–8 (über Nacht)",
    "wartet",
    ""
   ],
   [
-   "Spot-Tests 2–8",
+   "0.336 nur noch 20 Züge (auch als Wand-Züge bauen)",
    "wartet",
    ""
   ],
