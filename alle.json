@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T15:45:57+00:00",
+ "gebaut": "2026-12-06T16:16:10+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,49 +296,49 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T16:47:00+01:00",
+   "aktualisiert": "2026-12-06T17:17:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-06T16:55:00+01:00",
+   "bis": "2026-12-06T17:50:00+01:00",
    "kennzahl": [
     "Version",
-    "0.332 auf der Brille"
+    "0.333 auf der Brille"
    ],
-   "wecker": "0.332 Bau prüfen",
-   "wecker_zeit": "2026-12-06T16:47:00+01:00",
-   "jetzt": "Test 0.332 (Zug fährt ab/kommt, Kasten tragen) läuft; danach 0.333 (Start 3-2-1, Smiley, Wand MR/VR/CJ) aufspielen.",
+   "wecker": "",
+   "wecker_zeit": "",
+   "jetzt": "Test 0.333 (Start 3-2-1, Smiley, Wand MR/VR/CJ) läuft; danach 0.334 Wand-Kreis bauen, 0.335 Zug-Kreis + echte Klänge ist fertig vorbereitet.",
    "schritte": [
     [
-     "0.331 Raum-Kasten + Himmel-Fix: Test grün",
+     "0.332 Zug fährt ab: Test, 2 Fehler gefunden + behoben",
      "fertig",
-     "16:05"
+     "16:50"
     ],
     [
-     "Spielablauf festgelegt (Operator\\Regie)",
+     "Klänge geholt (4 × CC0)",
      "fertig",
-     "16:20"
+     "16:57"
     ],
     [
-     "0.332 auf der Brille",
+     "0.333 auf der Brille",
      "fertig",
-     "16:40"
+     "17:11"
     ],
     [
-     "Test MR-Kasten Teil 2",
+     "Test Start + Hauptmenü-Wand",
      "laeuft",
-     "16:45"
+     "17:16"
     ],
     [
-     "0.333 Start + Hauptmenü-Wand (fertig vorbereitet)",
+     "0.334 Wand-Kreis bauen",
      "wartet",
      ""
     ],
     [
-     "Klänge holen: Operator\\Klaenge_holen.bat starten",
-     "nutzer",
+     "0.335 Zug-Kreis (steht/Backjump) + Klänge",
+     "wartet",
      ""
     ],
     [
-     "0.334 Wand-Kreis · Spot-Tests 2–8",
+     "Spot-Tests 2–8",
      "wartet",
      ""
     ],
