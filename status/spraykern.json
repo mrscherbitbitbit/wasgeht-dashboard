@@ -1,104 +1,99 @@
 {
- "chat": "SprayKern – Regie",
- "projekt": "SprayKern",
- "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T20:50:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-06T21:25:00+01:00",
- "kennzahl": [
-  "Version",
-  "0.335 auf der Brille"
- ],
- "wecker": "Spot 7 auswerten",
- "wecker_zeit": "2026-12-06T21:00:00+01:00",
- "jetzt": "Spot-Tests der Metro-Welt (7 von 8 durch, alle ~72 B/s). Danach heute Nacht: die 20 Züge als Pakete bauen, dann 0.336 „nur noch 20 Züge“.",
- "schritte": [
-  [
-   "0.333 Start: 3-2-1, Smiley, Wand MR · VR · CONCRETE JUNGLE – grün",
-   "fertig",
-   "17:19"
+  "chat": "SprayKern – Regie",
+  "projekt": "SprayKern",
+  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
+  "aktualisiert": "2026-12-06T21:27:00+01:00",
+  "zustand": "laeuft",
+  "bis": "2026-12-06T22:45:00+01:00",
+  "kennzahl": [
+    "Version",
+    "0.335 auf der Brille"
   ],
-  [
-   "0.334 Wand-Kreis (2 s zeigen, Textur, Schieben, Zoom) – grün",
-   "fertig",
-   "17:52"
+  "wecker": "Paketbau der 20 Züge prüfen",
+  "wecker_zeit": "2026-12-06T21:57:00+01:00",
+  "jetzt": "Alle 8 Metro-Spots getestet (überall ~72 B/s, bemalbar). Jetzt baut der PC die 20 Züge als Pakete, danach 0.336 „nur noch diese 20 Züge“.",
+  "schritte": [
+    [
+      "0.333 Start: 3-2-1, Smiley, Wand MR · VR · CONCRETE JUNGLE – grün",
+      "fertig",
+      "17:19"
+    ],
+    [
+      "0.334 Wand-Kreis (2 s zeigen, Textur, Schieben, Zoom) – grün",
+      "fertig",
+      "17:52"
+    ],
+    [
+      "0.335 Zug-Kreis: STEHT / BACKJUMP, Himmel dahinter, echte Klänge – grün",
+      "fertig",
+      "18:26"
+    ],
+    [
+      "Spot-Tests Metro 1–8 (alle ~72 B/s, bemalbar; Yard-Starts zu weit → behoben in 0.336)",
+      "fertig",
+      "21:25"
+    ],
+    [
+      "Die 20 Züge (v17) als Pakete bauen + auf die Brille",
+      "laeuft",
+      "21:26"
+    ],
+    [
+      "0.336 Nur noch die 20 Züge überall · Yard 2/3 Start an den Zügen · Kreis-Schrift größer",
+      "wartet",
+      ""
+    ],
+    [
+      "Ruckler bei 8 Sprühern untersuchen (14–78 je Spot)",
+      "wartet",
+      ""
+    ],
+    [
+      "0.337 VR: Single/Multi → Ortsliste der Metro-Welt mit Vorschaubild + Übersichtskarte",
+      "wartet",
+      ""
+    ],
+    [
+      "0.338 Fahrstühle als Spots · Tür geht nach dem Laden auf, bleiben + taggen",
+      "wartet",
+      ""
+    ],
+    [
+      "0.339 Concrete Jungle neu: Metro + Grundgerüst, Start in der Mitte, Kreis auf Wand/Zug",
+      "wartet",
+      ""
+    ],
+    [
+      "0.340 Klänge: Zug kommt/fährt (NYC, Montreal) beim Backjump",
+      "wartet",
+      ""
+    ],
+    [
+      "0.341 MR: Wände verschieben, Zwischenstücke automatisch",
+      "wartet",
+      ""
+    ],
+    [
+      "0.342 MR: Raum speichern + zu zweit wieder beitreten",
+      "wartet",
+      ""
+    ],
+    [
+      "Multiplayer Coop: 10 Maler / 20 Zuschauer, Monitore zum Dazukommen, Online/Offline unter MEHR",
+      "wartet",
+      ""
+    ],
+    [
+      "MR-Ideen: Gleisgasse, echte Fenster → Yard, Portal (später)",
+      "wartet",
+      ""
+    ],
+    [
+      "Martin spielt an (morgen Abend)",
+      "nutzer",
+      ""
+    ]
   ],
-  [
-   "0.335 Zug-Kreis: STEHT / BACKJUMP, Himmel dahinter, echte Klänge – grün",
-   "fertig",
-   "18:26"
-  ],
-  [
-   "Spot-Tests Metro 1–6 (72 B/s, bemalbar; Yard-Starts zu weit → behoben in 0.336)",
-   "fertig",
-   "20:36"
-  ],
-  [
-   "Spot-Tests 7–8 (Abstellgleise)",
-   "laeuft",
-   "20:37"
-  ],
-  [
-   "Die 20 Züge (v17) als Pakete bauen + auf die Brille (über Nacht)",
-   "wartet",
-   ""
-  ],
-  [
-   "0.336 Nur noch die 20 Züge überall · Yard 2/3 Start an den Zügen · Kreis-Schrift größer",
-   "wartet",
-   ""
-  ],
-  [
-   "Ruckler bei 8 Sprühern untersuchen (14–78 je Spot)",
-   "wartet",
-   ""
-  ],
-  [
-   "0.337 VR: Single/Multi → Ortsliste der Metro-Welt mit Vorschaubild + Übersichtskarte",
-   "wartet",
-   ""
-  ],
-  [
-   "0.338 Fahrstühle als Spots · Tür geht nach dem Laden auf, bleiben + taggen",
-   "wartet",
-   ""
-  ],
-  [
-   "0.339 Concrete Jungle neu: Metro + Grundgerüst, Start in der Mitte, Kreis auf Wand/Zug",
-   "wartet",
-   ""
-  ],
-  [
-   "0.340 Klänge: Zug kommt/fährt (NYC, Montreal) beim Backjump",
-   "wartet",
-   ""
-  ],
-  [
-   "0.341 MR: Wände verschieben, Zwischenstücke automatisch",
-   "wartet",
-   ""
-  ],
-  [
-   "0.342 MR: Raum speichern + zu zweit wieder beitreten",
-   "wartet",
-   ""
-  ],
-  [
-   "Multiplayer Coop: 10 Maler / 20 Zuschauer, Monitore zum Dazukommen, Online/Offline unter MEHR",
-   "wartet",
-   ""
-  ],
-  [
-   "MR-Ideen: Gleisgasse, echte Fenster → Yard, Portal (später)",
-   "wartet",
-   ""
-  ],
-  [
-   "Martin spielt an (morgen Abend)",
-   "nutzer",
-   ""
-  ]
- ],
- "ziel": "Bis Martins Anspielen alles hart durchgetestet und die offenen Punkte behoben",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
+  "ziel": "Bis Martins Anspielen alles hart durchgetestet und die offenen Punkte behoben",
+  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
