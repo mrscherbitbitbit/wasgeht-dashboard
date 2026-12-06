@@ -2,35 +2,30 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-06T03:04:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-06T03:25:00+01:00",
+ "aktualisiert": "2026-12-06T03:24:00+01:00",
+ "zustand": "wartet_auf_dich",
+ "bis": "",
  "kennzahl": [
   "Version",
-  "0.313 baut (2. Lauf)"
+  "0.313 gebaut"
  ],
  "wecker": "Prüfung 00:12",
  "wecker_zeit": "2026-12-06T00:12:00+01:00",
- "jetzt": "0.313 Metro-Netz: zweiter Bau läuft (Zone lag erst im falschen Ordner). Baukasten hat jetzt Welt „Grundgerüst (fest)“.",
+ "jetzt": "0.313 Metro-Netz fertig gebaut (nur APK). Wartet auf die Brille (ca. 05:05) zum Aufspielen.",
  "schritte": [
   [
-   "Baukasten: Grundgerüst-Welt fest, Gelände-Flimmern weg",
+   "Baukasten: Höhe, Grundgerüst speichern, Speicherstände",
    "fertig",
-   "03:04"
+   "03:24"
   ],
   [
-   "1. Bau ohne Metro-Netz (falscher Ordner)",
+   "0.313 mit Metro-Netz gebaut (25 Orte)",
    "fertig",
-   "02:55"
+   "03:16"
   ],
   [
-   "2. Bau 0.313 mit Metro-Netz",
-   "laeuft",
-   "03:03"
-  ],
-  [
-   "Auf die Brille (Brille war aus)",
-   "wartet",
+   "Brille anstecken + Bescheid geben",
+   "nutzer",
    ""
   ]
  ],
