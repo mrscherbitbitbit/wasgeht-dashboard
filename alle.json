@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T14:32:45+00:00",
+ "gebaut": "2026-12-06T15:21:17+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -285,44 +285,49 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-06T15:33:00+01:00",
+   "aktualisiert": "2026-12-06T16:22:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-06T16:15:00+01:00",
+   "bis": "2026-12-06T16:50:00+01:00",
    "kennzahl": [
     "Version",
-    "0.331 im Bau"
+    "0.332 im Bau"
    ],
-   "wecker": "0.331 Bau prüfen",
-   "wecker_zeit": "2026-12-06T16:02:00+01:00",
-   "jetzt": "0.331 (MR-Raum-Kasten 3,3×3,3×2,5 m + Himmel-Fix) wird gebaut; danach MR-Test, dann Spot-Tests 2–8.",
+   "wecker": "0.332 Bau prüfen",
+   "wecker_zeit": "2026-12-06T16:47:00+01:00",
+   "jetzt": "Spielablauf von Martin aufgeschrieben (Operator\\Regie). 0.332 (Zug fährt ab, Raum mitnehmen) wird gebaut; danach 0.333 Start + Hauptmenü.",
    "schritte": [
     [
-     "0.330 Himmel mit 3 Schichten: 71,7 B/s, Parallaxe ✔",
+     "0.331 Raum-Kasten + Himmel-Fix: Test grün",
      "fertig",
-     "14:38"
+     "16:05"
     ],
     [
-     "Spot Yard 1: 72 B/s, bemalbar ✔, Start zu weit von den Zügen",
+     "Spielablauf festgelegt (MR / VR / Concrete Jungle)",
      "fertig",
-     "15:02"
+     "16:20"
     ],
     [
-     "0.331 Raum-Kasten + Himmel-Fix bauen",
+     "0.332 bauen",
      "laeuft",
-     "15:31"
+     "16:21"
     ],
     [
-     "MR-Test Kasten + Himmel-Fotos",
+     "Test MR Kasten Teil 2",
      "wartet",
      ""
     ],
     [
-     "Spot-Tests 2–8 (1 und 8 Sprüher)",
+     "0.333 Start: 3-2-1, Smiley, Wand mit MR/VR/CJ",
      "wartet",
      ""
     ],
     [
-     "Zug wegrollen, Raum mitnehmen, Sound",
+     "0.334 Wand-Kreis · 0.335 Zug-Kreis",
+     "wartet",
+     ""
+    ],
+    [
+     "Spot-Tests 2–8",
      "wartet",
      ""
     ],
