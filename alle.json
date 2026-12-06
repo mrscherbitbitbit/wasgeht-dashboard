@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-06T15:21:17+00:00",
+ "gebaut": "2026-12-06T15:29:14+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -248,37 +248,48 @@
    "datei": "mortal-kopfnuss.json"
   },
   {
-   "chat": "SprayKern – Zug-Chat",
-   "projekt": "SprayKern Züge",
+   "chat": "Zug-Chat (Zugbau lokal)",
+   "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
-   "aktualisiert": "2026-12-05T18:00:00+01:00",
-   "zustand": "fertig",
+   "aktualisiert": "2026-12-06T16:29:00+01:00",
+   "zustand": "pause",
    "kennzahl": [
-    "Im Cut",
-    "82 Züge (35 offen für später)"
+    "Im Spiel",
+    "20 Züge"
    ],
-   "wecker": "",
-   "wecker_zeit": "",
-   "jetzt": "Cut um 17:20. 82 Züge im Cut, alle in der 3D-Vorschau. Liste: Zuege_Neu_Max\\Cut_2026-12-05_Liste.txt.",
+   "wecker": "Weitermachen v18",
+   "wecker_zeit": "2026-12-10T11:11:00+01:00",
+   "jetzt": "Pause bis Do 11:11. Im Spiel nur die 20 Züge vom 06.12.; 96 Züge werden später als v18 neu gebaut.",
    "schritte": [
     [
-     "Bau bis Prag Metro M1",
+     "Fotoarchiv v4: 116 Züge gesammelt und bewertet",
      "fertig",
-     "16:18"
+     "06.12. 15:20"
     ],
     [
-     "3D-Vorschau: 82 Züge",
+     "Bauplan-Editor und Stitch-Werkzeug",
      "fertig",
-     "17:05"
+     "06.12."
     ],
     [
-     "Cut-Liste für die Regie",
-     "fertig",
-     "18:00"
+     "Archiv v4b (Stadtfilter, Seitenansichten)",
+     "wartet",
+     ""
+    ],
+    [
+     "96 Züge messen, Pläne v5, Editor",
+     "wartet",
+     ""
+    ],
+    [
+     "Bauen v18 in Blender",
+     "wartet",
+     ""
     ]
    ],
-   "ziel": "Cut gemacht – Ende Alpha",
+   "ziel": "Alle Züge aus echten Maßen neu bauen (v18)",
    "dashboard": "",
+   "bis": "",
    "datei": "spraykern-zugbau.json"
   },
   {
