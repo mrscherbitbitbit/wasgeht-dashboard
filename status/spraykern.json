@@ -2,71 +2,36 @@
   "chat": "SprayKern – Regie",
   "projekt": "SprayKern",
   "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-  "aktualisiert": "2026-12-06T23:46:00+01:00",
+  "aktualisiert": "2026-12-07T08:36:00+01:00",
   "zustand": "laeuft",
   "bis": "2026-12-07T10:00:00+01:00",
   "kennzahl": [
     "Version",
-    "0.336 auf der Brille"
+    "0.345 auf der Brille"
   ],
-  "wecker": "Nachtarbeit, Bericht um 10 Uhr",
-  "wecker_zeit": "2026-12-07T10:00:00+01:00",
-  "jetzt": "Nachtschicht bis 10 Uhr (Martin: ohne Zwischenberichte). 0.336 mit nur noch 20 Zügen ist drauf und wird getestet; danach Ortsliste, Fahrstuhl, Zug-Klänge, Concrete Jungle.",
+  "wecker": "Test t_k345 auswerten",
+  "wecker_zeit": "2026-12-07T08:45:00+01:00",
+  "jetzt": "Nachtschicht: 10 Versionen (0.336–0.345) gebaut und getestet. Gerade Test 0.345 (Zug-Ankunft im Takt, EW7-Ruckler). Bericht um 10 Uhr.",
   "schritte": [
     [
-      "Spot-Tests Metro 1–8 (alle ~72 B/s, bemalbar)",
+      "0.336–0.341: 20 Züge, Ortsliste + Karte, Fahrstuhl bleibt, MR-Klänge, CJ neu, MR-Wände verschieben",
       "fertig",
-      "21:25"
+      "04:00"
     ],
     [
-      "Die 20 Züge (v17) als Pakete auf der Brille (Einbau-Werkzeug repariert)",
+      "Gesamttests 0.341 und 0.344: alle Orte ~72 B/s, nur EW7 4 Ruckler beim ersten Hinsehen",
       "fertig",
-      "22:44"
+      "08:01"
     ],
     [
-      "0.336 Nur noch die 20 Züge · Yard 2/3 Start · Ruckler-Fix – Test läuft",
+      "0.342 Fahrstühle als Orte · 0.343/0.344 Metro-Züge klingen echt (Ankunft, Abfahrt, Rollen)",
+      "fertig",
+      "07:45"
+    ],
+    [
+      "0.345 Ankunfts-Klang hält mit dem Zug – Test läuft",
       "laeuft",
-      "23:14"
-    ],
-    [
-      "0.337 VR: Ortsliste der Metro-Welt mit Vorschaubild + Übersichtskarte",
-      "wartet",
-      ""
-    ],
-    [
-      "0.338 Fahrstuhl: Kabine fährt mit an den Start, Türen auf, bleiben und taggen",
-      "wartet",
-      ""
-    ],
-    [
-      "0.339 Echte Klänge: Zug kommt an / fährt ab (Montreal, New York)",
-      "wartet",
-      ""
-    ],
-    [
-      "0.340 Concrete Jungle neu: Metro-Welt + Stadt, Start in der Mitte, Kreis auf Wand/Zug",
-      "wartet",
-      ""
-    ],
-    [
-      "Blender-Briefkasten auf Martins PC (für Level-Arbeit über Nacht)",
-      "wartet",
-      ""
-    ],
-    [
-      "0.341 MR: Wände verschieben, Zwischenstücke automatisch",
-      "wartet",
-      ""
-    ],
-    [
-      "0.342 MR: Raum speichern + zu zweit wieder beitreten",
-      "wartet",
-      ""
-    ],
-    [
-      "Multiplayer Coop: 10 Maler / 20 Zuschauer, Monitore, Online/Offline unter MEHR",
-      "wartet",
-      ""
+      "08:28"
     ],
     [
       "Bericht an Martin (zusammengefasst)",
@@ -74,7 +39,12 @@
       "10:00"
     ],
     [
-      "Martin spielt an (morgen Abend)",
+      "Fragen an Martin: Fahrstühle richtig gedeutet? Pfosten vor Fahrstuhl weg? Online/Multiplayer als Nächstes?",
+      "nutzer",
+      ""
+    ],
+    [
+      "Martin spielt an",
       "nutzer",
       ""
     ]
