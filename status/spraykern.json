@@ -2,45 +2,45 @@
   "chat": "SprayKern – Regie",
   "projekt": "SprayKern",
   "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-  "aktualisiert": "2026-12-07T08:36:00+01:00",
+  "aktualisiert": "2026-12-07T10:00:00+01:00",
   "zustand": "laeuft",
-  "bis": "2026-12-07T10:00:00+01:00",
+  "bis": "2026-12-07T23:00:00+01:00",
   "kennzahl": [
-    "Version",
-    "0.345 auf der Brille"
+    "Ortsprüfung",
+    "0 / 34 Orte"
   ],
-  "wecker": "Test t_k345 auswerten",
-  "wecker_zeit": "2026-12-07T08:45:00+01:00",
-  "jetzt": "Nachtschicht: 10 Versionen (0.336–0.345) gebaut und getestet. Gerade Test 0.345 (Zug-Ankunft im Takt, EW7-Ruckler). Bericht um 10 Uhr.",
+  "wecker": "Probe EW3 auswerten",
+  "wecker_zeit": "2026-12-07T10:05:00+01:00",
+  "jetzt": "Große Ortsprüfung (Martin 09:10): 34 Orte × 6 Punkte (läuft, malt, ganz bemalt, nach Laden gleich, bemalbar, Züge). Probe EW3 läuft. 0.346 drauf (Vordach vor Fahrstuhl weg).",
   "schritte": [
     [
-      "0.336–0.341: 20 Züge, Ortsliste + Karte, Fahrstuhl bleibt, MR-Klänge, CJ neu, MR-Wände verschieben",
+      "Nachtschicht: 0.336–0.345 gebaut und getestet",
       "fertig",
-      "04:00"
+      "08:45"
     ],
     [
-      "Gesamttests 0.341 und 0.344: alle Orte ~72 B/s, nur EW7 4 Ruckler beim ersten Hinsehen",
+      "0.346 Vordach/Pfosten vor dem oberen Fahrstuhl weg",
       "fertig",
-      "08:01"
+      "09:37"
     ],
     [
-      "0.342 Fahrstühle als Orte · 0.343/0.344 Metro-Züge klingen echt (Ankunft, Abfahrt, Rollen)",
+      "Dashboard: Ampel 34 Orte × 6 Punkte (Martins Liste)",
       "fertig",
-      "07:45"
+      "09:55"
     ],
     [
-      "0.345 Ankunfts-Klang hält mit dem Zug – Test läuft",
+      "Ortsprüfung Probe EW3",
       "laeuft",
-      "08:28"
+      "09:39"
     ],
     [
-      "Bericht an Martin (zusammengefasst)",
+      "Ortsprüfung alle 34 Orte (erste Runde)",
       "wartet",
-      "10:00"
+      "23:00"
     ],
     [
-      "Fragen an Martin: Fahrstühle richtig gedeutet? Pfosten vor Fahrstuhl weg? Online/Multiplayer als Nächstes?",
-      "nutzer",
+      "Rote/gelbe Punkte reparieren, nachtesten",
+      "wartet",
       ""
     ],
     [
