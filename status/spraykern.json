@@ -2,53 +2,53 @@
   "chat": "SprayKern – Regie",
   "projekt": "SprayKern",
   "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-  "aktualisiert": "2026-12-07T10:00:00+01:00",
+  "aktualisiert": "2026-12-15T15:11:00+01:00",
   "zustand": "laeuft",
-  "bis": "2026-12-07T23:00:00+01:00",
+  "bis": "2026-12-15T16:30:00+01:00",
   "kennzahl": [
-    "Ortsprüfung",
-    "0 / 34 Orte"
+    "Version",
+    "0.403 (Brille: 0.350)"
   ],
-  "wecker": "Probe EW3 auswerten",
-  "wecker_zeit": "2026-12-07T10:05:00+01:00",
-  "jetzt": "Große Ortsprüfung (Martin 09:10): 34 Orte × 6 Punkte (läuft, malt, ganz bemalt, nach Laden gleich, bemalbar, Züge). Probe EW3 läuft. 0.346 drauf (Vordach vor Fahrstuhl weg).",
+  "wecker": "0.403 einspielen und bauen",
+  "wecker_zeit": "2026-12-15T15:16:00+01:00",
+  "jetzt": "Schlanker Neustart: alte Züge, Spots, Oceanwide, Cité, Lobby, CJ raus; Stationen landen im Metro-Netz; Sprachnotizen 07.12. werden abgearbeitet.",
   "schritte": [
     [
-      "Nachtschicht: 0.336–0.345 gebaut und getestet",
+      "0.350 Fahrstuhl ganz bemalbar, Stationszug immer da – getestet",
       "fertig",
-      "08:45"
+      "13:36"
     ],
     [
-      "0.346 Vordach/Pfosten vor dem oberen Fahrstuhl weg",
+      "Inventur + Schlank-Plan mit Martin (21 Züge, 7 U-Bahnhöfe, Ihme, Metro-Netz)",
       "fertig",
-      "09:37"
+      "14:30"
     ],
     [
-      "Dashboard: Ampel 34 Orte × 6 Punkte (Martins Liste)",
-      "fertig",
-      "09:55"
-    ],
-    [
-      "Ortsprüfung Probe EW3",
+      "0.400–0.402 alte Züge raus, Orte ausgemistet, ein Menü-Look (Dateien nach _Alt)",
       "laeuft",
-      "09:39"
+      "15:30"
     ],
     [
-      "Ortsprüfung alle 34 Orte (erste Runde)",
+      "0.403 Verändermodus, Lade-Fahrstuhl weg, STARTWAND, MR-Tiefe aus",
+      "laeuft",
+      "15:45"
+    ],
+    [
+      "Ruckeln bei ganz bemalt messen (Test läuft)",
+      "laeuft",
+      "15:20"
+    ],
+    [
+      "Tasche beim Schweben an der Hüfte, Löscher-Gefade halb so breit",
       "wartet",
-      "23:00"
+      "16:30"
     ],
     [
-      "Rote/gelbe Punkte reparieren, nachtesten",
+      "Skizze (Pinn-Bild) überarbeiten, Metro-Netz Sichtweite",
       "wartet",
-      ""
-    ],
-    [
-      "Martin spielt an",
-      "nutzer",
       ""
     ]
   ],
-  "ziel": "Bis Martins Anspielen alles hart durchgetestet und die offenen Punkte behoben",
+  "ziel": "Schlankes Spiel: 7 U-Bahnhöfe im Metro-Netz, Ihme-Zentrum, Halle mit 21 Zügen, MR – alles flüssig und bemalbar",
   "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
