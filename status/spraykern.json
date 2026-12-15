@@ -1,59 +1,49 @@
 {
-  "chat": "SprayKern – Regie",
-  "projekt": "SprayKern",
-  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-  "aktualisiert": "2026-12-15T21:08:00+01:00",
-  "zustand": "laeuft",
-  "bis": "2026-12-15T21:30:00+01:00",
-  "kennzahl": [
-    "Version",
-    "0.413 baut (Brille: 0.412)"
+ "chat": "SprayKern – Regie",
+ "projekt": "SprayKern",
+ "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
+ "aktualisiert": "2026-12-16T00:11:00+01:00",
+ "zustand": "laeuft",
+ "bis": "2026-12-17T12:00:00+01:00",
+ "kennzahl": [
+  "Version",
+  "0.415 baut"
+ ],
+ "wecker": "Bau 0.413 prüfen + Test",
+ "wecker_zeit": "2026-12-15T21:09:00+01:00",
+ "jetzt": "0.415 Netz voll baut (21 Züge im Metro-Netz, Ihme raus); danach 36-h-Dauertest bis Do 12:00",
+ "schritte": [
+  [
+   "0.414 Eine Ortskarte gebaut und getestet",
+   "fertig",
+   "15.12. 23:33"
   ],
-  "wecker": "Bau 0.413 prüfen + Test",
-  "wecker_zeit": "2026-12-15T21:09:00+01:00",
-  "jetzt": "0.413 Werkzeuge wird gebaut; danach Menü-Prüfung nach Usability und Testkatalog aus den alten Tests.",
-  "schritte": [
-    [
-      "0.405 App ohne alte Züge (663 MB statt 1,6 GB), Halle zeigt 21 Paket-Züge",
-      "fertig",
-      "16:57"
-    ],
-    [
-      "0.411/0.412 Startwand pur, MR-Wandtextur wieder, Ladebild + Bemal-Spots raus",
-      "fertig",
-      "20:20"
-    ],
-    [
-      "0.413 Werkzeuge: Vorlage vor die Nase, Löscher-Ruckeln, Buffen-Farbstich, Rolle",
-      "laeuft",
-      "21:25"
-    ],
-    [
-      "Menüs prüfen (Usability) + neue Menüstruktur mit 3 Oberkategorien",
-      "wartet",
-      ""
-    ],
-    [
-      "Testkatalog aus alten Tests, autonom nach jedem Bau",
-      "wartet",
-      ""
-    ],
-    [
-      "Züge im Spiel: Hand-Kollision, Scheiben bemalbar, Metro-Netz-Züge",
-      "wartet",
-      ""
-    ],
-    [
-      "Skizze + Sprühbild (Kachelnähte, Dreiecke)",
-      "wartet",
-      ""
-    ],
-    [
-      "Zug-Rückmeldungen an KI-Pilot (in PROJECT_STATE)",
-      "fertig",
-      "18:55"
-    ]
+  [
+   "0.415: 7 Züge fahren, 14 stehen echt, Ihme raus",
+   "laeuft",
+   "16.12. 00:11"
   ],
-  "ziel": "Schlankes Spiel: 7 U-Bahnhöfe im Metro-Netz, Ihme-Zentrum, Halle mit 21 Zügen, MR – alles flüssig und bemalbar",
-  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
+  [
+   "Katalog K1–K7 nach jedem Bau",
+   "wartet",
+   ""
+  ],
+  [
+   "Stufen S1–S6: Netz voll bis 100 % bemalt, 2-h-Schleifen",
+   "wartet",
+   ""
+  ],
+  [
+   "Schleusen prüfen: nötig oder weg?",
+   "wartet",
+   ""
+  ],
+  [
+   "Vorstellung fehlerfreies Spiel",
+   "wartet",
+   "Do 17.12. 12:00"
+  ]
+ ],
+ "ziel": "Do 17.12. 12:00: komplett stressgetestetes Spiel",
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
