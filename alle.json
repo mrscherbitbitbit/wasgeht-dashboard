@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-15T14:11:33+00:00",
+ "gebaut": "2026-12-15T20:07:05+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,51 +296,56 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-15T15:11:00+01:00",
+   "aktualisiert": "2026-12-15T21:08:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-15T16:30:00+01:00",
+   "bis": "2026-12-15T21:30:00+01:00",
    "kennzahl": [
     "Version",
-    "0.403 (Brille: 0.350)"
+    "0.413 baut (Brille: 0.412)"
    ],
-   "wecker": "0.403 einspielen und bauen",
-   "wecker_zeit": "2026-12-15T15:16:00+01:00",
-   "jetzt": "Schlanker Neustart: alte Züge, Spots, Oceanwide, Cité, Lobby, CJ raus; Stationen landen im Metro-Netz; Sprachnotizen 07.12. werden abgearbeitet.",
+   "wecker": "Bau 0.413 prüfen + Test",
+   "wecker_zeit": "2026-12-15T21:09:00+01:00",
+   "jetzt": "0.413 Werkzeuge wird gebaut; danach Menü-Prüfung nach Usability und Testkatalog aus den alten Tests.",
    "schritte": [
     [
-     "0.350 Fahrstuhl ganz bemalbar, Stationszug immer da – getestet",
+     "0.405 App ohne alte Züge (663 MB statt 1,6 GB), Halle zeigt 21 Paket-Züge",
      "fertig",
-     "13:36"
+     "16:57"
     ],
     [
-     "Inventur + Schlank-Plan mit Martin (21 Züge, 7 U-Bahnhöfe, Ihme, Metro-Netz)",
+     "0.411/0.412 Startwand pur, MR-Wandtextur wieder, Ladebild + Bemal-Spots raus",
      "fertig",
-     "14:30"
+     "20:20"
     ],
     [
-     "0.400–0.402 alte Züge raus, Orte ausgemistet, ein Menü-Look (Dateien nach _Alt)",
+     "0.413 Werkzeuge: Vorlage vor die Nase, Löscher-Ruckeln, Buffen-Farbstich, Rolle",
      "laeuft",
-     "15:30"
+     "21:25"
     ],
     [
-     "0.403 Verändermodus, Lade-Fahrstuhl weg, STARTWAND, MR-Tiefe aus",
-     "laeuft",
-     "15:45"
-    ],
-    [
-     "Ruckeln bei ganz bemalt messen (Test läuft)",
-     "laeuft",
-     "15:20"
-    ],
-    [
-     "Tasche beim Schweben an der Hüfte, Löscher-Gefade halb so breit",
-     "wartet",
-     "16:30"
-    ],
-    [
-     "Skizze (Pinn-Bild) überarbeiten, Metro-Netz Sichtweite",
+     "Menüs prüfen (Usability) + neue Menüstruktur mit 3 Oberkategorien",
      "wartet",
      ""
+    ],
+    [
+     "Testkatalog aus alten Tests, autonom nach jedem Bau",
+     "wartet",
+     ""
+    ],
+    [
+     "Züge im Spiel: Hand-Kollision, Scheiben bemalbar, Metro-Netz-Züge",
+     "wartet",
+     ""
+    ],
+    [
+     "Skizze + Sprühbild (Kachelnähte, Dreiecke)",
+     "wartet",
+     ""
+    ],
+    [
+     "Zug-Rückmeldungen an KI-Pilot (in PROJECT_STATE)",
+     "fertig",
+     "18:55"
     ]
    ],
    "ziel": "Schlankes Spiel: 7 U-Bahnhöfe im Metro-Netz, Ihme-Zentrum, Halle mit 21 Zügen, MR – alles flüssig und bemalbar",
