@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-16T19:43:06+00:00",
+ "gebaut": "2026-12-16T23:03:31+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -50,30 +50,25 @@
    "chat": "Junky Island – Regie",
    "projekt": "Junky Island",
    "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
-   "aktualisiert": "2026-12-05T16:58:00+01:00",
+   "aktualisiert": "2026-12-17T00:05:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Junky-Version",
     "0.4.55"
    ],
-   "wecker": "Fr 11.12., 20:40",
-   "wecker_zeit": "2026-12-11T20:40:00+01:00",
-   "jetzt": "Spielführer mit Warum/Wo/So geht’s und Vorspulen ist drin – wartet aufs Anspielen.",
+   "wecker": "kein Wecker",
+   "wecker_zeit": "",
+   "jetzt": "Nichts läuft – wartet auf dich: anspielen, vier Fragen, neuer Maltermin.",
    "schritte": [
     [
-     "Was-geht-Seite live",
+     "Entwicklermodus für alle Akte (0.4.54)",
      "fertig",
      "05.12."
     ],
     [
-     "Entwicklermodus für alle Akte (0.4.54)",
-     "fertig",
-     "13:43"
-    ],
-    [
      "Spielführer: Warum, Wo, So geht’s, Vorspulen (0.4.55)",
      "fertig",
-     "16:58"
+     "05.12."
     ],
     [
      "Anspielen: Entwicklermodus, Professor, Maya, Taxi",
@@ -86,9 +81,9 @@
      "wartet auf dich"
     ],
     [
-     "3 Bilder malen + einbauen",
-     "wartet",
-     "Fr 11.12., 20:40"
+     "3 Bilder malen (Termin 11.12. ausgefallen)",
+     "nutzer",
+     "neuer Termin?"
     ],
     [
      "Danach: Figurenrunde, Krümel, Gerüst Akt 6",
