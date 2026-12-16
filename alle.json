@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-16T15:07:23+00:00",
+ "gebaut": "2026-12-16T18:45:36+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,16 +296,16 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-16T16:07:00+01:00",
-   "zustand": "laeuft",
-   "bis": "2026-12-17T12:00:00+01:00",
+   "aktualisiert": "2026-12-16T19:50:00+01:00",
+   "zustand": "wartet_auf_dich",
+   "bis": "",
    "kennzahl": [
     "Version",
     "0.423"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nachttest läuft: alle 21 Hallenzüge Wholecar, dann 24 Runden Langschleife (~6 h)",
+   "jetzt": "Nachttest ab 16:54 verloren (Unity war zu). Neustart mit Schwarm-Test (deine 31 Bilder, bis 8 Sprüher). Neu: Online-Koop bis Do abend – Fragen an dich",
    "schritte": [
     [
      "0.415–0.421: 21 Züge im Netz, Nachttests, 5 Fehler behoben",
@@ -313,29 +313,29 @@
      "07:40"
     ],
     [
-     "0.422: Ortswahl während der Fahrt wird vorgemerkt",
+     "0.422: Ortswahl während der Fahrt vorgemerkt",
      "fertig",
      "09:38"
     ],
     [
-     "Langschleife 2,5 h: 0 Abstürze, Speicher flach",
-     "fertig",
-     "13:48"
-    ],
-    [
-     "0.423: Speicherleck (Puffer, alte Flächen) behoben",
-     "fertig",
-     "14:17"
-    ],
-    [
-     "Katalog 0.423 grün",
+     "0.423: Speicherleck behoben, Katalog grün",
      "fertig",
      "16:05"
     ],
     [
-     "Nacht: 21 Züge Wholecar + 24 Runden",
-     "laeuft",
-     "16:07"
+     "Nachttest t_n423 – ab 16:54 abgebrochen (Unity zu)",
+     "fertig",
+     "16:54"
+    ],
+    [
+     "Schwarm-Test 2/4/8 Sprüher mit deinen Bildern",
+     "wartet",
+     ""
+    ],
+    [
+     "Online-Koop für Do abend: Server-Wahl",
+     "nutzer",
+     ""
     ],
     [
      "Vorstellung",
