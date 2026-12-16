@@ -2,41 +2,41 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-16T02:33:00+01:00",
+ "aktualisiert": "2026-12-16T07:45:00+01:00",
  "zustand": "laeuft",
  "bis": "2026-12-17T12:00:00+01:00",
  "kennzahl": [
   "Version",
-  "0.418"
+  "0.421 baut"
  ],
  "wecker": "Bau 0.413 prüfen + Test",
  "wecker_zeit": "2026-12-15T21:09:00+01:00",
- "jetzt": "Stufentest S1–S4 auf Yard 1 mit echten Zügen (bemalen bis 100 %, weggehen, zurück)",
+ "jetzt": "Nachttests grün (kein Absturz, 72 fps), 3 Fehler behoben; 0.421 baut, dann Katalog und Tagesschleifen",
  "schritte": [
   [
-   "0.415–0.417: 21 Züge im Netz, Ihme raus, Speicher-Fix (echte Züge nur in der Nähe)",
-   "fertig",
-   "16.12. 02:08"
-  ],
-  [
-   "0.418: echte Züge auch auf Yards/Backjumps",
+   "0.415–0.418: 21 Züge im Netz, echte Züge in deiner Nähe",
    "fertig",
    "02:29"
   ],
   [
-   "Stufen S1–S4: Yard 1 bemalen bis 100 %",
+   "Nachttest: 8 Spots + 21 Hallenzüge voll, Schleifen – 0 Abstürze",
+   "fertig",
+   "05:09"
+  ],
+  [
+   "Stationen voll bis 51.563 Flächen – kein Absturz",
+   "fertig",
+   "07:02"
+  ],
+  [
+   "0.419–0.421: Zugfarbe, Galerie, tote Knöpfe",
+   "fertig",
+   "07:40"
+  ],
+  [
+   "Tagesschleifen 2 h + Katalog nach jedem Bau",
    "laeuft",
-   "02:33"
-  ],
-  [
-   "S5 alle Züge wholecar, S6 2-h-Schleifen",
-   "wartet",
-   ""
-  ],
-  [
-   "Schleusen prüfen",
-   "wartet",
-   ""
+   "07:45"
   ],
   [
    "Vorstellung",
