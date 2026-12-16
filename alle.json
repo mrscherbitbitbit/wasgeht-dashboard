@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-15T23:11:38+00:00",
+ "gebaut": "2026-12-16T01:33:02+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,44 +296,44 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-16T00:11:00+01:00",
+   "aktualisiert": "2026-12-16T02:33:00+01:00",
    "zustand": "laeuft",
    "bis": "2026-12-17T12:00:00+01:00",
    "kennzahl": [
     "Version",
-    "0.415 baut"
+    "0.418"
    ],
    "wecker": "Bau 0.413 prüfen + Test",
    "wecker_zeit": "2026-12-15T21:09:00+01:00",
-   "jetzt": "0.415 Netz voll baut (21 Züge im Metro-Netz, Ihme raus); danach 36-h-Dauertest bis Do 12:00",
+   "jetzt": "Stufentest S1–S4 auf Yard 1 mit echten Zügen (bemalen bis 100 %, weggehen, zurück)",
    "schritte": [
     [
-     "0.414 Eine Ortskarte gebaut und getestet",
+     "0.415–0.417: 21 Züge im Netz, Ihme raus, Speicher-Fix (echte Züge nur in der Nähe)",
      "fertig",
-     "15.12. 23:33"
+     "16.12. 02:08"
     ],
     [
-     "0.415: 7 Züge fahren, 14 stehen echt, Ihme raus",
+     "0.418: echte Züge auch auf Yards/Backjumps",
+     "fertig",
+     "02:29"
+    ],
+    [
+     "Stufen S1–S4: Yard 1 bemalen bis 100 %",
      "laeuft",
-     "16.12. 00:11"
+     "02:33"
     ],
     [
-     "Katalog K1–K7 nach jedem Bau",
+     "S5 alle Züge wholecar, S6 2-h-Schleifen",
      "wartet",
      ""
     ],
     [
-     "Stufen S1–S6: Netz voll bis 100 % bemalt, 2-h-Schleifen",
+     "Schleusen prüfen",
      "wartet",
      ""
     ],
     [
-     "Schleusen prüfen: nötig oder weg?",
-     "wartet",
-     ""
-    ],
-    [
-     "Vorstellung fehlerfreies Spiel",
+     "Vorstellung",
      "wartet",
      "Do 17.12. 12:00"
     ]
