@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T22:17:49+00:00",
+ "gebaut": "2026-12-17T23:13:57+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,45 +241,50 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-17T23:19:00+01:00",
+   "aktualisiert": "2026-12-18T00:14:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
-    "Züge auf neuem Stand",
-    "2 fertig, 1 im Bau (von 116)"
+    "Fertig gebaut",
+    "3 von 116"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Der PC prüft und baut den New York R46. Claude bereitet die New York R211 vor und nimmt alle Logos von den Zügen.",
+   "jetzt": "Dein PC baut R211, Berlin ohne Logos und R46 mit neuer Kupplung; Kopenhagen kommt gleich dazu.",
    "schritte": [
     [
-     "Paris MF01 fertig",
+     "R46 auf dem PC fertig: 0 Fehler, Maße wie im Plan",
      "fertig",
-     "18:35"
+     "23:35"
     ],
     [
-     "Berlin S-Bahn 481/482 fertig",
+     "Logos überall entfernt (Berlin v7)",
      "fertig",
-     "22:02"
+     "23:55"
     ],
     [
-     "New York R46: Codex und Vollbau auf dem PC",
-     "laeuft",
-     "seit 23:15"
+     "R211 neu gemessen und gebaut, Prüfbau ohne Fehler",
+     "fertig",
+     "00:10"
     ],
     [
-     "Logos überall entfernen",
+     "Bau auf dem PC: R211, Berlin v7, R46 v7",
      "laeuft",
-     ""
+     "00:14"
     ],
     [
-     "New York R211 messen und vorbereiten",
+     "Kopenhagen Metro: Prüfbau ohne Fehler, Ansichten laufen",
      "laeuft",
+     "00:14"
+    ],
+    [
+     "Martin nimmt alle gesammelt ab",
+     "nutzer",
      ""
     ]
    ],
-   "ziel": "Alle Züge auf den Stand des Paris MF01 bringen",
+   "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "2026-12-18T00:45:00+01:00",
+   "bis": "2026-12-18T01:40:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
