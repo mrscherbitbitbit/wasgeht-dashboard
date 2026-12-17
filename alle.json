@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T15:44:43+00:00",
+ "gebaut": "2026-12-17T15:53:24+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -246,15 +246,15 @@
    "chat": "Zugprüfung – Baukasten v20 (Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-17T15:30:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-17T16:54:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Schritt",
     "3 von 5"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Paris MF01 neu vermessen und als Schnellbau fertig. Wartet auf Martin: Codex_MF01_v20_starten.cmd doppelklicken.",
+   "jetzt": "Codex-Urteil ist da: korrigieren. Kopf, Türen und Dach des Paris MF01 werden nachgebessert.",
    "schritte": [
     [
      "Schritt 2: Baukasten v20",
@@ -262,24 +262,19 @@
      "17.12. 14:14"
     ],
     [
-     "MF01 neu vermessen, Plan v6 geschrieben",
-     "fertig",
-     "17.12. 15:05"
-    ],
-    [
-     "Schnellbau geprüft: 0 offene Anschlüsse, Kanten höchstens 2,1 cm neben dem Foto",
+     "Schritt 3: MF01 vermessen und als Schnellbau geprüft",
      "fertig",
      "17.12. 15:27"
     ],
     [
-     "Martin: Codex-Prüfung starten (.cmd)",
-     "nutzer",
-     ""
+     "Codex-Prüfung",
+     "fertig",
+     "17.12. 16:51"
     ],
     [
-     "Codex-Urteil auswerten und nachbessern",
-     "wartet",
-     ""
+     "Kopf, Türen, Dach nachbessern",
+     "laeuft",
+     "17.12. 16:54"
     ],
     [
      "Schritt 4: MF01 Vollbau",
@@ -294,7 +289,7 @@
    ],
    "ziel": "Züge nach echten Maßen bauen, Serienproduktion bleibt angehalten",
    "dashboard": "",
-   "bis": "",
+   "bis": "2026-12-17T19:00:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
