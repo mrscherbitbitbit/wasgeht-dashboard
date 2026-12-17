@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T19:46:46+00:00",
+ "gebaut": "2026-12-17T20:44:08+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,50 +241,39 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-17T18:15:00+01:00",
+   "aktualisiert": "2026-12-17T21:46:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
-    "Züge im v20-Stand",
-    "1 von 116 (Schnellbau)"
+    "Züge auf neuem Stand",
+    "1 fertig, 1 bereit (von 116)"
    ],
-   "wecker": "",
+   "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Paris MF01 hat jetzt eine echte Scheibe in der Führerstandstür. Serienplan steht. Wartet auf Martin: MF01_v20_Vollbau_starten.cmd, braucht kein Unity.",
+   "jetzt": "Berliner S-Bahn 481 ist neu gemessen und vorbereitet. Es fehlt nur der Vollbau auf dem PC.",
    "schritte": [
     [
-     "Paris MF01 nachgebessert und geprüft",
+     "Paris MF01 gebaut, Codex gibt ihn frei",
      "fertig",
-     "17.12. 18:13"
+     "20:20"
     ],
     [
-     "Serienplan für 116 Züge geschrieben",
+     "Berlin S-Bahn 481/482 neu gemessen, Prüfbau ohne Fehler",
      "fertig",
-     "17.12. 18:13"
+     "21:43"
     ],
     [
-     "Martin: MF01_v20_Vollbau_starten.cmd doppelklicken",
+     "Berlin_481_Vollbau_starten.cmd doppelklicken",
      "nutzer",
      ""
     ],
     [
-     "Welle 1: 6 Pilotzüge, zuerst Berlin 481",
-     "wartet",
-     ""
-    ],
-    [
-     "Welle 2: die 20 Züge im Spiel",
-     "wartet",
-     ""
-    ],
-    [
-     "Welle 3: die übrigen 89",
+     "Nächster Zug: New York R46",
      "wartet",
      ""
     ]
    ],
    "ziel": "Alle Züge auf den Stand des Paris MF01 bringen",
    "dashboard": "",
-   "bis": "",
    "datei": "spraykern-zugbau.json"
   },
   {
