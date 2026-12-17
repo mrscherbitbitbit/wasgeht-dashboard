@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T12:27:20+00:00",
+ "gebaut": "2026-12-17T12:49:24+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -243,48 +243,58 @@
    "datei": "mortal-kopfnuss.json"
   },
   {
-   "chat": "Zug-Chat (Zugbau lokal)",
-   "projekt": "SprayKern",
-   "link": "https://claude.ai/code/session_018Ru99Kmxam7dhqaQMCLNDh",
-   "aktualisiert": "2026-12-06T16:29:00+01:00",
-   "zustand": "pause",
+   "chat": "Zugprüfung – Baukasten v20 (Paris MF01)",
+   "projekt": "VRiting My Name",
+   "link": "",
+   "aktualisiert": "2026-12-17T13:50:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
-    "Im Spiel",
-    "20 Züge"
+    "Schritt",
+    "2 von 5"
    ],
-   "wecker": "Weitermachen v18",
-   "wecker_zeit": "2026-12-10T11:11:00+01:00",
-   "jetzt": "Pause bis Do 11:11. Im Spiel nur die 20 Züge vom 06.12.; 96 Züge werden später als v18 neu gebaut.",
+   "wecker": "",
+   "wecker_zeit": "",
+   "jetzt": "Baukasten v20 ist geschrieben, der Anschluss-Prüfer läuft gerade am Testzug Paris MF01. Danach auf den PC legen.",
    "schritte": [
     [
-     "Fotoarchiv v4: 116 Züge gesammelt und bewertet",
+     "Alter Baukasten v19 nachgebaut: 3 Züge, gleiche Form und Bilder",
      "fertig",
-     "06.12. 15:20"
+     "17.12. 12:55"
     ],
     [
-     "Bauplan-Editor und Stitch-Werkzeug",
+     "6 Umbauten: Rahmen, Schalter, Fenster, Achsstand, Front, Länge",
      "fertig",
-     "06.12."
+     "17.12. 13:30"
     ],
     [
-     "Archiv v4b (Stadtfilter, Seitenansichten)",
+     "Prüfer am Testzug MF01",
+     "laeuft",
+     ""
+    ],
+    [
+     "Auf den PC legen, Übergabe schreiben",
      "wartet",
      ""
     ],
     [
-     "96 Züge messen, Pläne v5, Editor",
+     "Schritt 3: MF01 als Schnellbau gegen das Original, dann Codex",
      "wartet",
      ""
     ],
     [
-     "Bauen v18 in Blender",
+     "Schritt 4: MF01 Vollbau",
+     "wartet",
+     ""
+    ],
+    [
+     "Schritt 5: die übrigen 6 Züge",
      "wartet",
      ""
     ]
    ],
-   "ziel": "Alle Züge aus echten Maßen neu bauen (v18)",
+   "ziel": "Züge nach echten Maßen bauen, Serienproduktion bleibt angehalten",
    "dashboard": "",
-   "bis": "",
+   "bis": "2026-12-17T14:45:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
