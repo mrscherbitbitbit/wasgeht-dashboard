@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T23:13:57+00:00",
+ "gebaut": "2026-12-17T23:19:54+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,7 +241,7 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T00:14:00+01:00",
+   "aktualisiert": "2026-12-18T00:19:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Fertig gebaut",
@@ -249,7 +249,7 @@
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Dein PC baut R211, Berlin ohne Logos und R46 mit neuer Kupplung; Kopenhagen kommt gleich dazu.",
+   "jetzt": "Dein PC baut R211 (Codex: freigeben), danach Berlin ohne Logos, R46 mit neuer Kupplung und Kopenhagen.",
    "schritte": [
     [
      "R46 auf dem PC fertig: 0 Fehler, Maße wie im Plan",
@@ -262,19 +262,19 @@
      "23:55"
     ],
     [
-     "R211 neu gemessen und gebaut, Prüfbau ohne Fehler",
+     "R211 neu gebaut, Codex: freigeben (A 0, B 4)",
      "fertig",
-     "00:10"
+     "00:16"
     ],
     [
-     "Bau auf dem PC: R211, Berlin v7, R46 v7",
-     "laeuft",
-     "00:14"
+     "Kopenhagen Metro gemessen, Prüfbau ohne Fehler",
+     "fertig",
+     "00:18"
     ],
     [
-     "Kopenhagen Metro: Prüfbau ohne Fehler, Ansichten laufen",
+     "PC baut: R211, Berlin v7, R46 v7, Kopenhagen",
      "laeuft",
-     "00:14"
+     "00:19"
     ],
     [
      "Martin nimmt alle gesammelt ab",
@@ -284,7 +284,7 @@
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "2026-12-18T01:40:00+01:00",
+   "bis": "2026-12-18T01:45:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
