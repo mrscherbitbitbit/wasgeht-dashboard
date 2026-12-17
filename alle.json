@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T12:52:22+00:00",
+ "gebaut": "2026-12-17T13:11:26+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -301,50 +301,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-17T13:52:00+01:00",
+   "aktualisiert": "2026-12-17T14:12:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.431 (baut)"
+    "0.431 getestet"
    ],
-   "wecker": "Passwort-Check alle 15 min",
+   "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Baue 0.431: Beamen statt Wagen, Oceanwide mit einem Turm. Tester-Version wartet auf Martins Passwort in Unity.",
+   "jetzt": "Baue die Tester-Version aus dem Stand 0.431",
    "schritte": [
     [
-     "0.429: Zugscheiben bemalbar",
-     "fertig",
-     "12:30"
-    ],
-    [
-     "0.430: Oceanwide + Welfenplatz, 72 Bilder/s getestet",
+     "0.430 Oceanwide + Welfenplatz",
      "fertig",
      "13:24"
     ],
     [
-     "0.431 bauen: Beamen, Oceanwide 1 Turm",
+     "0.431 Beamen statt Wagen, ein Turm – 72 Bilder/s",
+     "fertig",
+     "14:07"
+    ],
+    [
+     "Tester-Version bauen",
      "laeuft",
-     "13:44"
+     "14:11"
     ],
     [
-     "Test 0.431 auf der Brille",
+     "Tester-Version wie der Freund testen",
      "wartet",
      ""
     ],
     [
-     "Martin: Passwort in Unity eingeben",
+     "Hochladen ALPHA (nur nach 2. OK)",
      "nutzer",
-     ""
-    ],
-    [
-     "Tester-Version bauen + wie der Freund testen",
-     "wartet",
      ""
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-17T14:25:00+01:00",
+   "bis": "2026-12-17T14:45:00+01:00",
    "datei": "spraykern.json"
   },
   {
