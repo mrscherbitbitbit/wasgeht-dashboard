@@ -2,36 +2,30 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-17T08:13:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-17T08:55:00+01:00",
+ "aktualisiert": "2026-12-17T09:05:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
   "0.428"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Speicher-Leck gefunden und in 0.428 behoben. Jetzt: Paketliste für die Tester-Version (alle Orte + 21 Züge). Martin: Schlüssel anlegen.",
+ "jetzt": "Paketliste steht: 41 Dateien, 5,52 GB. Werkzeug für den Freund-Test ist fertig. Wartet auf Martins Schlüssel, dann Tester-Version bauen.",
  "schritte": [
   [
-   "Nacht t_n426: 24 Runden, kein Absturz",
-   "fertig",
-   "06:13"
-  ],
-  [
-   "0.427: Pakete aus OBB, Tester-Bau vorbereitet",
-   "fertig",
-   "07:05"
-  ],
-  [
-   "0.428: Materialien-Leck im Metro-Netz behoben (geprüft)",
+   "0.428: Materialien-Leck behoben (geprüft)",
    "fertig",
    "08:11"
   ],
   [
-   "Paketliste: alle Orte + 21 Züge",
-   "laeuft",
-   "08:11"
+   "Paketliste: alle Orte + 21 Züge → 41 Dateien, 5,52 GB",
+   "fertig",
+   "08:45"
+  ],
+  [
+   "Werkzeug Teil C: OBB füllen, Tester-App steuern",
+   "fertig",
+   "09:03"
   ],
   [
    "Martin: Schlüssel anlegen + Passwort in Unity",
