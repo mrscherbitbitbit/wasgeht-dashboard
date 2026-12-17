@@ -2,44 +2,39 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-17T03:45:00+01:00",
+ "aktualisiert": "2026-12-17T06:52:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-17T06:40:00+01:00",
+ "bis": "2026-12-17T08:30:00+01:00",
  "kennzahl": [
   "Version",
-  "0.426"
+  "0.427 (baut)"
  ],
- "wecker": "Nachtschleife auswerten",
- "wecker_zeit": "2026-12-17T06:40:00+01:00",
- "jetzt": "Online-Koop läuft über Unity Relay (Brille + 3 Testspieler, 72 fps); jetzt Nacht-Langschleife bis ca. 06:30.",
+ "wecker": "",
+ "wecker_zeit": "",
+ "jetzt": "Nacht-Test 24/24 Runden ohne Absturz. Jetzt: 0.427 bauen (Tester-Vorbereitung), dann Suche nach Materialien, die sich ansammeln.",
  "schritte": [
   [
-   "Schwarm 2/4/8 mit Martins Bildern: 72 fps, kein Absturz",
+   "Koop 0.426: Brille + 3 Testspieler, 70–72 fps",
    "fertig",
-   "00:49"
+   "03:28"
   ],
   [
-   "Koop über Relay: Brille + 3 Testspieler, Gast/Gastgeber, Sprache",
+   "Nacht t_n426: 24 Runden, kein Absturz",
    "fertig",
-   "03:40"
+   "06:13"
   ],
   [
-   "Nacht-Langschleife t_n426 (24 Runden)",
+   "0.427 bauen: Pakete aus OBB, Tester-Bau",
    "laeuft",
-   "06:30"
+   "06:50"
   ],
   [
-   "Tester-Version bauen (Schlüssel mit Martin)",
-   "nutzer",
-   ""
-  ],
-  [
-   "Test wie der Freund + Präsentation",
+   "Materialien-Fund suchen und beheben",
    "wartet",
    ""
   ],
   [
-   "Upload erst nach 2. OK",
+   "Martin: Schlüssel anlegen + Passwort in Unity",
    "nutzer",
    ""
   ]
