@@ -2,33 +2,38 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-17T21:46:00+01:00",
+ "aktualisiert": "2026-12-17T22:56:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Züge auf neuem Stand",
-  "1 fertig, 1 bereit (von 116)"
+  "2 fertig, 1 bereit (von 116)"
  ],
  "wecker": "keiner",
  "wecker_zeit": "",
- "jetzt": "Berliner S-Bahn 481 ist neu gemessen und vorbereitet. Es fehlt nur der Vollbau auf dem PC.",
+ "jetzt": "New York R46 ist neu gemessen und liegt bereit. Ab jetzt reicht ein Startknopf für alle weiteren Züge.",
  "schritte": [
   [
-   "Paris MF01 gebaut, Codex gibt ihn frei",
+   "Paris MF01 fertig",
    "fertig",
-   "20:20"
+   "18:35"
   ],
   [
-   "Berlin S-Bahn 481/482 neu gemessen, Prüfbau ohne Fehler",
+   "Berlin S-Bahn 481/482 fertig, Codex gibt sie frei",
    "fertig",
-   "21:43"
+   "22:02"
   ],
   [
-   "Berlin_481_Vollbau_starten.cmd doppelklicken",
+   "New York R46 neu gemessen, Prüfbau ohne Lücken",
+   "fertig",
+   "22:54"
+  ],
+  [
+   "Zugserie_v20_starten.cmd doppelklicken und offen lassen",
    "nutzer",
    ""
   ],
   [
-   "Nächster Zug: New York R46",
+   "Nächster Zug: New York R211",
    "wartet",
    ""
   ]
