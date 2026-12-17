@@ -2,35 +2,30 @@
  "chat": "Zugprüfung – Baukasten v20 (Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-17T13:50:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-17T14:15:00+01:00",
+ "zustand": "fertig",
  "kennzahl": [
-  "Schritt",
-  "2 von 5"
+  "Fertig",
+  "Schritt 2 von 5"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Baukasten v20 ist geschrieben, der Anschluss-Prüfer läuft gerade am Testzug Paris MF01. Danach auf den PC legen.",
+ "jetzt": "Schritt 2 ist fertig und liegt auf dem PC. Als Nächstes Schritt 3: MF01 als Schnellbau gegen das Original.",
  "schritte": [
-  [
-   "Alter Baukasten v19 nachgebaut: 3 Züge, gleiche Form und Bilder",
-   "fertig",
-   "17.12. 12:55"
-  ],
   [
    "6 Umbauten: Rahmen, Schalter, Fenster, Achsstand, Front, Länge",
    "fertig",
    "17.12. 13:30"
   ],
   [
-   "Prüfer am Testzug MF01",
-   "laeuft",
-   ""
+   "Prüfer am Testzug MF01: 0 offene Anschlüsse, 0 Nahtfehler",
+   "fertig",
+   "17.12. 14:05"
   ],
   [
-   "Auf den PC legen, Übergabe schreiben",
-   "wartet",
-   ""
+   "Auf den PC gelegt, Übergabe geschrieben",
+   "fertig",
+   "17.12. 14:14"
   ],
   [
    "Schritt 3: MF01 als Schnellbau gegen das Original, dann Codex",
@@ -50,5 +45,5 @@
  ],
  "ziel": "Züge nach echten Maßen bauen, Serienproduktion bleibt angehalten",
  "dashboard": "",
- "bis": "2026-12-17T14:45:00+01:00"
+ "bis": ""
 }
