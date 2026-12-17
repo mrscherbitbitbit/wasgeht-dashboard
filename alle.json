@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T05:45:43+00:00",
+ "gebaut": "2026-12-17T07:12:54+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,40 +291,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-17T06:52:00+01:00",
+   "aktualisiert": "2026-12-17T08:13:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-17T08:30:00+01:00",
+   "bis": "2026-12-17T08:55:00+01:00",
    "kennzahl": [
     "Version",
-    "0.427 (baut)"
+    "0.428"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nacht-Test 24/24 Runden ohne Absturz. Jetzt: 0.427 bauen (Tester-Vorbereitung), dann Suche nach Materialien, die sich ansammeln.",
+   "jetzt": "Speicher-Leck gefunden und in 0.428 behoben. Jetzt: Paketliste für die Tester-Version (alle Orte + 21 Züge). Martin: Schlüssel anlegen.",
    "schritte": [
-    [
-     "Koop 0.426: Brille + 3 Testspieler, 70–72 fps",
-     "fertig",
-     "03:28"
-    ],
     [
      "Nacht t_n426: 24 Runden, kein Absturz",
      "fertig",
      "06:13"
     ],
     [
-     "0.427 bauen: Pakete aus OBB, Tester-Bau",
-     "laeuft",
-     "06:50"
+     "0.427: Pakete aus OBB, Tester-Bau vorbereitet",
+     "fertig",
+     "07:05"
     ],
     [
-     "Materialien-Fund suchen und beheben",
-     "wartet",
-     ""
+     "0.428: Materialien-Leck im Metro-Netz behoben (geprüft)",
+     "fertig",
+     "08:11"
+    ],
+    [
+     "Paketliste: alle Orte + 21 Züge",
+     "laeuft",
+     "08:11"
     ],
     [
      "Martin: Schlüssel anlegen + Passwort in Unity",
      "nutzer",
+     ""
+    ],
+    [
+     "Tester-Version bauen + wie der Freund testen",
+     "wartet",
      ""
     ]
    ],
