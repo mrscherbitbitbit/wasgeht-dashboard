@@ -2,25 +2,30 @@
  "chat": "Junky Island – Regie",
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
- "aktualisiert": "2026-12-17T00:05:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-17T17:52:00+01:00",
+ "zustand": "wartet_auf_chatgpt",
  "kennzahl": [
   "Junky-Version",
   "0.4.55"
  ],
  "wecker": "kein Wecker",
  "wecker_zeit": "",
- "jetzt": "Nichts läuft – wartet auf dich: anspielen, vier Fragen, neuer Maltermin.",
+ "jetzt": "ChatGPT malt die drei fehlenden Bilder (2 Karten, Chromdose).",
  "schritte": [
-  [
-   "Entwicklermodus für alle Akte (0.4.54)",
-   "fertig",
-   "05.12."
-  ],
   [
    "Spielführer: Warum, Wo, So geht’s, Vorspulen (0.4.55)",
    "fertig",
    "05.12."
+  ],
+  [
+   "3 Bilder in ChatGPT malen",
+   "chatgpt",
+   "bis ~18:10"
+  ],
+  [
+   "Schneiden, prüfen, einbauen",
+   "wartet",
+   "danach"
   ],
   [
    "Anspielen: Entwicklermodus, Professor, Maya, Taxi",
@@ -33,16 +38,12 @@
    "wartet auf dich"
   ],
   [
-   "3 Bilder malen (Termin 11.12. ausgefallen)",
-   "nutzer",
-   "neuer Termin?"
-  ],
-  [
    "Danach: Figurenrunde, Krümel, Gerüst Akt 6",
    "wartet",
    "offen"
   ]
  ],
  "ziel": "Ziel: Akt 6 (Coup im Ihme-Zentrum)",
- "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc"
+ "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc",
+ "bis": "2026-12-17T18:10:00+01:00"
 }
