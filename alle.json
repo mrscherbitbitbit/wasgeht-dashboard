@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T17:06:16+00:00",
+ "gebaut": "2026-12-17T17:14:03+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -238,51 +238,51 @@
    "datei": "mortal-kopfnuss.json"
   },
   {
-   "chat": "Zugprüfung – Baukasten v20 (Paris MF01)",
+   "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-17T17:43:00+01:00",
+   "aktualisiert": "2026-12-17T18:15:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
-    "Schritt",
-    "4 von 5"
+    "Züge im v20-Stand",
+    "1 von 116 (Schnellbau)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Kopf, Türen und Dach des Paris MF01 sind nachgebessert. Wartet auf Martin: MF01_v20_Vollbau_starten.cmd doppelklicken.",
+   "jetzt": "Paris MF01 hat jetzt eine echte Scheibe in der Führerstandstür. Serienplan steht. Wartet auf Martin: MF01_v20_Vollbau_starten.cmd, braucht kein Unity.",
    "schritte": [
     [
-     "Schritt 2 und 3: Baukasten v20, MF01 vermessen",
+     "Paris MF01 nachgebessert und geprüft",
      "fertig",
-     "17.12. 15:27"
+     "17.12. 18:13"
     ],
     [
-     "Codex-Prüfung: korrigieren",
+     "Serienplan für 116 Züge geschrieben",
      "fertig",
-     "17.12. 16:51"
+     "17.12. 18:13"
     ],
     [
-     "Kopf, Türen, Dach nachgebessert: 0 offene Stellen",
-     "fertig",
-     "17.12. 17:42"
-    ],
-    [
-     "Martin: Codex-Runde 2 und Vollbau starten (.cmd)",
+     "Martin: MF01_v20_Vollbau_starten.cmd doppelklicken",
      "nutzer",
      ""
     ],
     [
-     "Ergebnisse lesen, Abnahme",
+     "Welle 1: 6 Pilotzüge, zuerst Berlin 481",
      "wartet",
      ""
     ],
     [
-     "Schritt 5: die übrigen 6 Züge",
+     "Welle 2: die 20 Züge im Spiel",
+     "wartet",
+     ""
+    ],
+    [
+     "Welle 3: die übrigen 89",
      "wartet",
      ""
     ]
    ],
-   "ziel": "Züge nach echten Maßen bauen, Serienproduktion bleibt angehalten",
+   "ziel": "Alle Züge auf den Stand des Paris MF01 bringen",
    "dashboard": "",
    "bis": "",
    "datei": "spraykern-zugbau.json"
