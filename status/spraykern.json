@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-17T16:46:00+01:00",
+ "aktualisiert": "2026-12-17T17:16:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
@@ -10,31 +10,26 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Tester-Version 0.434 fertig und getestet – wartet auf Martins 2. OK zum Hochladen (ALPHA)",
+ "jetzt": "Hochlade-Datei für ALPHA liegt bereit – Martin startet sie (App-ID und Token tippt er selbst)",
  "schritte": [
   [
-   "0.433 Bezirke immer an (alter Schalter raus)",
-   "fertig",
-   "15:45"
-  ],
-  [
-   "0.434 Text zur Farbe berichtigt",
-   "fertig",
-   "16:35"
-  ],
-  [
-   "Tester-Version 0.434: Bau, Katalog, Beamen, Neustart getestet",
+   "Tester-Version 0.434 getestet",
    "fertig",
    "16:43"
   ],
   [
-   "Martin: 2. OK zum Hochladen ALPHA",
+   "Hochlade-Datei VMN_0434_ALPHA_hochladen.cmd",
+   "fertig",
+   "17:16"
+  ],
+  [
+   "Martin: .cmd starten, App-ID + Token eintippen",
    "nutzer",
    ""
   ],
   [
-   "Merker: erstes Laden Metro-Netz 10 s",
-   "wartet",
+   "Freund in ALPHA einladen",
+   "nutzer",
    ""
   ]
  ],
