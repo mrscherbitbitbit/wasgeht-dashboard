@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T11:48:44+00:00",
+ "gebaut": "2026-12-17T12:27:20+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,45 +291,44 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-17T13:05:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-17T13:40:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
-    "0.430 (baut)"
+    "0.430"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Baue 0.430: Oceanwide (klein) und Polizeirevier Welfenplatz als eigene Level, BR-423-Wagen raus. Danach Test und Tester-Version.",
+   "jetzt": "0.430 läuft auf der Brille: Oceanwide klein + Welfenplatz je 72 Bilder/s. Wartet auf Martin: Schlüssel-Passwort in Unity noch einmal eingeben, dann Tester-Version.",
    "schritte": [
     [
-     "0.429: Zugscheiben der 21 Züge bemalbar (geprüft)",
+     "0.429: Zugscheiben bemalbar",
      "fertig",
      "12:30"
     ],
     [
-     "Welfenplatz für die Quest umgewandelt (527 Teile, 36 Materialien)",
+     "0.430: Oceanwide klein + Welfenplatz, BR-423-Wagen raus",
      "fertig",
-     "12:55"
+     "13:15"
     ],
     [
-     "0.430 bauen",
-     "laeuft",
-     "13:05"
+     "Test beider Level: 72 Bilder/s, Fotos ok",
+     "fertig",
+     "13:24"
     ],
     [
-     "Test Oceanwide + Welfenplatz auf der Brille",
-     "wartet",
+     "Martin: Passwort in Unity noch einmal eingeben",
+     "nutzer",
      ""
     ],
     [
-     "Tester-Version aus demselben Stand bauen und testen",
+     "Tester-Version bauen + wie der Freund testen",
      "wartet",
      ""
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-17T14:15:00+01:00",
    "datei": "spraykern.json"
   },
   {
