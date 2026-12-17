@@ -2,43 +2,42 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-17T14:12:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-17T16:46:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.431 getestet"
+  "0.434 (= Tester)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Baue die Tester-Version aus dem Stand 0.431",
+ "jetzt": "Tester-Version 0.434 fertig und getestet – wartet auf Martins 2. OK zum Hochladen (ALPHA)",
  "schritte": [
   [
-   "0.430 Oceanwide + Welfenplatz",
+   "0.433 Bezirke immer an (alter Schalter raus)",
    "fertig",
-   "13:24"
+   "15:45"
   ],
   [
-   "0.431 Beamen statt Wagen, ein Turm – 72 Bilder/s",
+   "0.434 Text zur Farbe berichtigt",
    "fertig",
-   "14:07"
+   "16:35"
   ],
   [
-   "Tester-Version bauen",
-   "laeuft",
-   "14:11"
+   "Tester-Version 0.434: Bau, Katalog, Beamen, Neustart getestet",
+   "fertig",
+   "16:43"
   ],
   [
-   "Tester-Version wie der Freund testen",
-   "wartet",
+   "Martin: 2. OK zum Hochladen ALPHA",
+   "nutzer",
    ""
   ],
   [
-   "Hochladen ALPHA (nur nach 2. OK)",
-   "nutzer",
+   "Merker: erstes Laden Metro-Netz 10 s",
+   "wartet",
    ""
   ]
  ],
  "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-17T14:45:00+01:00"
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
