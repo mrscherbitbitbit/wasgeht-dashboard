@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T17:14:03+00:00",
+ "gebaut": "2026-12-17T19:46:46+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,45 +291,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-17T17:22:00+01:00",
+   "aktualisiert": "2026-12-17T20:47:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
     "0.434 (Stresstest)"
    ],
-   "wecker": "",
-   "wecker_zeit": "",
-   "jetzt": "Stresstest 0.434: Katalog, 2,5-h-Langschleife, Online-Koop mit 3 Testspielern – danach Präsentation",
+   "wecker": "Präsentation vorbereiten",
+   "wecker_zeit": "2026-12-18T18:30:00+01:00",
+   "jetzt": "Ausführlicher Stresstest bis morgen 20:00 – Fehler beheben, dann Präsentation",
    "schritte": [
     [
-     "Tester-Version 0.434 getestet, Hochladen zurückgestellt",
+     "Katalog 0.434 grün",
      "fertig",
-     "17:18"
+     "17:43"
     ],
     [
-     "Katalog 0.434",
-     "laeuft",
-     "17:22"
+     "Langschleife 16 Runden, kein Absturz",
+     "fertig",
+     "20:10"
     ],
     [
-     "Langschleife 16 Runden (~2,5 h)",
-     "wartet",
-     ""
+     "Fotobestellung AD-001",
+     "fertig",
+     "20:41"
     ],
     [
      "Online-Koop mit 3 Testspielern",
+     "laeuft",
+     "20:44"
+    ],
+    [
+     "Nachtläufe + Fehler beheben",
      "wartet",
      ""
     ],
     [
-     "Präsentation",
+     "Präsentation 18.12. 20:00",
      "wartet",
      ""
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-17T21:30:00+01:00",
+   "bis": "2026-12-18T20:00:00+01:00",
    "datei": "spraykern.json"
   },
   {
