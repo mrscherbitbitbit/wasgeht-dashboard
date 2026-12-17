@@ -2,42 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-17T09:05:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-17T13:05:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.428"
+  "0.430 (baut)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Paketliste steht: 41 Dateien, 5,52 GB. Werkzeug für den Freund-Test ist fertig. Wartet auf Martins Schlüssel, dann Tester-Version bauen.",
+ "jetzt": "Baue 0.430: Oceanwide (klein) und Polizeirevier Welfenplatz als eigene Level, BR-423-Wagen raus. Danach Test und Tester-Version.",
  "schritte": [
   [
-   "0.428: Materialien-Leck behoben (geprüft)",
+   "0.429: Zugscheiben der 21 Züge bemalbar (geprüft)",
    "fertig",
-   "08:11"
+   "12:30"
   ],
   [
-   "Paketliste: alle Orte + 21 Züge → 41 Dateien, 5,52 GB",
+   "Welfenplatz für die Quest umgewandelt (527 Teile, 36 Materialien)",
    "fertig",
-   "08:45"
+   "12:55"
   ],
   [
-   "Werkzeug Teil C: OBB füllen, Tester-App steuern",
-   "fertig",
-   "09:03"
+   "0.430 bauen",
+   "laeuft",
+   "13:05"
   ],
   [
-   "Martin: Schlüssel anlegen + Passwort in Unity",
-   "nutzer",
+   "Test Oceanwide + Welfenplatz auf der Brille",
+   "wartet",
    ""
   ],
   [
-   "Tester-Version bauen + wie der Freund testen",
+   "Tester-Version aus demselben Stand bauen und testen",
    "wartet",
    ""
   ]
  ],
  "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+ "bis": "2026-12-17T14:15:00+01:00"
 }
