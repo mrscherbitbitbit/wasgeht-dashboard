@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T16:14:23+00:00",
+ "gebaut": "2026-12-17T16:20:39+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,39 +296,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-17T17:16:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-17T17:22:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.434 (= Tester)"
+    "0.434 (Stresstest)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Hochlade-Datei für ALPHA liegt bereit – Martin startet sie (App-ID und Token tippt er selbst)",
+   "jetzt": "Stresstest 0.434: Katalog, 2,5-h-Langschleife, Online-Koop mit 3 Testspielern – danach Präsentation",
    "schritte": [
     [
-     "Tester-Version 0.434 getestet",
+     "Tester-Version 0.434 getestet, Hochladen zurückgestellt",
      "fertig",
-     "16:43"
+     "17:18"
     ],
     [
-     "Hochlade-Datei VMN_0434_ALPHA_hochladen.cmd",
-     "fertig",
-     "17:16"
+     "Katalog 0.434",
+     "laeuft",
+     "17:22"
     ],
     [
-     "Martin: .cmd starten, App-ID + Token eintippen",
-     "nutzer",
+     "Langschleife 16 Runden (~2,5 h)",
+     "wartet",
      ""
     ],
     [
-     "Freund in ALPHA einladen",
-     "nutzer",
+     "Online-Koop mit 3 Testspielern",
+     "wartet",
+     ""
+    ],
+    [
+     "Präsentation",
+     "wartet",
      ""
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+   "bis": "2026-12-17T21:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
