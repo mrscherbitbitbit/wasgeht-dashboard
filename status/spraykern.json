@@ -2,49 +2,44 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-16T21:05:00+01:00",
+ "aktualisiert": "2026-12-17T03:45:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-16T22:45:00+01:00",
+ "bis": "2026-12-17T06:40:00+01:00",
  "kennzahl": [
   "Version",
-  "0.423"
+  "0.426"
  ],
- "wecker": "",
- "wecker_zeit": "",
- "jetzt": "Nachttest läuft bis ca. 22:30; parallel Plan und Code für den Online-Koop (Unity Relay).",
+ "wecker": "Nachtschleife auswerten",
+ "wecker_zeit": "2026-12-17T06:40:00+01:00",
+ "jetzt": "Online-Koop läuft über Unity Relay (Brille + 3 Testspieler, 72 fps); jetzt Nacht-Langschleife bis ca. 06:30.",
  "schritte": [
   [
-   "Katalog 0.423 grün (14 Messungen ≥ 71,5 fps)",
+   "Schwarm 2/4/8 mit Martins Bildern: 72 fps, kein Absturz",
    "fertig",
-   "14:40"
+   "00:49"
   ],
   [
-   "Teil A geprüft: 8 Punkte fürs Manifest",
+   "Koop über Relay: Brille + 3 Testspieler, Gast/Gastgeber, Sprache",
    "fertig",
-   "20:17"
+   "03:40"
   ],
   [
-   "Nachttest t_n423",
+   "Nacht-Langschleife t_n426 (24 Runden)",
    "laeuft",
-   "22:30"
+   "06:30"
   ],
   [
-   "Schwarm-Test 2/4/8 mit Martins Bildern",
+   "Tester-Version bauen (Schlüssel mit Martin)",
+   "nutzer",
+   ""
+  ],
+  [
+   "Test wie der Freund + Präsentation",
    "wartet",
    ""
   ],
   [
-   "Online-Koop bauen und stressen",
-   "wartet",
-   ""
-  ],
-  [
-   "Tester-Version + Test wie der Freund",
-   "wartet",
-   ""
-  ],
-  [
-   "Präsentation, Upload erst nach 2. OK",
+   "Upload erst nach 2. OK",
    "nutzer",
    ""
   ]
