@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T21:56:11+00:00",
+ "gebaut": "2026-12-17T22:17:49+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,15 +241,15 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-17T22:56:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-17T23:19:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Züge auf neuem Stand",
-    "2 fertig, 1 bereit (von 116)"
+    "2 fertig, 1 im Bau (von 116)"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "New York R46 ist neu gemessen und liegt bereit. Ab jetzt reicht ein Startknopf für alle weiteren Züge.",
+   "jetzt": "Der PC prüft und baut den New York R46. Claude bereitet die New York R211 vor und nimmt alle Logos von den Zügen.",
    "schritte": [
     [
      "Paris MF01 fertig",
@@ -257,28 +257,29 @@
      "18:35"
     ],
     [
-     "Berlin S-Bahn 481/482 fertig, Codex gibt sie frei",
+     "Berlin S-Bahn 481/482 fertig",
      "fertig",
      "22:02"
     ],
     [
-     "New York R46 neu gemessen, Prüfbau ohne Lücken",
-     "fertig",
-     "22:54"
+     "New York R46: Codex und Vollbau auf dem PC",
+     "laeuft",
+     "seit 23:15"
     ],
     [
-     "Zugserie_v20_starten.cmd doppelklicken und offen lassen",
-     "nutzer",
+     "Logos überall entfernen",
+     "laeuft",
      ""
     ],
     [
-     "Nächster Zug: New York R211",
-     "wartet",
+     "New York R211 messen und vorbereiten",
+     "laeuft",
      ""
     ]
    ],
    "ziel": "Alle Züge auf den Stand des Paris MF01 bringen",
    "dashboard": "",
+   "bis": "2026-12-18T00:45:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
