@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T20:25:39+00:00",
+ "gebaut": "2026-12-18T21:02:07+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,45 +291,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-18T21:33:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-18T22:05:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.440 auf der Brille"
+    "0.441 Alpha in Arbeit"
    ],
    "wecker": "Präsentation vorbereiten",
    "wecker_zeit": "2026-12-18T18:30:00+01:00",
-   "jetzt": "Neue Station U1 Corio St. / ZOO ist eingebaut und getestet (eigenes Level und Metro-Netz). Pause bis Martins Go für Züge und Levels.",
+   "jetzt": "Alpha-Version: 14 neue Züge werden eingebaut, danach U1 mit Zugwahl (bis 3) und Schild STEHT/BACKJUMP.",
    "schritte": [
     [
-     "0.439 Boden am Welfenplatz",
-     "fertig",
-     "15:58"
-    ],
-    [
-     "0.440 neue Station U1 gebaut",
-     "fertig",
-     "21:04"
-    ],
-    [
-     "Test U1: Sprungpunkte, Netz, Sprühen, 72 Bilder/s",
+     "0.440 U1 Corio St. / ZOO getestet",
      "fertig",
      "21:21"
     ],
     [
-     "Rückmeldung an die Level-Werkstatt",
-     "fertig",
-     "21:30"
+     "Züge der Zugserie holen und Pakete bauen",
+     "laeuft",
+     "21:56"
     ],
     [
-     "Neue Züge und Levels, Cut-Version",
-     "nutzer",
+     "0.441 Alpha bauen",
+     "wartet",
+     ""
+    ],
+    [
+     "Alpha auf der Brille testen (alle Züge)",
+     "wartet",
+     ""
+    ],
+    [
+     "Cut mit neuem App-Namen",
+     "wartet",
      ""
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "",
+   "bis": "2026-12-19T00:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
