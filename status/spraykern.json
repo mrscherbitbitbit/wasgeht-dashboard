@@ -2,38 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-18T20:45:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-18T21:33:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.440 wird gebaut"
+  "0.440 auf der Brille"
  ],
  "wecker": "Präsentation vorbereiten",
  "wecker_zeit": "2026-12-18T18:30:00+01:00",
- "jetzt": "Neue Station U1 Corio St. / ZOO wird eingebaut und gebaut, danach Test auf der Brille.",
+ "jetzt": "Neue Station U1 Corio St. / ZOO ist eingebaut und getestet (eigenes Level und Metro-Netz). Pause bis Martins Go für Züge und Levels.",
  "schritte": [
   [
-   "0.439 Boden am Welfenplatz auf der Brille",
+   "0.439 Boden am Welfenplatz",
    "fertig",
    "15:58"
   ],
   [
-   "Name U1_CorioZoo mit Martin",
-   "fertig",
-   "20:20"
-  ],
-  [
    "0.440 neue Station U1 gebaut",
-   "laeuft",
-   "20:40"
+   "fertig",
+   "21:04"
   ],
   [
-   "Test U1 auf der Brille, Rückmeldung an die Werkstatt",
-   "wartet",
+   "Test U1: Sprungpunkte, Netz, Sprühen, 72 Bilder/s",
+   "fertig",
+   "21:21"
+  ],
+  [
+   "Rückmeldung an die Level-Werkstatt",
+   "fertig",
+   "21:30"
+  ],
+  [
+   "Neue Züge und Levels, Cut-Version",
+   "nutzer",
    ""
   ]
  ],
  "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-18T21:15:00+01:00"
+ "bis": ""
 }
