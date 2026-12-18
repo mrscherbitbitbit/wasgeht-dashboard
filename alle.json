@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-17T23:19:54+00:00",
+ "gebaut": "2026-12-18T00:27:04+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,50 +241,49 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T00:19:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-18T01:27:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Fertig gebaut",
-    "3 von 116"
+    "5 von 116"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Dein PC baut R211 (Codex: freigeben), danach Berlin ohne Logos, R46 mit neuer Kupplung und Kopenhagen.",
+   "jetzt": "Alle 5 neuen Züge sind auf dem PC fertig. Martin schaut sie in der 3D-Vorschau an, danach folgen 15G und Madrid.",
    "schritte": [
     [
-     "R46 auf dem PC fertig: 0 Fehler, Maße wie im Plan",
+     "R211 fertig: 0 Fehler, Codex freigeben",
      "fertig",
-     "23:35"
+     "00:34"
     ],
     [
-     "Logos überall entfernt (Berlin v7)",
+     "Berlin v7 ohne Logos und R46 v7 fertig",
      "fertig",
-     "23:55"
+     "01:06"
     ],
     [
-     "R211 neu gebaut, Codex: freigeben (A 0, B 4)",
+     "Kopenhagen fertig: 0 Fehler, Codex freigeben (A 0, B 3)",
      "fertig",
-     "00:16"
+     "01:21"
     ],
     [
-     "Kopenhagen Metro gemessen, Prüfbau ohne Fehler",
+     "3D-Vorschau \"Züge v20\" bereit (Startdatei)",
      "fertig",
-     "00:18"
+     "01:27"
     ],
     [
-     "PC baut: R211, Berlin v7, R46 v7, Kopenhagen",
-     "laeuft",
-     "00:19"
-    ],
-    [
-     "Martin nimmt alle gesammelt ab",
+     "Martin sieht die Züge an",
      "nutzer",
+     ""
+    ],
+    [
+     "Rest von Welle 1: Amsterdam 15G, Madrid 8000",
+     "wartet",
      ""
     ]
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "2026-12-18T01:45:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
