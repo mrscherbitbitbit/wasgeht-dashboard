@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T14:36:41+00:00",
+ "gebaut": "2026-12-18T15:08:02+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,50 +286,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-18T14:24:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-18T16:12:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
-    "0.437 im Bau"
+    "0.439 auf der Brille"
    ],
    "wecker": "Präsentation vorbereiten",
    "wecker_zeit": "2026-12-18T18:30:00+01:00",
-   "jetzt": "Baue 0.437: Ort-Wahl aufgeräumt, alte Züge aus, Welfenplatz-Wände bemalbar, Pinn-Bild sofort sichtbar. Danach Test am Welfenplatz.",
+   "jetzt": "0.437–0.439 gebaut und getestet (Ort-Wahl, alte Züge aus, Welfenplatz bemalbar, Teleport dort). Präsentation für 20:00 steht.",
    "schritte": [
-    [
-     "0.436 neue Züge (20 Züge v20) gebaut",
-     "fertig",
-     "11:11"
-    ],
     [
      "Test alle 20 Züge: bemalbar, 70–71 Bilder/s",
      "fertig",
      "14:01"
     ],
     [
-     "Welfenplatz-Fehler gefunden (Wände galten als Kulisse)",
+     "0.437 Ort-Wahl, alte Züge, Welfenplatz bemalbar",
      "fertig",
-     "14:16"
+     "14:50"
     ],
     [
-     "Bau 0.437",
-     "laeuft",
-     "14:20"
+     "0.439 Teleport am Welfenplatz",
+     "fertig",
+     "16:04"
     ],
     [
-     "Test t_wp437 (Ort-Wahl, Welfenplatz, Station 3)",
-     "wartet",
-     ""
+     "Präsentation (10 Folien)",
+     "fertig",
+     "16:10"
     ],
     [
-     "Präsentation für Martin",
-     "wartet",
+     "Präsentation mit Martin",
+     "nutzer",
      "20:00"
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-18T15:10:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
