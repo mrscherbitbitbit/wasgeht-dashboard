@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T16:20:41+00:00",
+ "gebaut": "2026-12-18T16:56:09+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,45 +241,55 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T17:22:00+01:00",
+   "aktualisiert": "2026-12-18T17:55:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
-    "Züge",
-    "37 geliefert + 7 neu, 26 überarbeitet"
+    "Bauten angehalten",
+    "ja (Bestandsaufnahme)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Letzte Runde vor der Pause: Türfix für 7 Züge im Spiel, dazu Mailand M1, Berlin F und Chicago 2600 aus Martins Sprachnotizen.",
+   "jetzt": "Zugserie angehalten. Bestandsaufnahme: verschobene Prüfungen sortieren, Generator-Fehler beheben, Regressionstest.",
    "schritte": [
     [
-     "26 Züge überarbeitet und auf dem PC",
+     "Abendrunde: 11 Züge überarbeitet",
      "fertig",
-     "15:35"
+     "17:50"
     ],
     [
-     "Übergabe an die Technik-Regie geschrieben",
+     "Serie angehalten (Dublin baut zu Ende)",
      "fertig",
-     "17:20"
+     "17:52"
     ],
     [
-     "Türfix und Einzelkorrekturen für 10 Züge",
+     "Generator v21: Türen über Lack, Drehgestell, Kabinenwand, Frontscheibe",
+     "fertig",
+     "17:45"
+    ],
+    [
+     "Regressionstest v21 gegen v20 (15G, MF01 u. a.)",
      "laeuft",
-     "17:22"
+     "19:00"
     ],
     [
-     "Bauen, prüfen, liefern",
+     "3 offene A-Fehler im Plan korrigiert, Testbau",
+     "laeuft",
+     "19:15"
+    ],
+    [
+     "Prüfauftrag Quest für die Technik-Regie",
      "wartet",
      ""
     ],
     [
-     "Übergabe fertig, dann 6 Tage Pause",
+     "Bericht an Martin",
      "wartet",
      ""
     ]
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "2026-12-18T19:45:00+01:00",
+   "bis": "2026-12-18T19:30:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
