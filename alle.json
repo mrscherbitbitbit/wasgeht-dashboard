@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T07:53:20+00:00",
+ "gebaut": "2026-12-18T09:20:48+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,35 +241,40 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T08:58:00+01:00",
-   "zustand": "pause",
+   "aktualisiert": "2026-12-18T10:20:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Neu geprüft (v20)",
-    "27 von 116, davon 14 im Spiel"
+    "27 von 116, Ziel: über 50"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Cut gemacht, 6 Tage Pause. Die PC-Schlange baut die letzten 6 Züge selbst fertig, wenn das Fenster offen bleibt.",
+   "jetzt": "Weiter nach Martins Auswahl (rund 34 Züge): zuerst Chicago 7000.",
    "schritte": [
-    [
-     "Jerewan 81-717M geprüft",
-     "fertig",
-     "08:40"
-    ],
     [
      "Hamburg DT3-E geprüft, Zusammenfassung abgelegt",
      "fertig",
-     "08:58"
+     "08:53"
     ],
     [
-     "Nach der Pause: Chicago 7000, Liste B, Welle 3",
+     "Martins Auswahl: U-Bahnen, dann Regionalzüge",
+     "fertig",
+     "10:20"
+    ],
+    [
+     "Chicago 7000",
+     "laeuft",
+     "10:20"
+    ],
+    [
+     "Chicago 5000, Mailand, Amsterdam, Athen … Regionalzüge",
      "wartet",
-     "24.12."
+     ""
     ]
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "",
+   "bis": "2026-12-18T18:00:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
