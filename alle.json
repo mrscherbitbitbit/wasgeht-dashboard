@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T15:08:02+00:00",
+ "gebaut": "2026-12-18T16:20:41+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,45 +241,45 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T15:37:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-18T17:22:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Züge",
     "37 geliefert + 7 neu, 26 überarbeitet"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Alle 26 bewerteten Züge überarbeitet und auf dem PC. Martin: Prüfseite ansehen (Filter „nur überarbeitet“), dann .bat für den Neubau.",
+   "jetzt": "Letzte Runde vor der Pause: Türfix für 7 Züge im Spiel, dazu Mailand M1, Berlin F und Chicago 2600 aus Martins Sprachnotizen.",
    "schritte": [
     [
-     "Ursache „Tür aus einem Stück“ gefunden und behoben",
-     "fertig",
-     "13:50"
-    ],
-    [
-     "26 Züge korrigiert und neu gebaut, alle 0 Durchblick",
-     "fertig",
-     "15:25"
-    ],
-    [
-     "Pläne, Prüfdaten und Warteschlange (45) auf dem PC",
+     "26 Züge überarbeitet und auf dem PC",
      "fertig",
      "15:35"
     ],
     [
-     "Martin sieht die neuen Bilder an",
-     "nutzer",
-     "15:37"
+     "Übergabe an die Technik-Regie geschrieben",
+     "fertig",
+     "17:20"
     ],
     [
-     "Danach: Bangkok, Brüssel, Regionalzüge bis 18 Uhr",
+     "Türfix und Einzelkorrekturen für 10 Züge",
+     "laeuft",
+     "17:22"
+    ],
+    [
+     "Bauen, prüfen, liefern",
+     "wartet",
+     ""
+    ],
+    [
+     "Übergabe fertig, dann 6 Tage Pause",
      "wartet",
      ""
     ]
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "",
+   "bis": "2026-12-18T19:45:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
