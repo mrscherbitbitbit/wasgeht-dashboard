@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T06:52:12+00:00",
+ "gebaut": "2026-12-18T07:01:01+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -281,7 +281,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-18T06:52:00+01:00",
+   "aktualisiert": "2026-12-18T08:03:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
@@ -289,27 +289,22 @@
    ],
    "wecker": "Präsentation vorbereiten",
    "wecker_zeit": "2026-12-18T18:30:00+01:00",
-   "jetzt": "Langtest 0.435 grün (Ø 69,4 Bilder/s, Speicher flach). Jetzt kurze Messung: wie lange das Bild-Speichern beim Ortswechsel dauert.",
+   "jetzt": "Großer Durchlauf auf 0.435 (alle Menüs, 21 Züge, Galerie, 24 Runden mit Oceanwide/Welfenplatz). Koop als Gastgeber und als Gast grün.",
    "schritte": [
     [
-     "0.435 gebaut: Bilder im Metro-Netz, Quellentafel",
-     "fertig",
-     "03:16"
-    ],
-    [
-     "Fotos AD-001: 89/89",
-     "fertig",
-     "03:33"
-    ],
-    [
-     "Langtest 0.435: 16 Runden, kein Absturz",
+     "Langtest 0.435: 16 Runden, Ø 69,4 Bilder/s",
      "fertig",
      "06:38"
     ],
     [
-     "Messung Speichern beim Ortswechsel",
+     "Normales Spielen 13 Orte, Koop Gastgeber + Gast: grün",
+     "fertig",
+     "07:57"
+    ],
+    [
+     "Großer Durchlauf 0.435 (ca. 6 h)",
      "laeuft",
-     "06:52"
+     "08:02"
     ],
     [
      "Präsentation vorbereiten",
@@ -324,7 +319,7 @@
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-18T07:35:00+01:00",
+   "bis": "2026-12-18T13:55:00+01:00",
    "datei": "spraykern.json"
   },
   {
