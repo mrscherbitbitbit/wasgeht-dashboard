@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T01:55:05+00:00",
+ "gebaut": "2026-12-18T02:43:09+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -296,33 +296,38 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-18T02:55:00+01:00",
+   "aktualisiert": "2026-12-18T03:46:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.435 wird gebaut"
+    "0.435 auf der Brille"
    ],
    "wecker": "Präsentation vorbereiten",
    "wecker_zeit": "2026-12-18T18:30:00+01:00",
-   "jetzt": "Nachtlauf 0.434 fertig (5 h 44 min, kein Absturz). 0.435 wird gebaut, danach neue AD-Fotos.",
+   "jetzt": "0.435 läuft: Bänke und Quellentafel behoben, 89 AD-Fotos neu. Jetzt Langschleife auf 0.435 (etwa 3 h).",
    "schritte": [
     [
-     "Nachtlauf 0.434: 155 Messungen, im Mittel 69 Bilder/s, kein Absturz",
+     "Nachtlauf 0.434: kein Absturz, Ø 69 Bilder/s",
      "fertig",
      "02:40"
     ],
     [
-     "0.435 bauen (weiße Bänke, Quellentafel)",
+     "0.435 gebaut und auf der Brille",
+     "fertig",
+     "03:16"
+    ],
+    [
+     "AD-Fotos t_ad001_c: 89/89, Fehler 1 und 2 weg",
+     "fertig",
+     "03:33"
+    ],
+    [
+     "Langschleife t_lang435 (16 Runden)",
      "laeuft",
-     "02:55"
+     "03:46"
     ],
     [
-     "Neue AD-Fotos t_ad001_c",
-     "wartet",
-     "03:15"
-    ],
-    [
-     "Tester-Version Endstand, Präsentation",
+     "Präsentation vorbereiten",
      "wartet",
      "20:00"
     ],
@@ -334,7 +339,7 @@
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-18T03:45:00+01:00",
+   "bis": "2026-12-18T06:45:00+01:00",
    "datei": "spraykern.json"
   },
   {
