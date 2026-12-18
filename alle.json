@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T16:56:09+00:00",
+ "gebaut": "2026-12-18T17:25:01+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,55 +241,45 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T17:55:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-18T18:35:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
-    "Bauten angehalten",
-    "ja (Bestandsaufnahme)"
+    "Freigegeben (neue Regel)",
+    "0/46 – v21 bereit"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Zugserie angehalten. Bestandsaufnahme: verschobene Prüfungen sortieren, Generator-Fehler beheben, Regressionstest.",
+   "jetzt": "Bestandsaufnahme fertig. Baukasten v21 liegt bereit, Start per Zugserie_v21_starten.cmd wenn Martin will.",
    "schritte": [
     [
-     "Abendrunde: 11 Züge überarbeitet",
+     "Serie angehalten (17:48)",
      "fertig",
-     "17:50"
+     "17:48"
     ],
     [
-     "Serie angehalten (Dublin baut zu Ende)",
+     "Generator v21 + Gegenprobe (15G, MF01 unverändert)",
      "fertig",
-     "17:52"
+     "18:30"
     ],
     [
-     "Generator v21: Türen über Lack, Drehgestell, Kabinenwand, Frontscheibe",
+     "3 A-Fehler im Plan behoben (M5, Leonardo M2, R142)",
      "fertig",
-     "17:45"
+     "18:30"
     ],
     [
-     "Regressionstest v21 gegen v20 (15G, MF01 u. a.)",
-     "laeuft",
-     "19:00"
+     "Bericht, Quest-Prüfauftrag, Übergabe auf dem PC",
+     "fertig",
+     "18:35"
     ],
     [
-     "3 offene A-Fehler im Plan korrigiert, Testbau",
-     "laeuft",
-     "19:15"
-    ],
-    [
-     "Prüfauftrag Quest für die Technik-Regie",
-     "wartet",
-     ""
-    ],
-    [
-     "Bericht an Martin",
-     "wartet",
+     "v21 starten (Faktencheck, Vollbau, Codex auf dem Bau)",
+     "nutzer",
      ""
     ]
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "2026-12-18T19:30:00+01:00",
+   "bis": "",
    "datei": "spraykern-zugbau.json"
   },
   {
