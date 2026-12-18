@@ -2,43 +2,38 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-18T16:12:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-18T20:45:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.439 auf der Brille"
+  "0.440 wird gebaut"
  ],
  "wecker": "Präsentation vorbereiten",
  "wecker_zeit": "2026-12-18T18:30:00+01:00",
- "jetzt": "0.437–0.439 gebaut und getestet (Ort-Wahl, alte Züge aus, Welfenplatz bemalbar, Teleport dort). Präsentation für 20:00 steht.",
+ "jetzt": "Neue Station U1 Corio St. / ZOO wird eingebaut und gebaut, danach Test auf der Brille.",
  "schritte": [
   [
-   "Test alle 20 Züge: bemalbar, 70–71 Bilder/s",
+   "0.439 Boden am Welfenplatz auf der Brille",
    "fertig",
-   "14:01"
+   "15:58"
   ],
   [
-   "0.437 Ort-Wahl, alte Züge, Welfenplatz bemalbar",
+   "Name U1_CorioZoo mit Martin",
    "fertig",
-   "14:50"
+   "20:20"
   ],
   [
-   "0.439 Teleport am Welfenplatz",
-   "fertig",
-   "16:04"
+   "0.440 neue Station U1 gebaut",
+   "laeuft",
+   "20:40"
   ],
   [
-   "Präsentation (10 Folien)",
-   "fertig",
-   "16:10"
-  ],
-  [
-   "Präsentation mit Martin",
-   "nutzer",
-   "20:00"
+   "Test U1 auf der Brille, Rückmeldung an die Werkstatt",
+   "wartet",
+   ""
   ]
  ],
  "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": ""
+ "bis": "2026-12-18T21:15:00+01:00"
 }
