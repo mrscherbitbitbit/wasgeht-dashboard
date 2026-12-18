@@ -2,38 +2,33 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-18T08:24:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-18T08:58:00+01:00",
+ "zustand": "pause",
  "kennzahl": [
-  "Neu geprüft (in der PC-Schlange)",
-  "24 von 116, Codex fertig: 18"
+  "Neu geprüft (v20)",
+  "27 von 116, davon 14 im Spiel"
  ],
- "wecker": "Jerewan 81-717 um 08:27",
- "wecker_zeit": "2026-12-18T08:27:00+01:00",
- "jetzt": "DT3 Nürnberg fertig geprüft; Dublin und Chicago lagen im falschen Ordner, jetzt richtig in der PC-Schlange.",
+ "wecker": "",
+ "wecker_zeit": "",
+ "jetzt": "Cut gemacht, 6 Tage Pause. Die PC-Schlange baut die letzten 6 Züge selbst fertig, wenn das Fenster offen bleibt.",
  "schritte": [
   [
-   "Chicago 2600 geprüft",
+   "Jerewan 81-717M geprüft",
    "fertig",
-   "08:08"
+   "08:40"
   ],
   [
-   "DT3 Nürnberg geprüft, Ablage für Dublin und Chicago korrigiert",
+   "Hamburg DT3-E geprüft, Zusammenfassung abgelegt",
    "fertig",
-   "08:24"
+   "08:58"
   ],
   [
-   "Jerewan 81-717",
-   "laeuft",
-   "08:27"
-  ],
-  [
-   "Weitere Züge bis 18:00, dann Cut mit Zusammenfassung",
+   "Nach der Pause: Chicago 7000, Liste B, Welle 3",
    "wartet",
-   "18:00"
+   "24.12."
   ]
  ],
  "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
  "dashboard": "",
- "bis": "2026-12-18T18:00:00+01:00"
+ "bis": ""
 }
