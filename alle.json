@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T07:08:27+00:00",
+ "gebaut": "2026-12-18T07:24:52+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,30 +241,30 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T08:08:00+01:00",
+   "aktualisiert": "2026-12-18T08:24:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Neu geprüft (in der PC-Schlange)",
-    "23 von 116, Codex fertig: 18"
+    "24 von 116, Codex fertig: 18"
    ],
-   "wecker": "DT3 um 08:11",
-   "wecker_zeit": "2026-12-18T08:11:00+01:00",
-   "jetzt": "Chicago 2600 fertig geprüft und in die PC-Schlange gelegt; als Nächstes DT3.",
+   "wecker": "Jerewan 81-717 um 08:27",
+   "wecker_zeit": "2026-12-18T08:27:00+01:00",
+   "jetzt": "DT3 Nürnberg fertig geprüft; Dublin und Chicago lagen im falschen Ordner, jetzt richtig in der PC-Schlange.",
    "schritte": [
     [
-     "Dublin DART 8100 geprüft, in der PC-Schlange",
-     "fertig",
-     "07:52"
-    ],
-    [
-     "Chicago 2600 geprüft, in der PC-Schlange",
+     "Chicago 2600 geprüft",
      "fertig",
      "08:08"
     ],
     [
-     "DT3",
+     "DT3 Nürnberg geprüft, Ablage für Dublin und Chicago korrigiert",
+     "fertig",
+     "08:24"
+    ],
+    [
+     "Jerewan 81-717",
      "laeuft",
-     "08:11"
+     "08:27"
     ],
     [
      "Weitere Züge bis 18:00, dann Cut mit Zusammenfassung",
