@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T23:28:31+00:00",
+ "gebaut": "2026-12-18T23:54:29+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,7 +291,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T00:30:00+01:00",
+   "aktualisiert": "2026-12-19T00:56:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
@@ -299,7 +299,7 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Holt Paris MF01 und Milano M2 Leonardo ins Spiel (16 Züge), danach Tester-Paket „allcity“",
+   "jetzt": "Baut das Tester-Paket „allcity“ (U1 + 16 Züge)",
    "schritte": [
     [
      "0.443 getestet: Schild klar, Zug steht, Backjump ok, 72 Bilder/s",
@@ -307,14 +307,14 @@
      "00:25"
     ],
     [
-     "2 neue Züge holen (Paris, Milano)",
-     "laeuft",
-     "00:29"
+     "Paris MF01 und Milano M2 Leonardo geholt – 16 Züge",
+     "fertig",
+     "00:49"
     ],
     [
-     "Tester-Paket bauen (U1 + 16 Züge)",
-     "wartet",
-     ""
+     "Tester-Paket bauen",
+     "laeuft",
+     "00:55"
     ],
     [
      "Martins zweites OK fürs Hochladen",
@@ -324,7 +324,7 @@
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T01:30:00+01:00",
+   "bis": "2026-12-19T01:20:00+01:00",
    "datei": "spraykern.json"
   },
   {
