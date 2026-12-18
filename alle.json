@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T11:44:39+00:00",
+ "gebaut": "2026-12-18T12:43:34+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,50 +241,45 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T12:44:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-18T13:45:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
-    "Neu geprüft (v20)",
-    "37 geliefert + 7 gebaut, Ziel: über 50"
+    "Überarbeitung",
+    "27 Züge nach Feedback"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Pause auf Martins Wunsch: Übersicht aller 46 Züge geschickt, warte auf seine Markierungen (Türen, Lackierung).",
+   "jetzt": "Überarbeite alle Züge nach Martins Durchsicht: Türfugen, Drehgestell-Abstand, Fronten, Lackierung.",
    "schritte": [
     [
-     "Mailand (6 Züge) geliefert",
-     "fertig",
-     "11:52"
-    ],
-    [
-     "Amsterdam M5, Athen 1.+3. Gen., Budapest geliefert",
+     "Serie 26 geliefert (Amsterdam, Athen, Budapest)",
      "fertig",
      "12:31"
     ],
     [
-     "Bukarest, Prag, Rom, Warschau, Oslo, Stockholm, Tokio gebaut und geprüft",
+     "Feedback zu 26 Zügen gelesen",
      "fertig",
-     "12:40"
+     "13:40"
     ],
     [
-     "Übersicht aller Züge an Martin",
-     "fertig",
-     "12:44"
+     "Türfugen-Fix für alle Pläne",
+     "laeuft",
+     "13:45"
     ],
     [
-     "Martin markiert Türen und Lackierung",
-     "nutzer",
+     "Einzelkorrekturen je Zug",
+     "wartet",
      ""
     ],
     [
-     "Cut um 18 Uhr",
+     "Neue Bilder in die Prüfseite, Lieferung",
      "wartet",
-     "18:00"
+     ""
     ]
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "",
+   "bis": "2026-12-18T17:30:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
