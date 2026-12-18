@@ -2,39 +2,44 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-18T18:35:00+01:00",
+ "aktualisiert": "2026-12-18T19:15:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Freigegeben (neue Regel)",
-  "0/46 – v21 bereit"
+  "Serie v21",
+  "bereit: 14 nur Codex, 32 Neubau"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Bestandsaufnahme fertig. Baukasten v21 liegt bereit, Start per Zugserie_v21_starten.cmd wenn Martin will.",
+ "jetzt": "v21 geprüft und auf dem PC. Wartet auf den Start durch Martin (Zugserie_v21_starten.cmd), danach ca. 12 h.",
  "schritte": [
   [
-   "Serie angehalten (17:48)",
+   "Sperren und Freigaben in Simulation geprüft (8 Fälle)",
    "fertig",
-   "17:48"
+   "19:08"
   ],
   [
-   "Generator v21 + Gegenprobe (15G, MF01 unverändert)",
+   "Codex nur mit frischen Bildern (codex_mf01_v21)",
    "fertig",
-   "18:30"
+   "19:10"
   ],
   [
-   "3 A-Fehler im Plan behoben (M5, Leonardo M2, R142)",
+   "Neubau-Bedarf geprüft: 14 ohne Neubau",
    "fertig",
-   "18:30"
+   "19:10"
   ],
   [
-   "Bericht, Quest-Prüfauftrag, Übergabe auf dem PC",
+   "Fehlerbuch auf dem PC",
    "fertig",
-   "18:35"
+   "19:12"
   ],
   [
-   "v21 starten (Faktencheck, Vollbau, Codex auf dem Bau)",
+   "Martin startet Zugserie_v21_starten.cmd",
    "nutzer",
+   ""
+  ],
+  [
+   "3D-Vorschau v21, Quest-Abnahme gebündelt",
+   "wartet",
    ""
   ]
  ],
