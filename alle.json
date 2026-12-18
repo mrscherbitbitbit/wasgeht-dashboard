@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T02:49:58+00:00",
+ "gebaut": "2026-12-18T04:58:30+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,25 +241,25 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T03:49:00+01:00",
+   "aktualisiert": "2026-12-18T05:58:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
-    "Fertig gebaut",
-    "8 von 116 (+3 in der Schlange)"
+    "Neu geprüft (Cloud)",
+    "14 von 116 (+ PC-Schlange 17)"
    ],
-   "wecker": "Nächster Zug",
-   "wecker_zeit": "2026-12-18T03:53:00+01:00",
-   "jetzt": "Nachtlauf: R160, R142, R32 und R42 neu geplant und geprüft (0 Fehler), als Nächstes die 81-717-Familie.",
+   "wecker": "Nächster Zug: Kopenhagen S-Bahn SA",
+   "wecker_zeit": "2026-12-18T06:00:00+01:00",
+   "jetzt": "Nachtlauf: Lissabon ML95 und Mexiko NM-16 fertig gemessen und auf dem PC; Moskau/Kiew nachgebessert. Weiter mit Kopenhagen S-Bahn SA.",
    "schritte": [
     [
-     "Madrid 8000 v7 und R160 auf dem PC gebaut, beide bestanden",
+     "Mexiko NM-16 und Lissabon ML95 gebaut",
      "fertig",
-     "03:30"
+     "05:55"
     ],
     [
-     "R142, R32, R42 geplant, Cloud-Prüfung 0 Fehler, in der PC-Schlange",
+     "Moskau/Kiew: Dreiecke je Wagen unter 12.000",
      "fertig",
-     "03:50"
+     "05:30"
     ],
     [
      "81-717 Moskau/Kiew/Jerewan (ein Plan, drei Lackierungen)",
