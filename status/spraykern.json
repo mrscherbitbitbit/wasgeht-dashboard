@@ -2,43 +2,38 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-18T08:42:00+01:00",
+ "aktualisiert": "2026-12-18T12:17:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.436 in Arbeit (neue Züge)"
+  "0.436 auf der Brille (20 Züge v20)"
  ],
  "wecker": "Präsentation vorbereiten",
  "wecker_zeit": "2026-12-18T18:30:00+01:00",
- "jetzt": "Neue Züge (Zugserie v20) kommen ins Spiel: 14 kopiert, Unity baut sie ein. Danach 0.436 auf die Brille und Tester-Version.",
+ "jetzt": "Zugtest auf 0.436: jeder der 20 Züge beidseitig besprüht (Lücken?), Fotos, Bildrate; Zugmenü, MR-Wand, Metro-Netz.",
  "schritte": [
   [
-   "Koop Gastgeber + Gast auf 0.435: grün",
+   "20 Züge in neuester Fassung eingebaut",
    "fertig",
-   "07:57"
+   "10:45"
   ],
   [
-   "14 neue Züge kopiert",
+   "0.436 auf der Brille",
    "fertig",
-   "08:30"
+   "11:11"
   ],
   [
-   "6 neue Züge (MF01, R46, R211, S-Bahn 481, Kopenhagen Metro, Madrid)",
-   "nutzer",
-   ""
+   "Martin hatte die Brille",
+   "fertig",
+   "12:16"
   ],
   [
-   "Züge in Unity einbauen",
+   "Zugtest 0.436",
    "laeuft",
-   "08:40"
+   "12:17"
   ],
   [
-   "0.436 bauen, Züge testen",
-   "wartet",
-   ""
-  ],
-  [
-   "Tester-Version neu",
+   "6 neue Züge + Tester-Version: später als großes Paket",
    "wartet",
    ""
   ],
@@ -50,5 +45,5 @@
  ],
  "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-18T10:30:00+01:00"
+ "bis": "2026-12-18T13:30:00+01:00"
 }
