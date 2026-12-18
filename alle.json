@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T04:58:30+00:00",
+ "gebaut": "2026-12-18T05:48:14+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,7 +286,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-18T03:46:00+01:00",
+   "aktualisiert": "2026-12-18T06:52:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
@@ -294,42 +294,42 @@
    ],
    "wecker": "Präsentation vorbereiten",
    "wecker_zeit": "2026-12-18T18:30:00+01:00",
-   "jetzt": "0.435 läuft: Bänke und Quellentafel behoben, 89 AD-Fotos neu. Jetzt Langschleife auf 0.435 (etwa 3 h).",
+   "jetzt": "Langtest 0.435 grün (Ø 69,4 Bilder/s, Speicher flach). Jetzt kurze Messung: wie lange das Bild-Speichern beim Ortswechsel dauert.",
    "schritte": [
     [
-     "Nachtlauf 0.434: kein Absturz, Ø 69 Bilder/s",
-     "fertig",
-     "02:40"
-    ],
-    [
-     "0.435 gebaut und auf der Brille",
+     "0.435 gebaut: Bilder im Metro-Netz, Quellentafel",
      "fertig",
      "03:16"
     ],
     [
-     "AD-Fotos t_ad001_c: 89/89, Fehler 1 und 2 weg",
+     "Fotos AD-001: 89/89",
      "fertig",
      "03:33"
     ],
     [
-     "Langschleife t_lang435 (16 Runden)",
+     "Langtest 0.435: 16 Runden, kein Absturz",
+     "fertig",
+     "06:38"
+    ],
+    [
+     "Messung Speichern beim Ortswechsel",
      "laeuft",
-     "03:46"
+     "06:52"
     ],
     [
      "Präsentation vorbereiten",
      "wartet",
-     "20:00"
+     ""
     ],
     [
-     "AD-001 Nr. 3 und 4 entscheiden",
+     "Präsentation für Martin",
      "nutzer",
-     "offen"
+     "20:00"
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-18T06:45:00+01:00",
+   "bis": "2026-12-18T07:35:00+01:00",
    "datei": "spraykern.json"
   },
   {
