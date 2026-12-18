@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T13:21:11+00:00",
+ "gebaut": "2026-12-18T13:51:35+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,7 +241,7 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T13:45:00+01:00",
+   "aktualisiert": "2026-12-18T14:52:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Überarbeitung",
@@ -249,37 +249,37 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Überarbeite alle Züge nach Martins Durchsicht: Türfugen, Drehgestell-Abstand, Fronten, Lackierung.",
+   "jetzt": "Alle 26 bewerteten Züge sind korrigiert; die letzten 15 Neubauten laufen, danach neue Bilder auf die Prüfseite und Lieferung.",
    "schritte": [
-    [
-     "Serie 26 geliefert (Amsterdam, Athen, Budapest)",
-     "fertig",
-     "12:31"
-    ],
     [
      "Feedback zu 26 Zügen gelesen",
      "fertig",
      "13:40"
     ],
     [
-     "Türfugen-Fix für alle Pläne",
+     "Ursache „Tür aus einem Stück“ gefunden und behoben",
+     "fertig",
+     "13:50"
+    ],
+    [
+     "Einzelkorrekturen je Zug geschrieben",
+     "fertig",
+     "14:45"
+    ],
+    [
+     "Neubauten mit Prüfung",
      "laeuft",
-     "13:45"
+     "14:52"
     ],
     [
-     "Einzelkorrekturen je Zug",
-     "wartet",
-     ""
-    ],
-    [
-     "Neue Bilder in die Prüfseite, Lieferung",
+     "Neue Bilder auf die Prüfseite, Lieferung auf den PC",
      "wartet",
      ""
     ]
    ],
    "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
    "dashboard": "",
-   "bis": "2026-12-18T17:30:00+01:00",
+   "bis": "2026-12-18T16:00:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
