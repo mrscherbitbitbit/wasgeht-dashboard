@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T05:48:14+00:00",
+ "gebaut": "2026-12-18T06:52:12+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,38 +241,33 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T05:58:00+01:00",
+   "aktualisiert": "2026-12-18T07:52:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
-    "Neu geprüft (Cloud)",
-    "14 von 116 (+ PC-Schlange 17)"
+    "Neu geprüft (in der PC-Schlange)",
+    "22 von 116, Codex fertig: 18"
    ],
-   "wecker": "Nächster Zug: Kopenhagen S-Bahn SA",
-   "wecker_zeit": "2026-12-18T06:00:00+01:00",
-   "jetzt": "Nachtlauf: Lissabon ML95 und Mexiko NM-16 fertig gemessen und auf dem PC; Moskau/Kiew nachgebessert. Weiter mit Kopenhagen S-Bahn SA.",
+   "wecker": "Chicago CTA 2600 um 07:54",
+   "wecker_zeit": "2026-12-18T07:54:00+01:00",
+   "jetzt": "Dublin DART 8100 fertig geprüft und in die PC-Schlange gelegt; als Nächstes Chicago CTA 2600.",
    "schritte": [
     [
-     "Mexiko NM-16 und Lissabon ML95 gebaut",
+     "Berlin F und LA HR4000 geprüft",
      "fertig",
-     "05:55"
+     "07:15"
     ],
     [
-     "Moskau/Kiew: Dreiecke je Wagen unter 12.000",
+     "Dublin DART 8100 geprüft, in der PC-Schlange",
      "fertig",
-     "05:30"
+     "07:52"
     ],
     [
-     "81-717 Moskau/Kiew/Jerewan (ein Plan, drei Lackierungen)",
+     "Chicago CTA 2600",
      "laeuft",
-     "03:55"
+     "07:54"
     ],
     [
-     "Restliche Spielzüge bis 18:00",
-     "wartet",
-     ""
-    ],
-    [
-     "Cut und Zusammenfassung für Martin",
+     "Weitere Züge bis 18:00, dann Cut mit Zusammenfassung",
      "wartet",
      "18:00"
     ]
