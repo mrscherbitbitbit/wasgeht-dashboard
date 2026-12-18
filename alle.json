@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T02:43:09+00:00",
+ "gebaut": "2026-12-18T02:49:58+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,49 +241,39 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T01:59:00+01:00",
+   "aktualisiert": "2026-12-18T03:49:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Fertig gebaut",
-    "5 von 116"
+    "8 von 116 (+3 in der Schlange)"
    ],
-   "wecker": "Weiterbauen",
-   "wecker_zeit": "2026-12-18T03:30:00+01:00",
-   "jetzt": "Nachtlauf bis 18 Uhr: Madrid 8000 fast fertig, danach Welle 2 (20 Spielzüge), beginnend mit New York R160.",
+   "wecker": "Nächster Zug",
+   "wecker_zeit": "2026-12-18T03:53:00+01:00",
+   "jetzt": "Nachtlauf: R160, R142, R32 und R42 neu geplant und geprüft (0 Fehler), als Nächstes die 81-717-Familie.",
    "schritte": [
     [
-     "Kopenhagen fertig, Codex freigeben",
+     "Madrid 8000 v7 und R160 auf dem PC gebaut, beide bestanden",
      "fertig",
-     "01:21"
+     "03:30"
     ],
     [
-     "3D-Vorschau „Züge v20“ bereit",
+     "R142, R32, R42 geplant, Cloud-Prüfung 0 Fehler, in der PC-Schlange",
      "fertig",
-     "01:27"
+     "03:50"
     ],
     [
-     "Amsterdam 15G ohne Logos in der Warteschlange",
-     "fertig",
-     "01:40"
-    ],
-    [
-     "Madrid 8000 gemessen und gebaut, 0 Fehler",
-     "fertig",
-     "01:57"
-    ],
-    [
-     "Madrid: Vergleichsbilder, dann auf den PC",
+     "81-717 Moskau/Kiew/Jerewan (ein Plan, drei Lackierungen)",
      "laeuft",
-     "01:59"
+     "03:55"
     ],
     [
-     "Welle 2: 20 Spielzüge, zuerst NY R160",
+     "Restliche Spielzüge bis 18:00",
      "wartet",
      ""
     ],
     [
-     "Cut um 18 Uhr mit Zusammenfassung",
-     "nutzer",
+     "Cut und Zusammenfassung für Martin",
+     "wartet",
      "18:00"
     ]
    ],
