@@ -2,35 +2,40 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-18T10:20:00+01:00",
+ "aktualisiert": "2026-12-18T11:56:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Neu geprüft (v20)",
-  "27 von 116, Ziel: über 50"
+  "33 von 116, Ziel: über 50"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Weiter nach Martins Auswahl (rund 34 Züge): zuerst Chicago 7000.",
+ "jetzt": "Mailand (6 Züge) geliefert; Amsterdam M5, Athen 1. und 3. Generation, Budapest gebaut, Bilder laufen.",
  "schritte": [
   [
-   "Hamburg DT3-E geprüft, Zusammenfassung abgelegt",
+   "Chicago 7000 und 5000 geliefert",
    "fertig",
-   "08:53"
+   "10:41"
   ],
   [
-   "Martins Auswahl: U-Bahnen, dann Regionalzüge",
+   "Mailand: Meneghino M1–M3, Leonardo M1–M2, M5 geliefert",
    "fertig",
-   "10:20"
+   "11:56"
   ],
   [
-   "Chicago 7000",
+   "Amsterdam M5, Athen 1. + 3. Gen., Budapest M2: Prüfbilder",
    "laeuft",
-   "10:20"
+   ""
   ],
   [
-   "Chicago 5000, Mailand, Amsterdam, Athen … Regionalzüge",
+   "Weiter nach Martins Liste: Brüssel, Bukarest, Prag, Rom, Warschau, Wien …",
    "wartet",
    ""
+  ],
+  [
+   "Cut um 18 Uhr",
+   "wartet",
+   "18:00"
   ]
  ],
  "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
