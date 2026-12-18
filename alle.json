@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T07:24:52+00:00",
+ "gebaut": "2026-12-18T07:42:06+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -281,33 +281,43 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-18T08:03:00+01:00",
+   "aktualisiert": "2026-12-18T08:42:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.435 auf der Brille"
+    "0.436 in Arbeit (neue Züge)"
    ],
    "wecker": "Präsentation vorbereiten",
    "wecker_zeit": "2026-12-18T18:30:00+01:00",
-   "jetzt": "Großer Durchlauf auf 0.435 (alle Menüs, 21 Züge, Galerie, 24 Runden mit Oceanwide/Welfenplatz). Koop als Gastgeber und als Gast grün.",
+   "jetzt": "Neue Züge (Zugserie v20) kommen ins Spiel: 14 kopiert, Unity baut sie ein. Danach 0.436 auf die Brille und Tester-Version.",
    "schritte": [
     [
-     "Langtest 0.435: 16 Runden, Ø 69,4 Bilder/s",
-     "fertig",
-     "06:38"
-    ],
-    [
-     "Normales Spielen 13 Orte, Koop Gastgeber + Gast: grün",
+     "Koop Gastgeber + Gast auf 0.435: grün",
      "fertig",
      "07:57"
     ],
     [
-     "Großer Durchlauf 0.435 (ca. 6 h)",
-     "laeuft",
-     "08:02"
+     "14 neue Züge kopiert",
+     "fertig",
+     "08:30"
     ],
     [
-     "Präsentation vorbereiten",
+     "6 neue Züge (MF01, R46, R211, S-Bahn 481, Kopenhagen Metro, Madrid)",
+     "nutzer",
+     ""
+    ],
+    [
+     "Züge in Unity einbauen",
+     "laeuft",
+     "08:40"
+    ],
+    [
+     "0.436 bauen, Züge testen",
+     "wartet",
+     ""
+    ],
+    [
+     "Tester-Version neu",
      "wartet",
      ""
     ],
@@ -319,7 +329,7 @@
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-18T13:55:00+01:00",
+   "bis": "2026-12-18T10:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
