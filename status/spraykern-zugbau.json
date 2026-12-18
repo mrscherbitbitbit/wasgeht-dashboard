@@ -2,30 +2,30 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-18T07:52:00+01:00",
+ "aktualisiert": "2026-12-18T08:08:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Neu geprüft (in der PC-Schlange)",
-  "22 von 116, Codex fertig: 18"
+  "23 von 116, Codex fertig: 18"
  ],
- "wecker": "Chicago CTA 2600 um 07:54",
- "wecker_zeit": "2026-12-18T07:54:00+01:00",
- "jetzt": "Dublin DART 8100 fertig geprüft und in die PC-Schlange gelegt; als Nächstes Chicago CTA 2600.",
+ "wecker": "DT3 um 08:11",
+ "wecker_zeit": "2026-12-18T08:11:00+01:00",
+ "jetzt": "Chicago 2600 fertig geprüft und in die PC-Schlange gelegt; als Nächstes DT3.",
  "schritte": [
-  [
-   "Berlin F und LA HR4000 geprüft",
-   "fertig",
-   "07:15"
-  ],
   [
    "Dublin DART 8100 geprüft, in der PC-Schlange",
    "fertig",
    "07:52"
   ],
   [
-   "Chicago CTA 2600",
+   "Chicago 2600 geprüft, in der PC-Schlange",
+   "fertig",
+   "08:08"
+  ],
+  [
+   "DT3",
    "laeuft",
-   "07:54"
+   "08:11"
   ],
   [
    "Weitere Züge bis 18:00, dann Cut mit Zusammenfassung",
