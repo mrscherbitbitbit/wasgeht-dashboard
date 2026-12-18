@@ -2,43 +2,43 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-18T14:52:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-18T15:37:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Überarbeitung",
-  "27 Züge nach Feedback"
+  "Züge",
+  "37 geliefert + 7 neu, 26 überarbeitet"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Alle 26 bewerteten Züge sind korrigiert; die letzten 15 Neubauten laufen, danach neue Bilder auf die Prüfseite und Lieferung.",
+ "jetzt": "Alle 26 bewerteten Züge überarbeitet und auf dem PC. Martin: Prüfseite ansehen (Filter „nur überarbeitet“), dann .bat für den Neubau.",
  "schritte": [
-  [
-   "Feedback zu 26 Zügen gelesen",
-   "fertig",
-   "13:40"
-  ],
   [
    "Ursache „Tür aus einem Stück“ gefunden und behoben",
    "fertig",
    "13:50"
   ],
   [
-   "Einzelkorrekturen je Zug geschrieben",
+   "26 Züge korrigiert und neu gebaut, alle 0 Durchblick",
    "fertig",
-   "14:45"
+   "15:25"
   ],
   [
-   "Neubauten mit Prüfung",
-   "laeuft",
-   "14:52"
+   "Pläne, Prüfdaten und Warteschlange (45) auf dem PC",
+   "fertig",
+   "15:35"
   ],
   [
-   "Neue Bilder auf die Prüfseite, Lieferung auf den PC",
+   "Martin sieht die neuen Bilder an",
+   "nutzer",
+   "15:37"
+  ],
+  [
+   "Danach: Bangkok, Brüssel, Regionalzüge bis 18 Uhr",
    "wartet",
    ""
   ]
  ],
  "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
  "dashboard": "",
- "bis": "2026-12-18T16:00:00+01:00"
+ "bis": ""
 }
