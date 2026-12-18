@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T22:10:41+00:00",
+ "gebaut": "2026-12-18T22:58:34+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,45 +291,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-18T23:32:00+01:00",
+   "aktualisiert": "2026-12-19T00:00:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.441 Alpha auf der Brille"
+    "0.443 Alpha"
    ],
-   "wecker": "Präsentation vorbereiten",
-   "wecker_zeit": "2026-12-18T18:30:00+01:00",
-   "jetzt": "Alpha 0.441 getestet (13 Züge, 72 Bilder/s). Jetzt: Amsterdam M5 einbauen, 0.442 bauen, dann Tester-Paket.",
+   "wecker": "",
+   "wecker_zeit": "",
+   "jetzt": "Bau 0.443 (Schild lesbar), danach kurzer Test und Tester-Paket „allcity“ mit U1 + 14 Zügen",
    "schritte": [
     [
-     "13 Züge der Zugserie eingebaut",
+     "0.442 getestet: Zug steht, Backjump 1 min, 14 Züge, Menüs ok",
      "fertig",
-     "22:27"
+     "23:52"
     ],
     [
-     "0.441 Alpha gebaut und mit allen Zügen getestet",
+     "0.443: Schild-Knöpfe und Texte klar, Tester-Name allcity",
      "fertig",
-     "23:07"
+     "23:58"
     ],
     [
-     "M5 einbauen, 0.442 (Zug steht beim Laden)",
+     "Bau 0.443",
      "laeuft",
-     "23:30"
+     "00:00"
     ],
     [
-     "Tester-Paket allcity bauen",
+     "Kurztest Schild, dann Tester-Paket bauen",
      "wartet",
      ""
     ],
     [
-     "EW2/EW4/EW6: Auftrag an Level-Werkstatt",
+     "Martins zweites OK fürs Hochladen",
      "nutzer",
-     "23:01"
+     ""
     ]
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T01:00:00+01:00",
+   "bis": "2026-12-19T00:45:00+01:00",
    "datei": "spraykern.json"
   },
   {
