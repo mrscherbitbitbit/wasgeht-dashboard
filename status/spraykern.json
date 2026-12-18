@@ -2,43 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-18T22:05:00+01:00",
+ "aktualisiert": "2026-12-18T23:32:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.441 Alpha in Arbeit"
+  "0.441 Alpha auf der Brille"
  ],
  "wecker": "Präsentation vorbereiten",
  "wecker_zeit": "2026-12-18T18:30:00+01:00",
- "jetzt": "Alpha-Version: 14 neue Züge werden eingebaut, danach U1 mit Zugwahl (bis 3) und Schild STEHT/BACKJUMP.",
+ "jetzt": "Alpha 0.441 getestet (13 Züge, 72 Bilder/s). Jetzt: Amsterdam M5 einbauen, 0.442 bauen, dann Tester-Paket.",
  "schritte": [
   [
-   "0.440 U1 Corio St. / ZOO getestet",
+   "13 Züge der Zugserie eingebaut",
    "fertig",
-   "21:21"
+   "22:27"
   ],
   [
-   "Züge der Zugserie holen und Pakete bauen",
+   "0.441 Alpha gebaut und mit allen Zügen getestet",
+   "fertig",
+   "23:07"
+  ],
+  [
+   "M5 einbauen, 0.442 (Zug steht beim Laden)",
    "laeuft",
-   "21:56"
+   "23:30"
   ],
   [
-   "0.441 Alpha bauen",
+   "Tester-Paket allcity bauen",
    "wartet",
    ""
   ],
   [
-   "Alpha auf der Brille testen (alle Züge)",
-   "wartet",
-   ""
-  ],
-  [
-   "Cut mit neuem App-Namen",
-   "wartet",
-   ""
+   "EW2/EW4/EW6: Auftrag an Level-Werkstatt",
+   "nutzer",
+   "23:01"
   ]
  ],
  "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-19T00:30:00+01:00"
+ "bis": "2026-12-19T01:00:00+01:00"
 }
