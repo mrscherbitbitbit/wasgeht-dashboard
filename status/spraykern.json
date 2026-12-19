@@ -2,37 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T16:22:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-19T17:23:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.460 (Entwickler = Tester)"
+  "0.461 (in Arbeit)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Hochlade-Datei VMN_0460_ALPHA_hochladen.cmd liegt bereit – Martin startet sie und gibt den Code selbst ein.",
+ "jetzt": "Drei neue Stationen (EW2 M1, EW3 Geisterbahnhof, EW4 Nachtpassage) werden auf Martins PC gebacken, dann Bau und Test.",
  "schritte": [
   [
-   "25 neue Züge eingebaut (41 gesamt)",
+   "Tester 0.460: Hochlade-Datei bereit",
    "fertig",
-   "15:23"
+   "16:17"
   ],
   [
-   "Entwickler-App 0.460 gebaut + getestet",
+   "EW3 Geisterbahnhof gebacken + geprüft",
    "fertig",
-   "15:57"
+   "17:12"
   ],
   [
-   "Tester-App 0.460 gebaut, installiert, 45 Zusatzdateien (5,4 GB)",
-   "fertig",
-   "16:07"
+   "EW4 Nachtpassage backen",
+   "laeuft",
+   "17:10"
   ],
   [
-   "Hochladen 0.460 in ALPHA: .cmd bereit, Martin startet",
-   "nutzer",
-   "16:22"
+   "EW2 M1 neu backen (beidseitig)",
+   "wartet",
+   ""
+  ],
+  [
+   "Entwickler-App 0.461 bauen + testen",
+   "wartet",
+   ""
   ]
  ],
  "ziel": "Entwickler- und Tester-App gleich (19.12. ca. 15 Uhr)",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+ "bis": "2026-12-19T18:30:00+01:00"
 }
