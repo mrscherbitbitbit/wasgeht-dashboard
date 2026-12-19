@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T12:49:34+00:00",
+ "gebaut": "2026-12-19T12:50:27+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,15 +291,15 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T13:51:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-19T13:53:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
     "0.459 auf der Brille"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nachtstadt: Licht wieder da (0.458), Fotorunde mit Licht + Bericht im Level-Chat-Ordner. 0.459 (Tunnelhallen flüssig) wird gerade geprüft.",
+   "jetzt": "Nachtstadt mit Licht, unten verbunden, Bericht + Fotos im Level-Chat-Ordner. Tunnelhallen 69–72, T3 66 Bilder/s. Wartet auf Martin.",
    "schritte": [
     [
      "0.458 Licht + EW2 + Tunnelenden",
@@ -314,22 +314,22 @@
     [
      "Bericht Art Direction abgelegt",
      "fertig",
-     "13:31"
+     "13:52"
     ],
     [
-     "0.459 gebaut",
+     "0.459 Tunnelhallen geprüft",
      "fertig",
-     "13:46"
+     "13:49"
     ],
     [
-     "Prüfung 0.459 Tunnelhallen",
-     "laeuft",
-     "13:47"
+     "Anspielen durch Martin",
+     "nutzer",
+     ""
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T14:05:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
