@@ -2,43 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T18:43:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-19T20:47:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Version",
-  "0.461 (Entwickler)"
+  "Tester-Version",
+  "0.461 fertig"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "AD-041: Module backen auf Martins PC, Netz EW50 Metro 0511 wird zusammengesetzt",
+ "jetzt": "Tester 0.461 fertig (ohne neue Stationen). AD-041 Werkstatt fertig, wartet auf Freigabe für 0.462",
  "schritte": [
   [
-   "0.461 mit EW2/EW3/EW4 auf der Brille geprüft",
+   "Alle 9 AD-041-Module gebacken, Netz EW50 + Stadt EW49 zusammengesetzt",
    "fertig",
-   "18:28"
+   "20:28"
   ],
   [
-   "Netzplan + Konflikte AD-041",
+   "Tester 0.461 gebaut, installiert, geprüft",
    "fertig",
-   "18:40"
+   "20:43"
   ],
   [
-   "EW1/EW7/EW6/T3/T6/Stadt backen (PC)",
-   "laeuft",
-   "bis ~21:00"
-  ],
-  [
-   "Netz EW50 + Stadt EW49 zusammensetzen",
-   "wartet",
+   "Martin: hochladen.cmd starten, Leo einladen",
+   "nutzer",
    ""
   ],
   [
-   "Bericht + Freigabe-Anfrage an Martin",
+   "Freigabe Einbau 0.462 (Metro 0511 + Nachtschleife)",
+   "nutzer",
+   ""
+  ],
+  [
+   "Fehler: neue Stationen laden in der Tester-App nicht",
    "wartet",
    ""
   ]
  ],
- "ziel": "AD-041 Werkstattfassung, dann Einbau nach Freigabe",
+ "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-19T21:15:00+01:00"
+ "bis": ""
 }
