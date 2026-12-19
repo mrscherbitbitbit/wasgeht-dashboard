@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T02:57:14+00:00",
+ "gebaut": "2026-12-19T03:40:30+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,50 +291,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T03:57:00+01:00",
+   "aktualisiert": "2026-12-19T04:45:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.444 (Nachtstadt)"
+    "0.445 (Nachtstadt + U1)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nachtstadt AD-028 als eigenes Level gebaut, Pakete und APK laufen, danach langer Brillentest.",
+   "jetzt": "0.444 Nachtstadt läuft (72 Bilder/s). 0.445 mit U1 unter der Stadt und Aufgang baut, danach Dauertest.",
    "schritte": [
-    [
-     "Tester-Build: Eye-Tracking raus, Querformat drin",
-     "fertig",
-     "03:30"
-    ],
     [
      "Upload 0.443: Martin unterschreibt Vertriebsvereinbarung, dann .cmd neu",
      "nutzer",
      "03:30"
     ],
     [
-     "Nachtstadt AD-028: Lightmaps gebacken, Lieferung EW40 auf dem PC",
+     "0.444 Nachtstadt auf der Brille: 1,9 s Laden, 71–72 Bilder/s",
      "fertig",
-     "03:55"
+     "04:28"
     ],
     [
-     "Pakete + APK 0.444 bauen und aufspielen",
+     "0.445: U1 unter der Stadt, Treppe zur Straße, Menüknopf",
      "laeuft",
-     "03:57"
+     "04:45"
     ],
     [
-     "Dauertest Nachtstadt (Laufen, Sprühen, Speichern, Leistung)",
+     "Dauertest: Rundgang, Treppe, Sprühen, Speichern/Laden, Leistung",
      "wartet",
      ""
     ],
     [
-     "Stationen nach oben öffnen (U1 an die Stadt)",
+     "Weitere Stationen (nur EW5 hat ein echtes Level)",
      "wartet",
      ""
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T06:30:00+01:00",
+   "bis": "2026-12-19T07:00:00+01:00",
    "datei": "spraykern.json"
   },
   {
