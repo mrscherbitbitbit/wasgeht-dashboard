@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T09:38:43+00:00",
+ "gebaut": "2026-12-19T10:18:10+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,35 +291,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T10:39:00+01:00",
+   "aktualisiert": "2026-12-19T11:18:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.454"
+    "0.455 baut"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.454: unten alles verbunden (Ring-Röhre, Rampen, offene Stationsenden) – wird gebaut, dann Laufprobe.",
+   "jetzt": "Nachtstadt: 0.455 (EW2-Bilder) baut, 0.456 (Tunnelhallen zu) folgt, dann Fotorunde und Bericht",
    "schritte": [
     [
-     "0.453: alle Stationen 71,7 Bilder/s",
+     "0.454 unten verbunden – Laufprobe ok",
      "fertig",
-     "10:03"
+     "11:08"
     ],
     [
-     "Meta-Upload 0.443 (Martin)",
-     "fertig",
-     "07:29"
-    ],
-    [
-     "0.454: Stationen ↔ Tunnel verbunden",
+     "0.455 EW2 Bilder/Licht",
      "laeuft",
-     "10:39"
+     "11:14"
+    ],
+    [
+     "0.456 Tunnelhallen geschlossen",
+     "wartet",
+     ""
+    ],
+    [
+     "Fotorunde 58 Orte + Leistung",
+     "wartet",
+     ""
+    ],
+    [
+     "Bericht an Level-Chat",
+     "wartet",
+     ""
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T11:20:00+01:00",
+   "bis": "2026-12-19T12:45:00+01:00",
    "datei": "spraykern.json"
   },
   {
