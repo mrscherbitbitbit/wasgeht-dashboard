@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T04:48:27+00:00",
+ "gebaut": "2026-12-19T05:35:05+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,30 +291,35 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T05:48:00+01:00",
+   "aktualisiert": "2026-12-19T06:33:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.446"
+    "0.447"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nachtstadt (AD-028) läuft auf der Quest: 72 Bilder/s, Sprühen klappt. Jetzt Langtest Speichern/Laden und Vollmalen.",
+   "jetzt": "0.447: Nachtstadt in 2829 Kacheln geteilt (vorher stadtweite Teile, Laden der Farbe dauerte 14 min). Langtest t_n6 läuft.",
    "schritte": [
-    [
-     "Nachtstadt gebaut, U1-Aufgang zur Straße offen",
-     "fertig",
-     "04:45"
-    ],
     [
      "0.446: Nachtstadt-Wände bemalbar",
      "fertig",
      "05:31"
     ],
     [
-     "Langtest: Speichern/Laden, Vollmalen, Leistung",
+     "Test: Vollmalen 35–46 Bilder/s, Farbe zurück erst nach 14 min",
+     "fertig",
+     "06:03"
+    ],
+    [
+     "0.447: Stadt in Kacheln bis 115 m",
+     "fertig",
+     "06:28"
+    ],
+    [
+     "Langtest t_n6: 12 Sprühorte, Speichern/Laden, Vollmalen",
      "laeuft",
-     "05:48"
+     "06:28"
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
