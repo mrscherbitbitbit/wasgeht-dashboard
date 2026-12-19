@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T07:03:00+01:00",
+ "aktualisiert": "2026-12-19T07:30:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
@@ -10,25 +10,30 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.448: Nachtstadt in 200-m-Kacheln (weniger Zeichenaufrufe). Langtest t_n8 läuft: Leistung an 8 Orten, 12 Sprühorte, Speicherplatz 40.",
+ "jetzt": "Tunnel T1–T6 werden in die Nachtstadt eingebaut (0.449): Licht wird gerade gebacken. Danach bauen und Langtest.",
  "schritte": [
   [
-   "0.447: Vollmalen jetzt 72 Bilder/s, 12 Sprühorte gehen",
-   "fertig",
-   "06:37"
-  ],
-  [
-   "0.448: 1630 statt 2829 Netze",
+   "0.448: Stadt in 200-m-Stücken, fast überall 72 Bilder/s",
    "fertig",
    "07:02"
   ],
   [
-   "Langtest t_n8",
+   "Test t_n8: 12 Sprühorte, Speicherplatz 40 lädt 12.502 Flächen",
+   "fertig",
+   "07:13"
+  ],
+  [
+   "0.449: Tunnel T1–T6 einbauen",
    "laeuft",
-   "07:03"
+   "07:20"
+  ],
+  [
+   "Langtest Tunnel + Leistung",
+   "wartet",
+   ""
   ]
  ],
  "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-19T08:30:00+01:00"
+ "bis": "2026-12-19T09:00:00+01:00"
 }
