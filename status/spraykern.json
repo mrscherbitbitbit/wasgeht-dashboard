@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T17:23:00+01:00",
+ "aktualisiert": "2026-12-19T17:38:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
@@ -10,7 +10,7 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Drei neue Stationen (EW2 M1, EW3 Geisterbahnhof, EW4 Nachtpassage) werden auf Martins PC gebacken, dann Bau und Test.",
+ "jetzt": "EW3 und EW4 fertig gebacken und geliefert; EW2 M1 wird gerade neu gebacken, danach Bau und Test der Entwickler-App.",
  "schritte": [
   [
    "Tester 0.460: Hochlade-Datei bereit",
@@ -18,27 +18,32 @@
    "16:17"
   ],
   [
-   "EW3 Geisterbahnhof gebacken + geprüft",
+   "EW3 Geisterbahnhof gebacken + geliefert",
    "fertig",
-   "17:12"
+   "17:15"
   ],
   [
-   "EW4 Nachtpassage backen",
-   "laeuft",
-   "17:10"
+   "EW4 Nachtpassage gebacken + geliefert",
+   "fertig",
+   "17:35"
   ],
   [
    "EW2 M1 neu backen (beidseitig)",
-   "wartet",
-   ""
+   "laeuft",
+   "17:30"
   ],
   [
    "Entwickler-App 0.461 bauen + testen",
    "wartet",
    ""
+  ],
+  [
+   "Tester 0.460 hochladen (Martin)",
+   "nutzer",
+   ""
   ]
  ],
  "ziel": "Entwickler- und Tester-App gleich (19.12. ca. 15 Uhr)",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-19T18:30:00+01:00"
+ "bis": "2026-12-19T18:40:00+01:00"
 }
