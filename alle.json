@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T19:40:36+00:00",
+ "gebaut": "2026-12-19T20:23:37+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,45 +286,40 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T20:47:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-19T21:23+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
-    "Tester-Version",
-    "0.461 fertig"
+    "Version",
+    "0.463 baut"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Tester 0.461 fertig (ohne neue Stationen). AD-041 Werkstatt fertig, wartet auf Freigabe für 0.462",
+   "jetzt": "0.463: Grundeinstellungen für neue Spieler (Figur aus, Martins Dosenwinkel). Danach Tester-App neu und Test Metro 0511.",
    "schritte": [
     [
-     "Alle 9 AD-041-Module gebacken, Netz EW50 + Stadt EW49 zusammengesetzt",
+     "0.462 gebaut (Metro 0511, Nachtschleife)",
      "fertig",
-     "20:28"
+     "21:20"
     ],
     [
-     "Tester 0.461 gebaut, installiert, geprüft",
-     "fertig",
-     "20:43"
+     "0.463 Entwickler-App bauen",
+     "laeuft",
+     "21:23"
     ],
     [
-     "Martin: hochladen.cmd starten, Leo einladen",
-     "nutzer",
+     "Werte auslesen, Tester-App 0.463 bauen",
+     "wartet",
      ""
     ],
     [
-     "Freigabe Einbau 0.462 (Metro 0511 + Nachtschleife)",
-     "nutzer",
-     ""
-    ],
-    [
-     "Fehler: neue Stationen laden in der Tester-App nicht",
+     "Metro 0511 auf der Brille testen",
      "wartet",
      ""
     ]
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "",
+   "bis": "2026-12-19T22:13+01:00",
    "datei": "spraykern.json"
   },
   {
