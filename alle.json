@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-18T23:54:29+00:00",
+ "gebaut": "2026-12-19T00:12:54+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,18 +291,18 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T00:56:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-19T01:14:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
-    "0.443 Alpha"
+    "0.443 Alpha · 16 Züge"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Baut das Tester-Paket „allcity“ (U1 + 16 Züge)",
+   "jetzt": "Tester-App „allcity“ fertig und getestet – wartet auf Martins OK fürs Hochladen",
    "schritte": [
     [
-     "0.443 getestet: Schild klar, Zug steht, Backjump ok, 72 Bilder/s",
+     "0.443 getestet: Schild klar, Zug steht, Backjump ok",
      "fertig",
      "00:25"
     ],
@@ -312,9 +312,9 @@
      "00:49"
     ],
     [
-     "Tester-Paket bauen",
-     "laeuft",
-     "00:55"
+     "Tester-App gebaut, installiert, mit 20 Store-Dateien getestet: 72 Bilder/s",
+     "fertig",
+     "01:09"
     ],
     [
      "Martins zweites OK fürs Hochladen",
@@ -324,7 +324,7 @@
    ],
    "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T01:20:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
