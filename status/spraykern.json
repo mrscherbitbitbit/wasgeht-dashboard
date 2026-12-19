@@ -1,39 +1,49 @@
 {
-  "chat": "SprayKern – Regie",
-  "projekt": "SprayKern",
-  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-  "aktualisiert": "2026-12-19T01:17:00+01:00",
-  "zustand": "wartet_auf_dich",
-  "kennzahl": [
-    "Version",
-    "0.443 Alpha · 16 Züge"
+ "chat": "SprayKern – Regie",
+ "projekt": "SprayKern",
+ "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
+ "aktualisiert": "2026-12-19T03:57:00+01:00",
+ "zustand": "laeuft",
+ "kennzahl": [
+  "Version",
+  "0.444 (Nachtstadt)"
+ ],
+ "wecker": "",
+ "wecker_zeit": "",
+ "jetzt": "Nachtstadt AD-028 als eigenes Level gebaut, Pakete und APK laufen, danach langer Brillentest.",
+ "schritte": [
+  [
+   "Tester-Build: Eye-Tracking raus, Querformat drin",
+   "fertig",
+   "03:30"
   ],
-  "wecker": "",
-  "wecker_zeit": "",
-  "jetzt": "Hochlade-Datei für 0.443 liegt bereit – Martin startet sie (App-ID + Token selbst eintippen)",
-  "schritte": [
-    [
-      "0.443 getestet: Schild klar, Zug steht, Backjump ok",
-      "fertig",
-      "00:25"
-    ],
-    [
-      "Paris MF01 und Milano M2 Leonardo geholt – 16 Züge",
-      "fertig",
-      "00:49"
-    ],
-    [
-      "Tester-App gebaut, installiert, mit 20 Store-Dateien getestet: 72 Bilder/s",
-      "fertig",
-      "01:09"
-    ],
-    [
-      "Martin: VMN_0443_ALPHA_hochladen.cmd starten",
-      "nutzer",
-      ""
-    ]
+  [
+   "Upload 0.443: Martin unterschreibt Vertriebsvereinbarung, dann .cmd neu",
+   "nutzer",
+   "03:30"
   ],
-  "ziel": "VRiting My Name: stressgetestet + Online-Koop, dann Tester-Version (ALPHA)",
-  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-  "bis": ""
+  [
+   "Nachtstadt AD-028: Lightmaps gebacken, Lieferung EW40 auf dem PC",
+   "fertig",
+   "03:55"
+  ],
+  [
+   "Pakete + APK 0.444 bauen und aufspielen",
+   "laeuft",
+   "03:57"
+  ],
+  [
+   "Dauertest Nachtstadt (Laufen, Sprühen, Speichern, Leistung)",
+   "wartet",
+   ""
+  ],
+  [
+   "Stationen nach oben öffnen (U1 an die Stadt)",
+   "wartet",
+   ""
+  ]
+ ],
+ "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+ "bis": "2026-12-19T06:30:00+01:00"
 }
