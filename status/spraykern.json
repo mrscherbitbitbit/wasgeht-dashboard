@@ -2,7 +2,7 @@
   "chat": "SprayKern – Regie",
   "projekt": "SprayKern",
   "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-  "aktualisiert": "2026-12-19T01:14:00+01:00",
+  "aktualisiert": "2026-12-19T01:17:00+01:00",
   "zustand": "wartet_auf_dich",
   "kennzahl": [
     "Version",
@@ -10,7 +10,7 @@
   ],
   "wecker": "",
   "wecker_zeit": "",
-  "jetzt": "Tester-App „allcity“ fertig und getestet – wartet auf Martins OK fürs Hochladen",
+  "jetzt": "Hochlade-Datei für 0.443 liegt bereit – Martin startet sie (App-ID + Token selbst eintippen)",
   "schritte": [
     [
       "0.443 getestet: Schild klar, Zug steht, Backjump ok",
@@ -28,7 +28,7 @@
       "01:09"
     ],
     [
-      "Martins zweites OK fürs Hochladen",
+      "Martin: VMN_0443_ALPHA_hochladen.cmd starten",
       "nutzer",
       ""
     ]
