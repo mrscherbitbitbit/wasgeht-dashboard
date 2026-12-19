@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T11:25:56+00:00",
+ "gebaut": "2026-12-19T12:30:06+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,45 +291,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T12:26:00+01:00",
+   "aktualisiert": "2026-12-19T13:32:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.457 baut"
+    "0.459 baut"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nachtstadt: Fotorunde (58 Orte) fertig und abgelegt, 0.457 (Tunnelenden zu) baut, danach Nachfoto und Bericht",
+   "jetzt": "Nachtstadt hat wieder Licht (0.458). Fotorunde mit Licht und Bericht liegen im Level-Chat-Ordner. 0.459 (Tunnelhallen flüssig) baut.",
    "schritte": [
     [
-     "0.455 EW2 Bilder/Licht",
+     "0.458 Licht + EW2 + Tunnelenden (über Lieferung)",
      "fertig",
-     "11:32"
+     "13:10"
     ],
     [
-     "Fotorunde 58 Orte + Leistung",
+     "Fotorunde mit Licht, 58 Orte",
      "fertig",
-     "12:17"
+     "13:24"
     ],
     [
-     "0.457 Tunnelenden geschlossen",
+     "Bericht Art Direction abgelegt",
+     "fertig",
+     "13:31"
+    ],
+    [
+     "0.459 Tunnelhallen flüssig",
      "laeuft",
-     "12:22"
+     "13:26"
     ],
     [
-     "Nachfoto Übergänge",
+     "Prüfung 0.459",
      "wartet",
-     ""
-    ],
-    [
-     "Bericht an Level-Chat",
-     "laeuft",
      ""
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T13:10:00+01:00",
+   "bis": "2026-12-19T14:00:00+01:00",
    "datei": "spraykern.json"
   },
   {
