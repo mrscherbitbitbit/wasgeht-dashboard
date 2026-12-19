@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T05:35:05+00:00",
+ "gebaut": "2026-12-19T06:03:27+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,40 +291,35 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T06:33:00+01:00",
+   "aktualisiert": "2026-12-19T07:03:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.447"
+    "0.448"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.447: Nachtstadt in 2829 Kacheln geteilt (vorher stadtweite Teile, Laden der Farbe dauerte 14 min). Langtest t_n6 läuft.",
+   "jetzt": "0.448: Nachtstadt in 200-m-Kacheln (weniger Zeichenaufrufe). Langtest t_n8 läuft: Leistung an 8 Orten, 12 Sprühorte, Speicherplatz 40.",
    "schritte": [
     [
-     "0.446: Nachtstadt-Wände bemalbar",
+     "0.447: Vollmalen jetzt 72 Bilder/s, 12 Sprühorte gehen",
      "fertig",
-     "05:31"
+     "06:37"
     ],
     [
-     "Test: Vollmalen 35–46 Bilder/s, Farbe zurück erst nach 14 min",
+     "0.448: 1630 statt 2829 Netze",
      "fertig",
-     "06:03"
+     "07:02"
     ],
     [
-     "0.447: Stadt in Kacheln bis 115 m",
-     "fertig",
-     "06:28"
-    ],
-    [
-     "Langtest t_n6: 12 Sprühorte, Speichern/Laden, Vollmalen",
+     "Langtest t_n8",
      "laeuft",
-     "06:28"
+     "07:03"
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T08:00:00+01:00",
+   "bis": "2026-12-19T08:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
