@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T08:00:00+00:00",
+ "gebaut": "2026-12-19T08:39:40+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,35 +291,30 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T09:01:00+01:00",
+   "aktualisiert": "2026-12-19T09:40:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.451"
+    "0.453"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.451: Station EW7 Güter unter der Nachtstadt, Test läuft. Danach 0.452: die übrigen fünf Stationen.",
+   "jetzt": "Alle 7 Stationen + 6 Tunnel unter der Nachtstadt (0.452). 0.453: unten nur 130 m zeigen – wird gebaut.",
    "schritte": [
     [
-     "0.449: Tunnel T1–T6",
-     "fertig",
-     "07:58"
-    ],
-    [
-     "0.450: unten/oben ausblenden – überall ~72 Bilder/s",
-     "fertig",
-     "08:34"
-    ],
-    [
      "0.451: EW7 Güter",
-     "laeuft",
-     "09:00"
+     "fertig",
+     "09:01"
     ],
     [
-     "0.452: EW1, 2, 3, 4, 6",
-     "wartet",
-     ""
+     "0.452: EW1, 2, 3, 4, 6 – alle bemalbar",
+     "fertig",
+     "09:32"
+    ],
+    [
+     "0.453: unten nur Nähe zeigen",
+     "laeuft",
+     "09:40"
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
