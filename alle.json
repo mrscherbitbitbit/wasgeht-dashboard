@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T03:40:30+00:00",
+ "gebaut": "2026-12-19T04:48:27+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,45 +291,35 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T04:45:00+01:00",
+   "aktualisiert": "2026-12-19T05:48:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.445 (Nachtstadt + U1)"
+    "0.446"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.444 Nachtstadt läuft (72 Bilder/s). 0.445 mit U1 unter der Stadt und Aufgang baut, danach Dauertest.",
+   "jetzt": "Nachtstadt (AD-028) läuft auf der Quest: 72 Bilder/s, Sprühen klappt. Jetzt Langtest Speichern/Laden und Vollmalen.",
    "schritte": [
     [
-     "Upload 0.443: Martin unterschreibt Vertriebsvereinbarung, dann .cmd neu",
-     "nutzer",
-     "03:30"
-    ],
-    [
-     "0.444 Nachtstadt auf der Brille: 1,9 s Laden, 71–72 Bilder/s",
+     "Nachtstadt gebaut, U1-Aufgang zur Straße offen",
      "fertig",
-     "04:28"
-    ],
-    [
-     "0.445: U1 unter der Stadt, Treppe zur Straße, Menüknopf",
-     "laeuft",
      "04:45"
     ],
     [
-     "Dauertest: Rundgang, Treppe, Sprühen, Speichern/Laden, Leistung",
-     "wartet",
-     ""
+     "0.446: Nachtstadt-Wände bemalbar",
+     "fertig",
+     "05:31"
     ],
     [
-     "Weitere Stationen (nur EW5 hat ein echtes Level)",
-     "wartet",
-     ""
+     "Langtest: Speichern/Laden, Vollmalen, Leistung",
+     "laeuft",
+     "05:48"
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T07:00:00+01:00",
+   "bis": "2026-12-19T08:00:00+01:00",
    "datei": "spraykern.json"
   },
   {
