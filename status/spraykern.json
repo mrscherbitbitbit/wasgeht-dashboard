@@ -2,53 +2,37 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T14:50:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-19T16:12:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.460 (Bau läuft)"
+  "0.460 (Entwickler = Tester)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Gemeinsamer Stand Entwickler-/Tester-App: 25 neue Züge werden eingebaut, Nachtstadt aus dem Menü",
+ "jetzt": "Beide Apps auf 0.460: 41 Züge wählbar, Nachtstadt aus dem Menü. Hochladen wartet auf Martins OK.",
  "schritte": [
   [
-   "0.459 Nachtstadt-Tunnel flüssig",
+   "25 neue Züge eingebaut (41 gesamt)",
    "fertig",
-   "13:46"
+   "15:23"
   ],
   [
-   "Nachtstadt-Knopf raus, Version 0.460",
+   "Entwickler-App 0.460 gebaut + getestet",
    "fertig",
-   "14:33"
+   "15:57"
   ],
   [
-   "25 neue Züge einbauen (zuege_neu)",
-   "laeuft",
-   "14:35"
+   "Tester-App 0.460 gebaut, installiert, 45 Zusatzdateien (5,4 GB)",
+   "fertig",
+   "16:07"
   ],
   [
-   "Entwickler-App bauen",
-   "wartet",
-   ""
-  ],
-  [
-   "Tester-App + Paketliste (41 Züge)",
-   "wartet",
-   ""
-  ],
-  [
-   "Test auf der Quest",
-   "wartet",
-   ""
-  ],
-  [
-   "Hochladen nur nach Martins OK",
+   "Hochladen in ALPHA – nur mit Martins OK",
    "nutzer",
    ""
   ]
  ],
  "ziel": "Entwickler- und Tester-App gleich (19.12. ca. 15 Uhr)",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-19T16:30:00+01:00"
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
