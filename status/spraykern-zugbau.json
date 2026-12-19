@@ -2,7 +2,7 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-19T14:30:00+01:00",
+ "aktualisiert": "2026-12-19T14:11:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Sichtfreigabe",
@@ -20,12 +20,12 @@
   [
    "5 neue Befunde im Plan korrigiert und in der Cloud geprüft",
    "fertig",
-   "14:28"
+   "14:10"
   ],
   [
    "PC baut die 5 neu, danach Codex-Urteil",
    "laeuft",
-   "14:28"
+   "14:10"
   ],
   [
    "Alle Züge in der 3D-Vorschau ansehen (3D_Vorschau_Zuege_v21.bat)",
@@ -40,5 +40,5 @@
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-19T16:20:00+01:00"
+ "bis": "2026-12-19T16:05:00+01:00"
 }
