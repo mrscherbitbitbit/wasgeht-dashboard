@@ -2,15 +2,15 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T21:23+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-19T21:58+01:00",
+ "zustand": "pause",
  "kennzahl": [
   "Version",
-  "0.463 baut"
+  "0.463 (Entwickler + Tester)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.463: Grundeinstellungen für neue Spieler (Figur aus, Martins Dosenwinkel). Danach Tester-App neu und Test Metro 0511.",
+ "jetzt": "Pause: Martin spielt online mit Leo. 0.463-Hochladen (VMN_0463_ALPHA_hochladen.cmd) macht Martin selbst. Danach Test Metro 0511.",
  "schritte": [
   [
    "0.462 gebaut (Metro 0511, Nachtschleife)",
@@ -18,13 +18,18 @@
    "21:20"
   ],
   [
-   "0.463 Entwickler-App bauen",
-   "laeuft",
-   "21:23"
+   "0.463 Entwickler-App: Grundwerte, Fernbefehl einst",
+   "fertig",
+   "21:46"
   ],
   [
-   "Werte auslesen, Tester-App 0.463 bauen",
-   "wartet",
+   "Tester-App 0.463 gebaut und auf Martins Brille",
+   "fertig",
+   "21:57"
+  ],
+  [
+   "0.463 zu Meta hochladen",
+   "nutzer",
    ""
   ],
   [
@@ -35,5 +40,5 @@
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-19T22:13+01:00"
+ "bis": ""
 }
