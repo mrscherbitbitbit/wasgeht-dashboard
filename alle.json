@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T06:30:07+00:00",
+ "gebaut": "2026-12-19T08:00:00+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,40 +291,40 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T07:30:00+01:00",
+   "aktualisiert": "2026-12-19T09:01:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.448"
+    "0.451"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Tunnel T1–T6 werden in die Nachtstadt eingebaut (0.449): Licht wird gerade gebacken. Danach bauen und Langtest.",
+   "jetzt": "0.451: Station EW7 Güter unter der Nachtstadt, Test läuft. Danach 0.452: die übrigen fünf Stationen.",
    "schritte": [
     [
-     "0.448: Stadt in 200-m-Stücken, fast überall 72 Bilder/s",
+     "0.449: Tunnel T1–T6",
      "fertig",
-     "07:02"
+     "07:58"
     ],
     [
-     "Test t_n8: 12 Sprühorte, Speicherplatz 40 lädt 12.502 Flächen",
+     "0.450: unten/oben ausblenden – überall ~72 Bilder/s",
      "fertig",
-     "07:13"
+     "08:34"
     ],
     [
-     "0.449: Tunnel T1–T6 einbauen",
+     "0.451: EW7 Güter",
      "laeuft",
-     "07:20"
+     "09:00"
     ],
     [
-     "Langtest Tunnel + Leistung",
+     "0.452: EW1, 2, 3, 4, 6",
      "wartet",
      ""
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T09:00:00+01:00",
+   "bis": "2026-12-19T10:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
