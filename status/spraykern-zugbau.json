@@ -2,48 +2,43 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-18T19:15:00+01:00",
+ "aktualisiert": "2026-12-19T13:50:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Serie v21",
-  "bereit: 14 nur Codex, 32 Neubau"
+  "Sichtfreigabe",
+  "41/46"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "v21 geprüft und auf dem PC. Wartet auf den Start durch Martin (Zugserie_v21_starten.cmd), danach ca. 12 h.",
+ "jetzt": "Serie v21 ist durch: 46 von 46 gebaut, 41 mit Sichtfreigabe. 5 Züge brauchen noch eine Korrektur.",
  "schritte": [
   [
-   "Sperren und Freigaben in Simulation geprüft (8 Fälle)",
+   "3 A-Fehler im Plan korrigiert (Bukarest, Meneghino M1, Mexiko)",
    "fertig",
-   "19:08"
+   "07:30"
   ],
   [
-   "Codex nur mit frischen Bildern (codex_mf01_v21)",
+   "7 weitere A-Fehler korrigiert und neu gebaut",
    "fertig",
-   "19:10"
+   "13:42"
   ],
   [
-   "Neubau-Bedarf geprüft: 14 ohne Neubau",
-   "fertig",
-   "19:10"
+   "Noch offen: Bukarest, Kopenhagen S-tog, Tokio, Prag, Stockholm",
+   "wartet",
+   "13:50"
   ],
   [
-   "Fehlerbuch auf dem PC",
-   "fertig",
-   "19:12"
-  ],
-  [
-   "Martin startet Zugserie_v21_starten.cmd",
+   "Alle Züge in der 3D-Vorschau ansehen (3D_Vorschau_Zuege_v21.bat)",
    "nutzer",
-   ""
+   "13:50"
   ],
   [
-   "3D-Vorschau v21, Quest-Abnahme gebündelt",
+   "Quest-Test gebündelt über die Technik-Regie",
    "wartet",
    ""
   ]
  ],
- "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
+ "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
  "bis": ""
 }
