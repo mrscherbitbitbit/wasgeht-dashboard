@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T08:39:40+00:00",
+ "gebaut": "2026-12-19T09:05:00+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,35 +291,34 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T09:40:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-19T10:07:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
     "0.453"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Alle 7 Stationen + 6 Tunnel unter der Nachtstadt (0.452). 0.453: unten nur 130 m zeigen – wird gebaut.",
+   "jetzt": "Nachtstadt komplett: Stadt, U1, 6 Tunnel, 6 weitere Stationen – fast überall 72 Bilder/s. Rückmeldung an die Level-Werkstatt liegt bereit.",
    "schritte": [
     [
-     "0.451: EW7 Güter",
-     "fertig",
-     "09:01"
-    ],
-    [
-     "0.452: EW1, 2, 3, 4, 6 – alle bemalbar",
+     "0.452: alle 7 Stationen",
      "fertig",
      "09:32"
     ],
     [
-     "0.453: unten nur Nähe zeigen",
-     "laeuft",
-     "09:40"
+     "0.453: unten nur Nähe – alle Stationen 71,7 Bilder/s",
+     "fertig",
+     "10:03"
+    ],
+    [
+     "Anspielen in der Brille (NACHTSTADT (TEST))",
+     "nutzer",
+     ""
     ]
    ],
    "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T10:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
