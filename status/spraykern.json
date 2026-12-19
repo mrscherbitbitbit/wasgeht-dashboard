@@ -2,18 +2,18 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T13:32:00+01:00",
+ "aktualisiert": "2026-12-19T13:51:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.459 baut"
+  "0.459 auf der Brille"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Nachtstadt hat wieder Licht (0.458). Fotorunde mit Licht und Bericht liegen im Level-Chat-Ordner. 0.459 (Tunnelhallen flüssig) baut.",
+ "jetzt": "Nachtstadt: Licht wieder da (0.458), Fotorunde mit Licht + Bericht im Level-Chat-Ordner. 0.459 (Tunnelhallen flüssig) wird gerade geprüft.",
  "schritte": [
   [
-   "0.458 Licht + EW2 + Tunnelenden (über Lieferung)",
+   "0.458 Licht + EW2 + Tunnelenden",
    "fertig",
    "13:10"
   ],
@@ -28,17 +28,17 @@
    "13:31"
   ],
   [
-   "0.459 Tunnelhallen flüssig",
-   "laeuft",
-   "13:26"
+   "0.459 gebaut",
+   "fertig",
+   "13:46"
   ],
   [
-   "Prüfung 0.459",
-   "wartet",
-   ""
+   "Prüfung 0.459 Tunnelhallen",
+   "laeuft",
+   "13:47"
   ]
  ],
  "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-19T14:00:00+01:00"
+ "bis": "2026-12-19T14:05:00+01:00"
 }
