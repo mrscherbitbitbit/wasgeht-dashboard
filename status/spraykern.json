@@ -2,32 +2,33 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T10:07:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-19T10:39:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.453"
+  "0.454"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Nachtstadt komplett: Stadt, U1, 6 Tunnel, 6 weitere Stationen – fast überall 72 Bilder/s. Rückmeldung an die Level-Werkstatt liegt bereit.",
+ "jetzt": "0.454: unten alles verbunden (Ring-Röhre, Rampen, offene Stationsenden) – wird gebaut, dann Laufprobe.",
  "schritte": [
   [
-   "0.452: alle 7 Stationen",
-   "fertig",
-   "09:32"
-  ],
-  [
-   "0.453: unten nur Nähe – alle Stationen 71,7 Bilder/s",
+   "0.453: alle Stationen 71,7 Bilder/s",
    "fertig",
    "10:03"
   ],
   [
-   "Anspielen in der Brille (NACHTSTADT (TEST))",
-   "nutzer",
-   ""
+   "Meta-Upload 0.443 (Martin)",
+   "fertig",
+   "07:29"
+  ],
+  [
+   "0.454: Stationen ↔ Tunnel verbunden",
+   "laeuft",
+   "10:39"
   ]
  ],
  "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+ "bis": "2026-12-19T11:20:00+01:00"
 }
