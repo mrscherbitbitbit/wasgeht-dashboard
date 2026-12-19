@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T15:12:15+00:00",
+ "gebaut": "2026-12-19T15:17:13+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,7 +286,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T16:12:00+01:00",
+   "aktualisiert": "2026-12-19T16:22:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
@@ -294,7 +294,7 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Beide Apps auf 0.460: 41 Züge wählbar, Nachtstadt aus dem Menü. Hochladen wartet auf Martins OK.",
+   "jetzt": "Hochlade-Datei VMN_0460_ALPHA_hochladen.cmd liegt bereit – Martin startet sie und gibt den Code selbst ein.",
    "schritte": [
     [
      "25 neue Züge eingebaut (41 gesamt)",
@@ -312,9 +312,9 @@
      "16:07"
     ],
     [
-     "Hochladen in ALPHA – nur mit Martins OK",
+     "Hochladen 0.460 in ALPHA: .cmd bereit, Martin startet",
      "nutzer",
-     ""
+     "16:22"
     ]
    ],
    "ziel": "Entwickler- und Tester-App gleich (19.12. ca. 15 Uhr)",
