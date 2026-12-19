@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T16:37:50+00:00",
+ "gebaut": "2026-12-19T17:41:13+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,50 +286,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T17:38:00+01:00",
+   "aktualisiert": "2026-12-19T18:43:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.461 (in Arbeit)"
+    "0.461 (Entwickler)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "EW3 und EW4 fertig gebacken und geliefert; EW2 M1 wird gerade neu gebacken, danach Bau und Test der Entwickler-App.",
+   "jetzt": "AD-041: Module backen auf Martins PC, Netz EW50 Metro 0511 wird zusammengesetzt",
    "schritte": [
     [
-     "Tester 0.460: Hochlade-Datei bereit",
+     "0.461 mit EW2/EW3/EW4 auf der Brille geprüft",
      "fertig",
-     "16:17"
+     "18:28"
     ],
     [
-     "EW3 Geisterbahnhof gebacken + geliefert",
+     "Netzplan + Konflikte AD-041",
      "fertig",
-     "17:15"
+     "18:40"
     ],
     [
-     "EW4 Nachtpassage gebacken + geliefert",
-     "fertig",
-     "17:35"
-    ],
-    [
-     "EW2 M1 neu backen (beidseitig)",
+     "EW1/EW7/EW6/T3/T6/Stadt backen (PC)",
      "laeuft",
-     "17:30"
+     "bis ~21:00"
     ],
     [
-     "Entwickler-App 0.461 bauen + testen",
+     "Netz EW50 + Stadt EW49 zusammensetzen",
      "wartet",
      ""
     ],
     [
-     "Tester 0.460 hochladen (Martin)",
-     "nutzer",
+     "Bericht + Freigabe-Anfrage an Martin",
+     "wartet",
      ""
     ]
    ],
-   "ziel": "Entwickler- und Tester-App gleich (19.12. ca. 15 Uhr)",
+   "ziel": "AD-041 Werkstattfassung, dann Einbau nach Freigabe",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-19T18:40:00+01:00",
+   "bis": "2026-12-19T21:15:00+01:00",
    "datei": "spraykern.json"
   },
   {
