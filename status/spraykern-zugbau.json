@@ -2,35 +2,35 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-19T13:50:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-19T14:30:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Sichtfreigabe",
   "41/46"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Serie v21 ist durch: 46 von 46 gebaut, 41 mit Sichtfreigabe. 5 Züge brauchen noch eine Korrektur.",
+ "jetzt": "Letzte 5 Korrekturen (Bukarest, Kopenhagen S-tog, Tokio, Prag, Stockholm) baut der PC gerade neu.",
  "schritte": [
   [
-   "3 A-Fehler im Plan korrigiert (Bukarest, Meneghino M1, Mexiko)",
-   "fertig",
-   "07:30"
-  ],
-  [
-   "7 weitere A-Fehler korrigiert und neu gebaut",
+   "7 A-Fehler korrigiert, 5 davon freigegeben",
    "fertig",
    "13:42"
   ],
   [
-   "Noch offen: Bukarest, Kopenhagen S-tog, Tokio, Prag, Stockholm",
-   "wartet",
-   "13:50"
+   "5 neue Befunde im Plan korrigiert und in der Cloud geprüft",
+   "fertig",
+   "14:28"
+  ],
+  [
+   "PC baut die 5 neu, danach Codex-Urteil",
+   "laeuft",
+   "14:28"
   ],
   [
    "Alle Züge in der 3D-Vorschau ansehen (3D_Vorschau_Zuege_v21.bat)",
    "nutzer",
-   "13:50"
+   ""
   ],
   [
    "Quest-Test gebündelt über die Technik-Regie",
@@ -40,5 +40,5 @@
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": ""
+ "bis": "2026-12-19T16:20:00+01:00"
 }
