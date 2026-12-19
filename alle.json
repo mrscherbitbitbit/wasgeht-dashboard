@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T12:50:27+00:00",
+ "gebaut": "2026-12-19T13:11:50+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,50 +241,45 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-18T19:15:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-19T14:30:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
-    "Serie v21",
-    "bereit: 14 nur Codex, 32 Neubau"
+    "Sichtfreigabe",
+    "41/46"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "v21 geprüft und auf dem PC. Wartet auf den Start durch Martin (Zugserie_v21_starten.cmd), danach ca. 12 h.",
+   "jetzt": "Letzte 5 Korrekturen (Bukarest, Kopenhagen S-tog, Tokio, Prag, Stockholm) baut der PC gerade neu.",
    "schritte": [
     [
-     "Sperren und Freigaben in Simulation geprüft (8 Fälle)",
+     "7 A-Fehler korrigiert, 5 davon freigegeben",
      "fertig",
-     "19:08"
+     "13:42"
     ],
     [
-     "Codex nur mit frischen Bildern (codex_mf01_v21)",
+     "5 neue Befunde im Plan korrigiert und in der Cloud geprüft",
      "fertig",
-     "19:10"
+     "14:28"
     ],
     [
-     "Neubau-Bedarf geprüft: 14 ohne Neubau",
-     "fertig",
-     "19:10"
+     "PC baut die 5 neu, danach Codex-Urteil",
+     "laeuft",
+     "14:28"
     ],
     [
-     "Fehlerbuch auf dem PC",
-     "fertig",
-     "19:12"
-    ],
-    [
-     "Martin startet Zugserie_v21_starten.cmd",
+     "Alle Züge in der 3D-Vorschau ansehen (3D_Vorschau_Zuege_v21.bat)",
      "nutzer",
      ""
     ],
     [
-     "3D-Vorschau v21, Quest-Abnahme gebündelt",
+     "Quest-Test gebündelt über die Technik-Regie",
      "wartet",
      ""
     ]
    ],
-   "ziel": "116 Züge auf MF01-Stand, Welle 1: 6 Pilotzüge",
+   "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "",
+   "bis": "2026-12-19T16:20:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
