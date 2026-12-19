@@ -2,43 +2,53 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-19T13:53:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-19T14:36:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.459 auf der Brille"
+  "0.460 (Bau läuft)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Nachtstadt mit Licht, unten verbunden, Bericht + Fotos im Level-Chat-Ordner. Tunnelhallen 69–72, T3 66 Bilder/s. Wartet auf Martin.",
+ "jetzt": "Gemeinsamer Stand Entwickler-/Tester-App: 25 neue Züge werden eingebaut, Nachtstadt aus dem Menü",
  "schritte": [
   [
-   "0.458 Licht + EW2 + Tunnelenden",
+   "0.459 Nachtstadt-Tunnel flüssig",
    "fertig",
-   "13:10"
+   "13:46"
   ],
   [
-   "Fotorunde mit Licht, 58 Orte",
+   "Nachtstadt-Knopf raus, Version 0.460",
    "fertig",
-   "13:24"
+   "14:33"
   ],
   [
-   "Bericht Art Direction abgelegt",
-   "fertig",
-   "13:52"
+   "25 neue Züge einbauen (zuege_neu)",
+   "laeuft",
+   "14:35"
   ],
   [
-   "0.459 Tunnelhallen geprüft",
-   "fertig",
-   "13:49"
+   "Entwickler-App bauen",
+   "wartet",
+   ""
   ],
   [
-   "Anspielen durch Martin",
+   "Tester-App + Paketliste (41 Züge)",
+   "wartet",
+   ""
+  ],
+  [
+   "Test auf der Quest",
+   "wartet",
+   ""
+  ],
+  [
+   "Hochladen nur nach Martins OK",
    "nutzer",
    ""
   ]
  ],
- "ziel": "Nachtstadt spielbar, 72 Bilder/s, danach Stationen anbinden",
+ "ziel": "Entwickler- und Tester-App gleich (19.12. ca. 15 Uhr)",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": ""
+ "bis": "2026-12-19T15:45:00+01:00"
 }
