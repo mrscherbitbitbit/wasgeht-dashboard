@@ -2,7 +2,7 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-20T13:06:00+01:00",
+ "aktualisiert": "2026-12-20T12:26:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Züge",
@@ -20,20 +20,20 @@
   [
    "Generator: erhöhte Kanzel (Koploper) eingebaut, alte Züge unverändert",
    "fertig",
-   "13:05"
+   "12:25"
   ],
   [
    "Koploper gebaut, geprüft, geliefert",
    "fertig",
-   "13:05"
+   "12:25"
   ],
   [
    "PC: Bau und Codex der offenen Züge",
    "laeuft",
-   "16:30"
+   "15:45"
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-20T16:30:00+01:00"
+ "bis": "2026-12-20T15:45:00+01:00"
 }
