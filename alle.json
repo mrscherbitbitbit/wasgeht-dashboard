@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T14:55:07+00:00",
+ "gebaut": "2026-12-20T15:09:20+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,40 +291,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T14:12:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-20T16:15:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.470 fertig"
+    "0.471 im Bau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.470 fertig in beiden Apps. Upload VMN_0470_ALPHA_hochladen.cmd wartet auf Martin.",
+   "jetzt": "AD-049: Licht der drei neuen Zughallen wird gebacken (Blender, PC). Code für die Hallenwahl ist drin und kompiliert.",
    "schritte": [
     [
-     "AD-045 Übergabe für ChatGPT",
-     "fertig",
-     "12:38"
-    ],
-    [
-     "0.470 beide Apps getestet (22 Züge, 71–72 Bilder/s)",
-     "fertig",
-     "13:47"
-    ],
-    [
-     "Entwickler-App neu gebaut + geprüft",
+     "0.470 fertig, beide Apps getestet",
      "fertig",
      "14:12"
     ],
     [
-     "Upload 0.470 (Martin)",
-     "nutzer",
+     "AD-049 gelesen, Hallenwahl-Code (0.471)",
+     "fertig",
+     "16:12"
+    ],
+    [
+     "Licht backen EW51–53",
+     "laeuft",
+     "15:57"
+    ],
+    [
+     "Hallen einbauen, bauen, Brille testen",
+     "wartet",
+     ""
+    ],
+    [
+     "Rückmeldung AD049 an Codex",
+     "wartet",
      ""
     ]
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "",
+   "bis": "2026-12-20T17:45:00+01:00",
    "datei": "spraykern.json"
   },
   {
