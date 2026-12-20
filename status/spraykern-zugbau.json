@@ -2,43 +2,43 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-20T07:53:00+01:00",
+ "aktualisiert": "2026-12-20T10:51:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
-  "Neue Züge",
-  "3 frei · 9 im Neubau"
+  "Züge",
+  "53 frei · 9 im Bau"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "9 korrigierte Züge auf dem PC, Neubau mit Codex läuft (Start Sofia 07:51). In der Cloud alle 9 ohne Mess-, Naht- und Durchblickfehler.",
+ "jetzt": "PC baut Jakarta, Wien, 3 Nachbesserungen und 4 neue niederländische Züge",
  "schritte": [
   [
-   "Codex: 3 frei (PATH, Washington, Seoul)",
+   "Taipei freigegeben",
    "fertig",
-   "06:40"
+   "10:28"
   ],
   [
-   "Korrektur: Stirn oben (6), R33-Naht, Sofia- und BART-Stirn, BART-Kopffenster",
+   "Toronto, R33, BART nachgebessert und geliefert",
    "fertig",
-   "07:50"
+   "10:50"
   ],
   [
-   "Cloud-Prüfung aller 9: Maße wie im Plan, 0 Fehler",
+   "4 NL-Züge (RSG3, Urbos, SLT, Hondekop) gebaut, geprüft, geliefert",
    "fertig",
-   "07:50"
+   "10:50"
   ],
   [
-   "Neubau und Codex der 9 auf dem PC",
+   "PC: Bau und Codex der 9 Züge",
    "laeuft",
-   "07:51"
+   "14:45"
   ],
   [
-   "Martin sieht die neuen Züge an",
+   "Koploper: Frage an Martin",
    "nutzer",
    ""
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-20T11:45:00+01:00"
+ "bis": "2026-12-20T14:45:00+01:00"
 }
