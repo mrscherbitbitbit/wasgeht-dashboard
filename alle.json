@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T03:45:10+00:00",
+ "gebaut": "2026-12-20T04:15:10+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,15 +286,15 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T04:47:00+01:00",
+   "aktualisiert": "2026-12-20T05:16:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
     "0.468"
    ],
-   "wecker": "",
-   "wecker_zeit": "",
-   "jetzt": "Stresstest Stufe 1 läuft (3 Runden alle Orte, Tore, Menü). Tester-App 0.468 gebaut und installiert.",
+   "wecker": "Stresstest Stufe 2 auswerten",
+   "wecker_zeit": "2026-12-20T07:50:00+01:00",
+   "jetzt": "Stresstest Stufe 1 bestanden: 3 Runden, 0 Ruckler, 71,5 B/s, Speicher stabil. Stufe 2 (12 Runden) läuft.",
    "schritte": [
     [
      "0.468: Metro 0511 überall 72 B/s, alle Bilder da",
@@ -307,12 +307,17 @@
      "04:30"
     ],
     [
-     "Stresstest Stufe 1",
-     "laeuft",
-     "04:47"
+     "Stresstest Stufe 1: 0 Ruckler, Speicher stabil",
+     "fertig",
+     "05:14"
     ],
     [
-     "Upload-Datei 0.468 vorbereitet (Martin lädt selbst hoch)",
+     "Stresstest Stufe 2 (12 Runden)",
+     "laeuft",
+     "05:15"
+    ],
+    [
+     "Upload-Datei 0.468 (Martin lädt selbst hoch)",
      "wartet",
      ""
     ],
@@ -324,7 +329,7 @@
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-20T05:30:00+01:00",
+   "bis": "2026-12-20T07:50:00+01:00",
    "datei": "spraykern.json"
   },
   {
