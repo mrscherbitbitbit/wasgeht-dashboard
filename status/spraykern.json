@@ -2,38 +2,33 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T05:16:00+01:00",
+ "aktualisiert": "2026-12-20T07:43:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.468"
+  "0.469 (baut)"
  ],
- "wecker": "Stresstest Stufe 2 auswerten",
- "wecker_zeit": "2026-12-20T07:50:00+01:00",
- "jetzt": "Stresstest Stufe 1 bestanden: 3 Runden, 0 Ruckler, 71,5 B/s, Speicher stabil. Stufe 2 (12 Runden) läuft.",
+ "wecker": "",
+ "wecker_zeit": "",
+ "jetzt": "Stresstest Stufe 2 bestanden (12 Runden, 0 Ruckler). 0.469: neues Menü für alle an – Entwickler- und Tester-App bauen.",
  "schritte": [
   [
-   "0.468: Metro 0511 überall 72 B/s, alle Bilder da",
+   "Stresstest Stufe 1+2: 15 Runden, 0 Ruckler, Speicher stabil",
    "fertig",
-   "04:22"
+   "07:08"
   ],
   [
-   "Tester-App 0.468 gebaut + installiert",
+   "Martin: neues Menü für Tester an, Renderskala 0,8 ok",
    "fertig",
-   "04:30"
+   "07:36"
   ],
   [
-   "Stresstest Stufe 1: 0 Ruckler, Speicher stabil",
-   "fertig",
-   "05:14"
-  ],
-  [
-   "Stresstest Stufe 2 (12 Runden)",
+   "0.469 bauen (Entwickler + Tester)",
    "laeuft",
-   "05:15"
+   "07:42"
   ],
   [
-   "Upload-Datei 0.468 (Martin lädt selbst hoch)",
+   "Upload-Datei 0.469 auf den PC (Martin lädt selbst hoch)",
    "wartet",
    ""
   ],
@@ -45,5 +40,5 @@
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T07:50:00+01:00"
+ "bis": "2026-12-20T08:45:00+01:00"
 }
