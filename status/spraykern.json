@@ -2,15 +2,15 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T07:43:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-20T08:18:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.469 (baut)"
+  "0.469"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Stresstest Stufe 2 bestanden (12 Runden, 0 Ruckler). 0.469: neues Menü für alle an – Entwickler- und Tester-App bauen.",
+ "jetzt": "0.469 fertig (Entwickler + Tester). Upload-Datei liegt bereit – Martin entscheidet, ob er hochlädt.",
  "schritte": [
   [
    "Stresstest Stufe 1+2: 15 Runden, 0 Ruckler, Speicher stabil",
@@ -18,27 +18,32 @@
    "07:08"
   ],
   [
-   "Martin: neues Menü für Tester an, Renderskala 0,8 ok",
+   "0.469: neues Menü für alle an – gebaut und geprüft",
    "fertig",
-   "07:36"
+   "08:15"
   ],
   [
-   "0.469 bauen (Entwickler + Tester)",
-   "laeuft",
-   "07:42"
+   "Upload-Datei VMN_0469_ALPHA_hochladen.cmd bereit",
+   "fertig",
+   "08:17"
   ],
   [
-   "Upload-Datei 0.469 auf den PC (Martin lädt selbst hoch)",
+   "Martin: hochladen (eigenes OK)",
+   "nutzer",
+   ""
+  ],
+  [
+   "Nach Upload: neue Stationen in der Tester-App prüfen",
    "wartet",
    ""
   ],
   [
-   "Tester-Fassung fertig",
+   "Tester-Update",
    "wartet",
-   "So 19:00"
+   "So 21:00"
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T08:45:00+01:00"
+ "bis": ""
 }
