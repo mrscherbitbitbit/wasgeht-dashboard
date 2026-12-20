@@ -2,53 +2,48 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T02:06+01:00",
+ "aktualisiert": "2026-12-20T02:42:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.466 baut"
+  "0.466"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.466: Tor-Ankunft repariert, Menü-Feinschliff, neue Stationen auch für Tester. Danach Test aller 7 Tore hin und zurück.",
+ "jetzt": "0.466 ist gebaut. Test läuft: alle 7 Tore hin und zurück, jede Station fotografieren.",
  "schritte": [
   [
-   "Metro 0511 auf der Brille: 71,7 B/s, 668 MB",
+   "0.465 neues Menü (4 Stile) gebaut und geprüft",
    "fertig",
-   "01:40"
+   "01:31"
   ],
   [
-   "Menü: 4 Stile × 10 Seiten fotografiert",
+   "0.466: Tor 6, Menü-Doppel, Stationen für Tester",
    "fertig",
-   "01:45"
+   "02:31"
   ],
   [
-   "Tester-App lädt EW41 jetzt (Fehler war unfertige OBB-Kopie)",
-   "fertig",
-   "02:03"
-  ],
-  [
-   "0.466 bauen",
+   "Test aller 7 Tore + Fotos",
    "laeuft",
-   "02:10"
+   "02:42"
   ],
   [
-   "7 Tore hin und zurück testen",
+   "Tester-App mit allen Stationen bauen",
    "wartet",
    ""
   ],
   [
-   "Tester 0.466 mit allen Stationen",
+   "Stresstests alle Stufen",
    "wartet",
    ""
   ],
   [
-   "Stresstests",
+   "Tester-Fassung fertig",
    "wartet",
-   "So"
+   "So 19:00"
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T03:21+01:00"
+ "bis": "2026-12-20T03:25:00+01:00"
 }
