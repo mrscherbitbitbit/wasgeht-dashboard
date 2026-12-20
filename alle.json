@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T11:40:50+00:00",
+ "gebaut": "2026-12-20T11:51:18+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -276,40 +276,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T12:00:00+01:00",
-   "zustand": "fertig",
+   "aktualisiert": "2026-12-20T12:58:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.469 im ALPHA"
+    "0.470 im Bau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.469 bei Meta hochgeladen und in der Tester-App geprüft: alle neuen Stationen laden, 71,5 B/s. Bereit fürs Tester-Update 21:00.",
+   "jetzt": "0.470 wird gebaut: ein Stand für beide Apps, 22 Züge, Züge in Metro 0511. Übergabe AD-045 an ChatGPT ist fertig.",
    "schritte": [
     [
-     "Stresstests 1–4 bestanden",
+     "0.469 bei Meta hochgeladen",
      "fertig",
-     "11:15"
+     "11:49"
     ],
     [
-     "Martin: 0.469 in ALPHA hochgeladen",
+     "AD-045 Übergabe für ChatGPT (alle Stationen schöner)",
      "fertig",
-     "11:47"
+     "12:38"
     ],
     [
-     "Tester-App: EW1–EW7, T3, T6, Nachtschleife, Metro 0511, Tor 4 geprüft",
-     "fertig",
-     "11:59"
+     "0.470 Entwickler-App bauen",
+     "laeuft",
+     "12:56"
     ],
     [
-     "Tester-Update",
+     "0.470 auf der Brille testen",
      "wartet",
-     "So 21:00"
+     ""
+    ],
+    [
+     "0.470 Tester-App bauen + Upload-Datei",
+     "wartet",
+     ""
     ]
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "",
+   "bis": "2026-12-20T13:25:00+01:00",
    "datei": "spraykern.json"
   },
   {
