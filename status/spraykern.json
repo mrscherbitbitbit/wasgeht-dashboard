@@ -2,53 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T20:50:00+01:00",
+ "aktualisiert": "2026-12-20T23:03:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
-  "Großauftrag",
-  "Metro 0511 AD050–AD059: Phase 2/12"
+  "Version",
+  "0.472 (Menü-Fix) wird gebaut"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Großauftrag Metro 0511: Licht wird für alle 10 Bereiche aus den Codex-Blends gebacken (Blender, volle Kraft). 0.471 bleibt die Spielfassung für 22 Uhr.",
+ "jetzt": "Entwickler-App 0.472 wird gebaut (Menü-Fix, Version sichtbar); Blender backt nebenbei die Metro-Teile.",
  "schritte": [
   [
-   "Phase 1: Sichtung + Sicherung (1 GB)",
+   "Menü-Fix 0.472 geschrieben",
    "fertig",
-   "20:37"
+   "23:20"
   ],
   [
-   "Exportkette w58 gebaut",
-   "fertig",
-   "20:45"
-  ],
-  [
-   "Backen: 9 Stationen, 2 Ringteile, Stadt (13 Aufträge)",
+   "Entwickler-App bauen + auf Brille",
    "laeuft",
-   "20:50"
+   "23:01"
   ],
   [
-   "Gesamtwelt EW50 zusammensetzen",
+   "Tester-App 0.472 bauen",
    "wartet",
    ""
   ],
   [
-   "Einbau + Quest-Test (nach dem Spielabend)",
-   "wartet",
-   ""
-  ],
-  [
-   "Rückmeldung an Codex",
-   "wartet",
-   ""
-  ],
-  [
-   "Upload 0.471 – nur nach Martins OK",
+   "Hochladen 0.472 (Martins OK)",
    "nutzer",
+   ""
+  ],
+  [
+   "Metro 0511 als 0.473",
+   "wartet",
    ""
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T00:00:00+01:00"
+ "bis": "2026-12-20T23:30:00+01:00"
 }
