@@ -2,15 +2,15 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T00:33:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-21T00:59:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.473 Metro 0511 wird gebaut"
+  "0.473 gebaut, Brille nicht erreichbar"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Entwickler-App 0.473 mit der neuen Metro 0511 wird gebaut, danach Tests auf der Brille. 0.472 liegt fertig zum Hochladen bereit.",
+ "jetzt": "0.473 (Metro 0511) ist gebaut, konnte aber nicht auf die Brille: Brille nicht gefunden. Brille einschalten und per Kabel anstecken, dann teste ich. 0.472 liegt fertig zum Hochladen bereit.",
  "schritte": [
   [
    "Tester-App 0.472 fertig, Upload-Ordner fest bereit",
@@ -23,17 +23,17 @@
    ""
   ],
   [
-   "Metro 0511 in Unity eingelesen (13 Pakete)",
+   "Entwickler-App 0.473 gebaut (361 Pakete)",
    "fertig",
-   "00:32"
+   "00:55"
   ],
   [
-   "Entwickler-App 0.473 bauen",
-   "laeuft",
-   "00:33"
+   "Brille anstecken/einschalten",
+   "nutzer",
+   ""
   ],
   [
-   "Tests auf der Brille: Stationen, Tore, Fußring, Leistung",
+   "Tests: Stationen, Tore, Fußring, Leistung (55 Fotos)",
    "wartet",
    ""
   ],
@@ -44,6 +44,5 @@
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T01:10:00+01:00"
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
