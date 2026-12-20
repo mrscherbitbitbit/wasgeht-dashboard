@@ -2,7 +2,7 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-20T12:26:00+01:00",
+ "aktualisiert": "2026-12-20T12:40:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Züge",
@@ -10,30 +10,25 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "PC baut BART, Toronto und 5 niederländische Züge (mit Koploper)",
+ "jetzt": "PC baut 5 NL-Züge und 4 Nachbesserungen (R33, Jakarta, Toronto, BART)",
  "schritte": [
   [
-   "Wien freigegeben",
-   "fertig",
-   "11:06"
-  ],
-  [
-   "Generator: erhöhte Kanzel (Koploper) eingebaut, alte Züge unverändert",
+   "Koploper mit Kanzel geliefert",
    "fertig",
    "12:25"
   ],
   [
-   "Koploper gebaut, geprüft, geliefert",
+   "R33, Jakarta, Toronto, BART: Codex-A behoben und geliefert",
    "fertig",
-   "12:25"
+   "12:40"
   ],
   [
-   "PC: Bau und Codex der offenen Züge",
+   "PC: Bau und Codex der 9 Züge",
    "laeuft",
-   "15:45"
+   "16:15"
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-20T15:45:00+01:00"
+ "bis": "2026-12-20T16:15:00+01:00"
 }
