@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T10:19:56+00:00",
+ "gebaut": "2026-12-20T10:59:49+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,40 +286,30 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T11:20:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-20T12:00:00+01:00",
+   "zustand": "fertig",
    "kennzahl": [
     "Version",
-    "0.469 fertig"
+    "0.469 im ALPHA"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Alles getestet. Wartet auf Martins Upload (VMN_0469_ALPHA_hochladen.cmd), danach prüfe ich die neuen Stationen in der Tester-App.",
+   "jetzt": "0.469 bei Meta hochgeladen und in der Tester-App geprüft: alle neuen Stationen laden, 71,5 B/s. Bereit fürs Tester-Update 21:00.",
    "schritte": [
     [
-     "Stresstests 1–4: Orte, Tore, Menü, Farbe, Koop – 0 Ruckler im Spiel",
+     "Stresstests 1–4 bestanden",
      "fertig",
      "11:15"
     ],
     [
-     "0.469 Entwickler + Tester",
+     "Martin: 0.469 in ALPHA hochgeladen",
      "fertig",
-     "08:15"
+     "11:47"
     ],
     [
-     "Bekannt: viel Farbe → Ortswechsel dauert länger (300 Flächen 6 s)",
+     "Tester-App: EW1–EW7, T3, T6, Nachtschleife, Metro 0511, Tor 4 geprüft",
      "fertig",
-     "11:15"
-    ],
-    [
-     "Martin: VMN_0469_ALPHA_hochladen.cmd starten",
-     "nutzer",
-     ""
-    ],
-    [
-     "Nach Upload: Tester-App neue Stationen prüfen",
-     "wartet",
-     ""
+     "11:59"
     ],
     [
      "Tester-Update",
