@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T06:37:46+00:00",
+ "gebaut": "2026-12-20T06:38:59+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,26 +241,16 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-20T07:38:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-20T07:50:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Neue Züge",
-    "12 gebaut · 3 frei · 9 offen"
+    "3 frei · 9 in Korrektur"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Alle 12 neuen Züge gebaut. Frei: PATH, Washington, Seoul. Codex will 2 korrigiert (Sofia, BART). 7 vom Bauprüfer gestoppt (6× Stirn oben, R33 Naht). Wartet auf Freigabe für eine Korrekturrunde.",
+   "jetzt": "Korrekturrunde für 9 Züge: Stirn oben (6), R33-Naht, Sofia-Stirn, BART-Stirn und Kopffenster. Erst Cloud-Prüfung, dann Warteschlange.",
    "schritte": [
-    [
-     "46er-Serie: alle 46 sichtgeprüft frei",
-     "fertig",
-     "01:49"
-    ],
-    [
-     "12 neue Züge an den PC geliefert",
-     "fertig",
-     "02:00"
-    ],
     [
      "Vollbau aller 12 auf dem PC",
      "fertig",
@@ -272,19 +262,29 @@
      "06:40"
     ],
     [
-     "7 Züge vom Maß-/Nahtprüfer gestoppt",
-     "wartet",
-     "07:36"
+     "Korrekturrunde freigegeben",
+     "fertig",
+     "07:37"
     ],
     [
-     "Korrekturrunde freigeben",
-     "nutzer",
+     "6 Züge: Stirnprofil oben – Testbau",
+     "laeuft",
+     "07:50"
+    ],
+    [
+     "Sofia, BART, R33 korrigieren",
+     "wartet",
+     ""
+    ],
+    [
+     "Lieferung und Vollbau auf dem PC",
+     "wartet",
      ""
     ]
    ],
    "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "",
+   "bis": "2026-12-20T10:00:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
