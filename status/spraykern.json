@@ -2,38 +2,38 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T08:18:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-20T10:42:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Version",
   "0.469"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.469 fertig (Entwickler + Tester). Upload-Datei liegt bereit – Martin entscheidet, ob er hochlädt.",
+ "jetzt": "Stresstest Stufe 3 läuft: Farbe über Ortswechsel und Tore, Sichern, Koop-Suche. Upload 0.469 liegt bereit für Martin.",
  "schritte": [
   [
-   "Stresstest Stufe 1+2: 15 Runden, 0 Ruckler, Speicher stabil",
+   "Stresstest Stufe 1+2: 15 Runden, 0 Ruckler",
    "fertig",
    "07:08"
   ],
   [
-   "0.469: neues Menü für alle an – gebaut und geprüft",
+   "0.469 Entwickler + Tester, neues Menü für alle",
    "fertig",
    "08:15"
   ],
   [
-   "Upload-Datei VMN_0469_ALPHA_hochladen.cmd bereit",
-   "fertig",
-   "08:17"
+   "Stresstest Stufe 3 (Farbe, Sichern, Koop)",
+   "laeuft",
+   "10:40"
   ],
   [
-   "Martin: hochladen (eigenes OK)",
+   "Martin: VMN_0469_ALPHA_hochladen.cmd starten",
    "nutzer",
    ""
   ],
   [
-   "Nach Upload: neue Stationen in der Tester-App prüfen",
+   "Nach Upload: neue Stationen in Tester-App prüfen",
    "wartet",
    ""
   ],
@@ -45,5 +45,5 @@
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": ""
+ "bis": "2026-12-20T11:20:00+01:00"
 }
