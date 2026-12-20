@@ -2,43 +2,48 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T12:58:00+01:00",
+ "aktualisiert": "2026-12-20T13:51:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.470 im Bau"
+  "0.470 getestet"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.470 wird gebaut: ein Stand für beide Apps, 22 Züge, Züge in Metro 0511. Übergabe AD-045 an ChatGPT ist fertig.",
+ "jetzt": "0.470 läuft in beiden Apps (22 Züge in Metro 0511, 71–72 Bilder/s). Jetzt Entwickler-App neu, danach Tester-APK für den Upload.",
  "schritte": [
   [
-   "0.469 bei Meta hochgeladen",
-   "fertig",
-   "11:49"
-  ],
-  [
-   "AD-045 Übergabe für ChatGPT (alle Stationen schöner)",
+   "AD-045 Übergabe für ChatGPT",
    "fertig",
    "12:38"
   ],
   [
-   "0.470 Entwickler-App bauen",
-   "laeuft",
-   "12:56"
+   "0.470 Entwickler-App getestet",
+   "fertig",
+   "13:23"
   ],
   [
-   "0.470 auf der Brille testen",
+   "0.470 Tester-App getestet",
+   "fertig",
+   "13:47"
+  ],
+  [
+   "Entwickler-App neu bauen",
+   "laeuft",
+   "13:50"
+  ],
+  [
+   "Tester-APK für Upload neu bauen",
    "wartet",
    ""
   ],
   [
-   "0.470 Tester-App bauen + Upload-Datei",
-   "wartet",
+   "Upload 0.470 (Martin)",
+   "nutzer",
    ""
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T13:25:00+01:00"
+ "bis": "2026-12-20T14:35:00+01:00"
 }
