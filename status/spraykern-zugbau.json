@@ -2,43 +2,48 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-20T02:00:30+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-20T07:38:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Freigegeben",
-  "46/46 · 12 neue im Bau"
+  "Neue Züge",
+  "12 gebaut · 3 frei · 9 offen"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Alle 46 Züge sichtgeprüft freigegeben. Die 12 neuen Züge stehen in der Warteschlange; der PC baut sie nacheinander mit Codex-Prüfung.",
+ "jetzt": "Alle 12 neuen Züge gebaut. Frei: PATH, Washington, Seoul. Codex will 2 korrigiert (Sofia, BART). 7 vom Bauprüfer gestoppt (6× Stirn oben, R33 Naht). Wartet auf Freigabe für eine Korrekturrunde.",
  "schritte": [
   [
-   "Bukarest und Tokio v10: Codex freigegeben (46/46)",
+   "46er-Serie: alle 46 sichtgeprüft frei",
    "fertig",
    "01:49"
   ],
   [
-   "12 neue Züge: Pläne, Faktencheck, Testbau ohne Durchblick",
-   "fertig",
-   "01:55"
-  ],
-  [
-   "Lieferung an den PC (Pläne, Fakten, Fotobögen, Warteschlange)",
+   "12 neue Züge an den PC geliefert",
    "fertig",
    "02:00"
   ],
   [
-   "Vollbau und Codex der 12 neuen Züge auf dem PC",
-   "laeuft",
-   "02:00"
+   "Vollbau aller 12 auf dem PC",
+   "fertig",
+   "06:33"
   ],
   [
-   "Martin sieht die neuen Züge an",
+   "Codex: 3 frei, 2 korrigieren (Sofia, BART)",
+   "fertig",
+   "06:40"
+  ],
+  [
+   "7 Züge vom Maß-/Nahtprüfer gestoppt",
+   "wartet",
+   "07:36"
+  ],
+  [
+   "Korrekturrunde freigeben",
    "nutzer",
    ""
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-20T07:30:00+01:00"
+ "bis": ""
 }
