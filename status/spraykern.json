@@ -2,35 +2,30 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T03:25:00+01:00",
+ "aktualisiert": "2026-12-20T04:25:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.467 (baut)"
+  "0.468"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Tore 14/14 ok. Fehler gefunden: 66 Bilder fehlten in Metro 0511 – 0.467 baut. Danach Tester-App.",
+ "jetzt": "0.468 geprüft: Metro 0511 überall 72 B/s, alle Bilder da. Tester-App baut mit allen Stationen.",
  "schritte": [
   [
-   "0.466: alle 7 Tore hin und zurück ok, 71 B/s",
+   "0.467: 66 fehlende Bilder in Metro 0511 zurück",
    "fertig",
-   "02:48"
+   "03:47"
   ],
   [
-   "Menü: alle Wege und 4 Stile auf der Brille geprüft",
+   "0.468: Ruckelstelle Regenwerk 60 → 72 B/s, echte Ortsbilder im Menü",
    "fertig",
-   "03:15"
+   "04:22"
   ],
   [
-   "0.467: weiße Böden in Metro 0511",
+   "Tester-App bauen, Pakete auf Brille, testen",
    "laeuft",
-   "03:20"
-  ],
-  [
-   "Tester-App mit allen Stationen",
-   "wartet",
-   ""
+   "04:24"
   ],
   [
    "Stresstests alle Stufen",
@@ -45,5 +40,5 @@
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T04:15:00+01:00"
+ "bis": "2026-12-20T05:00:00+01:00"
 }
