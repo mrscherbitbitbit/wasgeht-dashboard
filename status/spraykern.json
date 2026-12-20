@@ -2,15 +2,15 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T13:51:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-20T14:12:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.470 getestet"
+  "0.470 fertig"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.470 läuft in beiden Apps (22 Züge in Metro 0511, 71–72 Bilder/s). Jetzt Entwickler-App neu, danach Tester-APK für den Upload.",
+ "jetzt": "0.470 fertig in beiden Apps. Upload VMN_0470_ALPHA_hochladen.cmd wartet auf Martin.",
  "schritte": [
   [
    "AD-045 Übergabe für ChatGPT",
@@ -18,24 +18,14 @@
    "12:38"
   ],
   [
-   "0.470 Entwickler-App getestet",
-   "fertig",
-   "13:23"
-  ],
-  [
-   "0.470 Tester-App getestet",
+   "0.470 beide Apps getestet (22 Züge, 71–72 Bilder/s)",
    "fertig",
    "13:47"
   ],
   [
-   "Entwickler-App neu bauen",
-   "laeuft",
-   "13:50"
-  ],
-  [
-   "Tester-APK für Upload neu bauen",
-   "wartet",
-   ""
+   "Entwickler-App neu gebaut + geprüft",
+   "fertig",
+   "14:12"
   ],
   [
    "Upload 0.470 (Martin)",
@@ -45,5 +35,5 @@
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T14:35:00+01:00"
+ "bis": ""
 }
