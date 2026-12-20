@@ -2,43 +2,48 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-19T14:11:00+01:00",
+ "aktualisiert": "2026-12-20T01:31:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
-  "Sichtfreigabe",
-  "41/46"
+  "Neue Züge",
+  "12 Pläne fertig, Testbau läuft"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Letzte 5 Korrekturen (Bukarest, Kopenhagen S-tog, Tokio, Prag, Stockholm) baut der PC gerade neu.",
+ "jetzt": "12 neue Züge nach bewährtem Prinzip: Pläne und Faktencheck fertig, letzte Testbauten in der Cloud, danach Lieferung an den PC.",
  "schritte": [
   [
-   "7 A-Fehler korrigiert, 5 davon freigegeben",
+   "46er-Serie: Bukarest und Tokio v10 in der Warteschlange",
    "fertig",
-   "13:42"
+   "00:55"
   ],
   [
-   "5 neue Befunde im Plan korrigiert und in der Cloud geprüft",
+   "12 neue Züge ausgewählt (Martin)",
    "fertig",
-   "14:10"
+   "00:50"
   ],
   [
-   "PC baut die 5 neu, danach Codex-Urteil",
+   "Fotos, Maße, Pläne, Faktencheck für alle 12",
+   "fertig",
+   "01:25"
+  ],
+  [
+   "Testbau und Prüfung in der Cloud",
    "laeuft",
-   "14:10"
+   "01:30"
   ],
   [
-   "Alle Züge in der 3D-Vorschau ansehen (3D_Vorschau_Zuege_v21.bat)",
-   "nutzer",
+   "Lieferung an den PC (Pläne, Fakten, Fotobögen, Warteschlange)",
+   "wartet",
    ""
   ],
   [
-   "Quest-Test gebündelt über die Technik-Regie",
+   "Vollbau und Codex auf dem PC",
    "wartet",
    ""
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-19T16:05:00+01:00"
+ "bis": "2026-12-20T02:30:00+01:00"
 }
