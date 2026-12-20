@@ -2,33 +2,43 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-20T12:40:00+01:00",
+ "aktualisiert": "2026-12-20T13:34:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Züge",
-  "54 frei · 9 im Bau"
+  "55 frei · 16 im Bau"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "PC baut 5 NL-Züge und 4 Nachbesserungen (R33, Jakarta, Toronto, BART)",
+ "jetzt": "PC baut 9 neue deutsche Züge, Koploper, SLT und 4 Nachbesserungen; Cloud: nächste deutsche Züge (ICE, Regio)",
  "schritte": [
   [
-   "Koploper mit Kanzel geliefert",
+   "Rotterdam RSG3 freigegeben",
    "fertig",
-   "12:25"
+   "13:00"
   ],
   [
-   "R33, Jakarta, Toronto, BART: Codex-A behoben und geliefert",
+   "9 deutsche Züge (S-Bahnen, U-Bahnen, Hannover TW 2000/3000/6000) geliefert",
    "fertig",
-   "12:40"
+   "13:30"
   ],
   [
-   "PC: Bau und Codex der 9 Züge",
+   "PC: Bau und Codex von 16 Zügen",
    "laeuft",
-   "16:15"
+   "19:30"
+  ],
+  [
+   "ICE 1, ICE T, 111+Silberlinge, 143+Doppelstock, VT 628, BR 425",
+   "wartet",
+   ""
+  ],
+  [
+   "Transsib, Mumbai, Sydney, Südafrika, Thailand, China: Typen klären",
+   "nutzer",
+   ""
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-20T16:15:00+01:00"
+ "bis": "2026-12-20T19:30:00+01:00"
 }
