@@ -2,48 +2,53 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T01:06+01:00",
+ "aktualisiert": "2026-12-20T02:06+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.465 baut (neues Menü)"
+  "0.466 baut"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.465: Koop-Reparatur + neues Menü ALL CITY (AD-044, 4 Stile). Danach Brillentest Metro 0511 und Menü-Fotos.",
+ "jetzt": "0.466: Tor-Ankunft repariert, Menü-Feinschliff, neue Stationen auch für Tester. Danach Test aller 7 Tore hin und zurück.",
  "schritte": [
   [
-   "Koop-Fehler gefunden: Suchschleife, Dienst sperrte",
+   "Metro 0511 auf der Brille: 71,7 B/s, 668 MB",
    "fertig",
-   "00:04"
+   "01:40"
   ],
   [
-   "Neues Menü AD-044 geschrieben, Unity ohne Fehler",
+   "Menü: 4 Stile × 10 Seiten fotografiert",
    "fertig",
-   "01:10"
+   "01:45"
   ],
   [
-   "0.465 bauen",
+   "Tester-App lädt EW41 jetzt (Fehler war unfertige OBB-Kopie)",
+   "fertig",
+   "02:03"
+  ],
+  [
+   "0.466 bauen",
    "laeuft",
-   "01:12"
+   "02:10"
   ],
   [
-   "Metro 0511 + Tore auf der Brille testen",
+   "7 Tore hin und zurück testen",
    "wartet",
    ""
   ],
   [
-   "Menü-Fotos aller 4 Stile",
+   "Tester 0.466 mit allen Stationen",
    "wartet",
    ""
   ],
   [
-   "Stresstest 24 h",
+   "Stresstests",
    "wartet",
-   ""
+   "So"
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T02:36+01:00"
+ "bis": "2026-12-20T03:21+01:00"
 }
