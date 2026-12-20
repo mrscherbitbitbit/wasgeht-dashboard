@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-19T20:58:50+00:00",
+ "gebaut": "2026-12-20T00:07:05+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,45 +286,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-19T21:58+01:00",
-   "zustand": "pause",
+   "aktualisiert": "2026-12-20T01:06+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.463 (Entwickler + Tester)"
+    "0.465 baut (neues Menü)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Pause: Martin spielt online mit Leo. 0.463-Hochladen (VMN_0463_ALPHA_hochladen.cmd) macht Martin selbst. Danach Test Metro 0511.",
+   "jetzt": "0.465: Koop-Reparatur + neues Menü ALL CITY (AD-044, 4 Stile). Danach Brillentest Metro 0511 und Menü-Fotos.",
    "schritte": [
     [
-     "0.462 gebaut (Metro 0511, Nachtschleife)",
+     "Koop-Fehler gefunden: Suchschleife, Dienst sperrte",
      "fertig",
-     "21:20"
+     "00:04"
     ],
     [
-     "0.463 Entwickler-App: Grundwerte, Fernbefehl einst",
+     "Neues Menü AD-044 geschrieben, Unity ohne Fehler",
      "fertig",
-     "21:46"
+     "01:10"
     ],
     [
-     "Tester-App 0.463 gebaut und auf Martins Brille",
-     "fertig",
-     "21:57"
+     "0.465 bauen",
+     "laeuft",
+     "01:12"
     ],
     [
-     "0.463 zu Meta hochladen",
-     "nutzer",
+     "Metro 0511 + Tore auf der Brille testen",
+     "wartet",
      ""
     ],
     [
-     "Metro 0511 auf der Brille testen",
+     "Menü-Fotos aller 4 Stile",
+     "wartet",
+     ""
+    ],
+    [
+     "Stresstest 24 h",
      "wartet",
      ""
     ]
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "",
+   "bis": "2026-12-20T02:36+01:00",
    "datei": "spraykern.json"
   },
   {
