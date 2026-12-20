@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T03:24:03+00:00",
+ "gebaut": "2026-12-20T03:45:10+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,7 +286,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T04:25:00+01:00",
+   "aktualisiert": "2026-12-20T04:47:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
@@ -294,25 +294,25 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.468 geprüft: Metro 0511 überall 72 B/s, alle Bilder da. Tester-App baut mit allen Stationen.",
+   "jetzt": "Stresstest Stufe 1 läuft (3 Runden alle Orte, Tore, Menü). Tester-App 0.468 gebaut und installiert.",
    "schritte": [
     [
-     "0.467: 66 fehlende Bilder in Metro 0511 zurück",
-     "fertig",
-     "03:47"
-    ],
-    [
-     "0.468: Ruckelstelle Regenwerk 60 → 72 B/s, echte Ortsbilder im Menü",
+     "0.468: Metro 0511 überall 72 B/s, alle Bilder da",
      "fertig",
      "04:22"
     ],
     [
-     "Tester-App bauen, Pakete auf Brille, testen",
-     "laeuft",
-     "04:24"
+     "Tester-App 0.468 gebaut + installiert",
+     "fertig",
+     "04:30"
     ],
     [
-     "Stresstests alle Stufen",
+     "Stresstest Stufe 1",
+     "laeuft",
+     "04:47"
+    ],
+    [
+     "Upload-Datei 0.468 vorbereitet (Martin lädt selbst hoch)",
      "wartet",
      ""
     ],
@@ -324,7 +324,7 @@
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-20T05:00:00+01:00",
+   "bis": "2026-12-20T05:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
