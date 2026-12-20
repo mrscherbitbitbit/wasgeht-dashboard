@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T13:15:56+00:00",
+ "gebaut": "2026-12-20T14:55:07+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,45 +241,50 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-20T13:34:00+01:00",
+   "aktualisiert": "2026-12-20T15:55:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Züge",
-    "55 frei · 16 im Bau"
+    "56 frei · 24 im Bau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "PC baut 9 neue deutsche Züge, Koploper, SLT und 4 Nachbesserungen; Cloud: nächste deutsche Züge (ICE, Regio)",
+   "jetzt": "PC baut 8 deutsche Züge (ICE 1, ICE T, 425, 628, 111, 143, Silberlinge, Doppelstock) und 4 Korrekturen.",
    "schritte": [
     [
-     "Rotterdam RSG3 freigegeben",
+     "Niederländische Züge + Koploper-Front",
      "fertig",
-     "13:00"
+     "12:30"
     ],
     [
-     "9 deutsche Züge (S-Bahnen, U-Bahnen, Hannover TW 2000/3000/6000) geliefert",
+     "9 deutsche Züge (S-Bahnen, U-Bahnen, Hannover TW)",
      "fertig",
-     "13:30"
+     "13:34"
     ],
     [
-     "PC: Bau und Codex von 16 Zügen",
+     "8 deutsche Züge Teil 3 geliefert",
+     "fertig",
+     "15:50"
+    ],
+    [
+     "Korrekturen R33, Jakarta, SLT, Toronto",
+     "fertig",
+     "15:52"
+    ],
+    [
+     "PC baut und prüft",
      "laeuft",
-     "19:30"
+     "15:55"
     ],
     [
-     "ICE 1, ICE T, 111+Silberlinge, 143+Doppelstock, VT 628, BR 425",
+     "Internationale Züge (6)",
      "wartet",
-     ""
-    ],
-    [
-     "Transsib, Mumbai, Sydney, Südafrika, Thailand, China: Typen klären",
-     "nutzer",
      ""
     ]
    ],
    "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "2026-12-20T19:30:00+01:00",
+   "bis": "2026-12-20T21:00:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
