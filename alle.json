@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T00:31:19+00:00",
+ "gebaut": "2026-12-20T01:00:40+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,50 +241,45 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-20T01:31:00+01:00",
+   "aktualisiert": "2026-12-20T02:00:30+01:00",
    "zustand": "laeuft",
    "kennzahl": [
-    "Neue Züge",
-    "12 Pläne fertig, Testbau läuft"
+    "Freigegeben",
+    "46/46 · 12 neue im Bau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "12 neue Züge nach bewährtem Prinzip: Pläne und Faktencheck fertig, letzte Testbauten in der Cloud, danach Lieferung an den PC.",
+   "jetzt": "Alle 46 Züge sichtgeprüft freigegeben. Die 12 neuen Züge stehen in der Warteschlange; der PC baut sie nacheinander mit Codex-Prüfung.",
    "schritte": [
     [
-     "46er-Serie: Bukarest und Tokio v10 in der Warteschlange",
+     "Bukarest und Tokio v10: Codex freigegeben (46/46)",
      "fertig",
-     "00:55"
+     "01:49"
     ],
     [
-     "12 neue Züge ausgewählt (Martin)",
+     "12 neue Züge: Pläne, Faktencheck, Testbau ohne Durchblick",
      "fertig",
-     "00:50"
-    ],
-    [
-     "Fotos, Maße, Pläne, Faktencheck für alle 12",
-     "fertig",
-     "01:25"
-    ],
-    [
-     "Testbau und Prüfung in der Cloud",
-     "laeuft",
-     "01:30"
+     "01:55"
     ],
     [
      "Lieferung an den PC (Pläne, Fakten, Fotobögen, Warteschlange)",
-     "wartet",
-     ""
+     "fertig",
+     "02:00"
     ],
     [
-     "Vollbau und Codex auf dem PC",
-     "wartet",
+     "Vollbau und Codex der 12 neuen Züge auf dem PC",
+     "laeuft",
+     "02:00"
+    ],
+    [
+     "Martin sieht die neuen Züge an",
+     "nutzer",
      ""
     ]
    ],
    "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "2026-12-20T02:30:00+01:00",
+   "bis": "2026-12-20T07:30:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
