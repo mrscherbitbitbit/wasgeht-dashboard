@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T09:51:45+00:00",
+ "gebaut": "2026-12-20T10:19:56+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,30 +286,30 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T10:42:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-20T11:20:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
-    "0.469"
+    "0.469 fertig"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Stresstest Stufe 3 läuft: Farbe über Ortswechsel und Tore, Sichern, Koop-Suche. Upload 0.469 liegt bereit für Martin.",
+   "jetzt": "Alles getestet. Wartet auf Martins Upload (VMN_0469_ALPHA_hochladen.cmd), danach prüfe ich die neuen Stationen in der Tester-App.",
    "schritte": [
     [
-     "Stresstest Stufe 1+2: 15 Runden, 0 Ruckler",
+     "Stresstests 1–4: Orte, Tore, Menü, Farbe, Koop – 0 Ruckler im Spiel",
      "fertig",
-     "07:08"
+     "11:15"
     ],
     [
-     "0.469 Entwickler + Tester, neues Menü für alle",
+     "0.469 Entwickler + Tester",
      "fertig",
      "08:15"
     ],
     [
-     "Stresstest Stufe 3 (Farbe, Sichern, Koop)",
-     "laeuft",
-     "10:40"
+     "Bekannt: viel Farbe → Ortswechsel dauert länger (300 Flächen 6 s)",
+     "fertig",
+     "11:15"
     ],
     [
      "Martin: VMN_0469_ALPHA_hochladen.cmd starten",
@@ -317,7 +317,7 @@
      ""
     ],
     [
-     "Nach Upload: neue Stationen in Tester-App prüfen",
+     "Nach Upload: Tester-App neue Stationen prüfen",
      "wartet",
      ""
     ],
@@ -329,7 +329,7 @@
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-20T11:20:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
