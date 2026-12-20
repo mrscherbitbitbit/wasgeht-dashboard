@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T17:11:03+00:00",
+ "gebaut": "2026-12-20T17:49:40+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,50 +291,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T18:10:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-20T18:50:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
     "0.471 (3 Zughallen)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Deck-51-Himmel repariert, Entwickler-App wird neu gebaut, dann Brillentest und Rückmeldung an Codex.",
+   "jetzt": "0.471 fertig und geprüft. Wartet auf Martins Level-Austausch und das OK zum Hochladen. Ziel: um 22 Uhr zu zweit spielbar.",
    "schritte": [
     [
-     "3 Zughallen eingebaut + Hallenwahl",
+     "Deck 51 Himmel repariert, Brille zeigt Abendhimmel",
      "fertig",
-     "17:48"
+     "18:33"
     ],
     [
-     "Quest-Test: 66–72 Bilder/s, alle Wechsel ok",
+     "Rückmeldung AD049 an Codex (md + 29 Fotos)",
      "fertig",
-     "17:59"
+     "18:37"
     ],
     [
-     "Deck 51 Himmel schwarz → Lightmap korrigiert",
+     "Tester-App 0.471 gebaut, alle Prüfungen ok",
      "fertig",
-     "18:07"
+     "18:45"
     ],
     [
-     "Neu bauen + Himmel prüfen",
-     "laeuft",
-     "18:10"
-    ],
-    [
-     "Rückmeldung AD049 an Codex",
-     "wartet",
-     ""
-    ],
-    [
-     "Upload 0.471 (nur nach Martins OK)",
+     "Level-Austausch (Details von Martin)",
      "nutzer",
      ""
+    ],
+    [
+     "Upload 0.471 – nur nach Martins OK",
+     "nutzer",
+     ""
+    ],
+    [
+     "Spielabend 22 Uhr, 2 Brillen",
+     "wartet",
+     "22:00"
     ]
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-20T18:40:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
