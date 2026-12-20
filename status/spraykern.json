@@ -2,30 +2,30 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T23:03:00+01:00",
+ "aktualisiert": "2026-12-21T00:05:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.472 (Menü-Fix) wird gebaut"
+  "0.472 auf der Brille, Tester-App baut"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Entwickler-App 0.472 wird gebaut (Menü-Fix, Version sichtbar); Blender backt nebenbei die Metro-Teile.",
+ "jetzt": "Tester-App 0.472 wird gebaut. Danach kommt Metro 0511 als 0.473 dran.",
  "schritte": [
   [
-   "Menü-Fix 0.472 geschrieben",
+   "Menü-Fix 0.472: Version auf heller Leiste, Startwand weg bei offenem Menü",
    "fertig",
-   "23:20"
+   "23:35"
   ],
   [
-   "Entwickler-App bauen + auf Brille",
-   "laeuft",
-   "23:01"
+   "Entwickler-App 0.472 auf der Brille, Fotos geprüft",
+   "fertig",
+   "00:02"
   ],
   [
    "Tester-App 0.472 bauen",
-   "wartet",
-   ""
+   "laeuft",
+   "00:04"
   ],
   [
    "Hochladen 0.472 (Martins OK)",
@@ -33,12 +33,17 @@
    ""
   ],
   [
-   "Metro 0511 als 0.473",
+   "Metro 0511: alle Teile gebacken, ins Eingangsfach kopiert",
+   "fertig",
+   "23:40"
+  ],
+  [
+   "Metro 0511 als 0.473 einbauen + testen",
    "wartet",
    ""
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T23:30:00+01:00"
+ "bis": "2026-12-21T00:25:00+01:00"
 }
