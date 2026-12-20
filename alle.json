@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T10:59:49+00:00",
+ "gebaut": "2026-12-20T11:26:34+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,45 +241,40 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-20T10:51:00+01:00",
+   "aktualisiert": "2026-12-20T13:06:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Züge",
-    "53 frei · 9 im Bau"
+    "54 frei · 9 im Bau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "PC baut Jakarta, Wien, 3 Nachbesserungen und 4 neue niederländische Züge",
+   "jetzt": "PC baut BART, Toronto und 5 niederländische Züge (mit Koploper)",
    "schritte": [
     [
-     "Taipei freigegeben",
+     "Wien freigegeben",
      "fertig",
-     "10:28"
+     "11:06"
     ],
     [
-     "Toronto, R33, BART nachgebessert und geliefert",
+     "Generator: erhöhte Kanzel (Koploper) eingebaut, alte Züge unverändert",
      "fertig",
-     "10:50"
+     "13:05"
     ],
     [
-     "4 NL-Züge (RSG3, Urbos, SLT, Hondekop) gebaut, geprüft, geliefert",
+     "Koploper gebaut, geprüft, geliefert",
      "fertig",
-     "10:50"
+     "13:05"
     ],
     [
-     "PC: Bau und Codex der 9 Züge",
+     "PC: Bau und Codex der offenen Züge",
      "laeuft",
-     "14:45"
-    ],
-    [
-     "Koploper: Frage an Martin",
-     "nutzer",
-     ""
+     "16:30"
     ]
    ],
    "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "2026-12-20T14:45:00+01:00",
+   "bis": "2026-12-20T16:30:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
