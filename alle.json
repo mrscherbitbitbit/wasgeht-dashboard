@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T15:09:20+00:00",
+ "gebaut": "2026-12-20T17:11:03+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -291,45 +291,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-20T16:15:00+01:00",
+   "aktualisiert": "2026-12-20T18:10:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.471 im Bau"
+    "0.471 (3 Zughallen)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "AD-049: Licht der drei neuen Zughallen wird gebacken (Blender, PC). Code für die Hallenwahl ist drin und kompiliert.",
+   "jetzt": "Deck-51-Himmel repariert, Entwickler-App wird neu gebaut, dann Brillentest und Rückmeldung an Codex.",
    "schritte": [
     [
-     "0.470 fertig, beide Apps getestet",
+     "3 Zughallen eingebaut + Hallenwahl",
      "fertig",
-     "14:12"
+     "17:48"
     ],
     [
-     "AD-049 gelesen, Hallenwahl-Code (0.471)",
+     "Quest-Test: 66–72 Bilder/s, alle Wechsel ok",
      "fertig",
-     "16:12"
+     "17:59"
     ],
     [
-     "Licht backen EW51–53",
+     "Deck 51 Himmel schwarz → Lightmap korrigiert",
+     "fertig",
+     "18:07"
+    ],
+    [
+     "Neu bauen + Himmel prüfen",
      "laeuft",
-     "15:57"
-    ],
-    [
-     "Hallen einbauen, bauen, Brille testen",
-     "wartet",
-     ""
+     "18:10"
     ],
     [
      "Rückmeldung AD049 an Codex",
      "wartet",
      ""
+    ],
+    [
+     "Upload 0.471 (nur nach Martins OK)",
+     "nutzer",
+     ""
     ]
    ],
    "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-20T17:45:00+01:00",
+   "bis": "2026-12-20T18:40:00+01:00",
    "datei": "spraykern.json"
   },
   {
