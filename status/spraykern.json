@@ -2,48 +2,48 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T00:05:00+01:00",
+ "aktualisiert": "2026-12-21T00:33:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.472 auf der Brille, Tester-App baut"
+  "0.473 Metro 0511 wird gebaut"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Tester-App 0.472 wird gebaut. Danach kommt Metro 0511 als 0.473 dran.",
+ "jetzt": "Entwickler-App 0.473 mit der neuen Metro 0511 wird gebaut, danach Tests auf der Brille. 0.472 liegt fertig zum Hochladen bereit.",
  "schritte": [
   [
-   "Menü-Fix 0.472: Version auf heller Leiste, Startwand weg bei offenem Menü",
+   "Tester-App 0.472 fertig, Upload-Ordner fest bereit",
    "fertig",
-   "23:35"
+   "00:13"
   ],
   [
-   "Entwickler-App 0.472 auf der Brille, Fotos geprüft",
-   "fertig",
-   "00:02"
-  ],
-  [
-   "Tester-App 0.472 bauen",
-   "laeuft",
-   "00:04"
-  ],
-  [
-   "Hochladen 0.472 (Martins OK)",
+   "Hochladen 0.472 (startest du)",
    "nutzer",
    ""
   ],
   [
-   "Metro 0511: alle Teile gebacken, ins Eingangsfach kopiert",
+   "Metro 0511 in Unity eingelesen (13 Pakete)",
    "fertig",
-   "23:40"
+   "00:32"
   ],
   [
-   "Metro 0511 als 0.473 einbauen + testen",
+   "Entwickler-App 0.473 bauen",
+   "laeuft",
+   "00:33"
+  ],
+  [
+   "Tests auf der Brille: Stationen, Tore, Fußring, Leistung",
+   "wartet",
+   ""
+  ],
+  [
+   "Rückmeldung an Codex + Bericht",
    "wartet",
    ""
   ]
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T00:25:00+01:00"
+ "bis": "2026-12-21T01:10:00+01:00"
 }
