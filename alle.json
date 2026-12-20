@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T06:40:25+00:00",
+ "gebaut": "2026-12-20T06:53:04+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,50 +241,45 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-20T07:50:00+01:00",
+   "aktualisiert": "2026-12-20T07:53:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Neue Züge",
-    "3 frei · 9 in Korrektur"
+    "3 frei · 9 im Neubau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Korrekturrunde für 9 Züge: Stirn oben (6), R33-Naht, Sofia-Stirn, BART-Stirn und Kopffenster. Erst Cloud-Prüfung, dann Warteschlange.",
+   "jetzt": "9 korrigierte Züge auf dem PC, Neubau mit Codex läuft (Start Sofia 07:51). In der Cloud alle 9 ohne Mess-, Naht- und Durchblickfehler.",
    "schritte": [
     [
-     "Vollbau aller 12 auf dem PC",
-     "fertig",
-     "06:33"
-    ],
-    [
-     "Codex: 3 frei, 2 korrigieren (Sofia, BART)",
+     "Codex: 3 frei (PATH, Washington, Seoul)",
      "fertig",
      "06:40"
     ],
     [
-     "Korrekturrunde freigegeben",
+     "Korrektur: Stirn oben (6), R33-Naht, Sofia- und BART-Stirn, BART-Kopffenster",
      "fertig",
-     "07:37"
-    ],
-    [
-     "6 Züge: Stirnprofil oben – Testbau",
-     "laeuft",
      "07:50"
     ],
     [
-     "Sofia, BART, R33 korrigieren",
-     "wartet",
-     ""
+     "Cloud-Prüfung aller 9: Maße wie im Plan, 0 Fehler",
+     "fertig",
+     "07:50"
     ],
     [
-     "Lieferung und Vollbau auf dem PC",
-     "wartet",
+     "Neubau und Codex der 9 auf dem PC",
+     "laeuft",
+     "07:51"
+    ],
+    [
+     "Martin sieht die neuen Züge an",
+     "nutzer",
      ""
     ]
    ],
    "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "2026-12-20T10:00:00+01:00",
+   "bis": "2026-12-20T11:45:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
