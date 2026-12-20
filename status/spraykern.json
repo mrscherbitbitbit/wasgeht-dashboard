@@ -2,33 +2,33 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-20T02:42:00+01:00",
+ "aktualisiert": "2026-12-20T03:25:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.466"
+  "0.467 (baut)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.466 ist gebaut. Test läuft: alle 7 Tore hin und zurück, jede Station fotografieren.",
+ "jetzt": "Tore 14/14 ok. Fehler gefunden: 66 Bilder fehlten in Metro 0511 – 0.467 baut. Danach Tester-App.",
  "schritte": [
   [
-   "0.465 neues Menü (4 Stile) gebaut und geprüft",
+   "0.466: alle 7 Tore hin und zurück ok, 71 B/s",
    "fertig",
-   "01:31"
+   "02:48"
   ],
   [
-   "0.466: Tor 6, Menü-Doppel, Stationen für Tester",
+   "Menü: alle Wege und 4 Stile auf der Brille geprüft",
    "fertig",
-   "02:31"
+   "03:15"
   ],
   [
-   "Test aller 7 Tore + Fotos",
+   "0.467: weiße Böden in Metro 0511",
    "laeuft",
-   "02:42"
+   "03:20"
   ],
   [
-   "Tester-App mit allen Stationen bauen",
+   "Tester-App mit allen Stationen",
    "wartet",
    ""
   ],
@@ -45,5 +45,5 @@
  ],
  "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-20T03:25:00+01:00"
+ "bis": "2026-12-20T04:15:00+01:00"
 }
