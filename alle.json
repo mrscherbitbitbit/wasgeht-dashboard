@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-21T21:24:53+00:00",
+ "gebaut": "2026-12-21T21:25:34+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,7 +241,7 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-21T22:26:00+01:00",
+   "aktualisiert": "2026-12-21T23:32:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Hannover neu vermessen",
@@ -249,20 +249,30 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "BR 423 geprüft: Modell passt zum Ganzzugfoto, kleine Abweichungen brauchen ein besseres Seitenfoto",
+   "jetzt": "ICE T und ICE-1-Triebkopf nach geraden Seitenfotos neu vermessen und auf dem PC",
    "schritte": [
     [
-     "Hannover TW 2000, 3000, 6000 nach Seitenfotos neu (auf dem PC)",
+     "Hannover TW 2000, 3000, 6000 nach Seitenfotos neu",
      "fertig",
      "21:05"
     ],
     [
-     "BR 423 mit Ganzzugfoto überlagert – passt bis etwa 0,5 m",
+     "BR 423 geprüft, passt bis etwa 0,5 m",
      "fertig",
      "22:25"
     ],
     [
-     "Martin: weiter mit ICE T / ICE 1?",
+     "ICE T: Türen und Fenster nach geradem Foto neu",
+     "fertig",
+     "23:10"
+    ],
+    [
+     "ICE 1: Triebkopf nach Foto neu",
+     "fertig",
+     "23:30"
+    ],
+    [
+     "Martin schaut die Vergleichsbilder an",
      "nutzer",
      ""
     ]
