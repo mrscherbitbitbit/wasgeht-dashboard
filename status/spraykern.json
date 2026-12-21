@@ -2,33 +2,38 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T15:38:00+01:00",
+ "aktualisiert": "2026-12-21T18:03:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.475 in Arbeit"
+  "0.475 auf der Brille"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Entwickler-Build 0.475 läuft (ca. 35 min), danach Tests A–E auf der Quest.",
+ "jetzt": "0.475 ist installiert. Tests laufen: Malen an den Spots, Speichern/Laden, Nässe, dann Leistung.",
  "schritte": [
   [
-   "Blender: alle Stationen + Fußring neu gebacken",
+   "Blender: AD060 neu gebacken",
    "fertig",
    "14:41"
   ],
   [
-   "Unity: Einbau AD060",
+   "Entwickler-Build 0.475 installiert",
    "fertig",
-   "15:33"
+   "18:01"
   ],
   [
-   "Entwickler-Build 0.475",
+   "Test C: Malen, Laden, Nässe",
    "laeuft",
-   "15:37"
+   "18:03"
   ],
   [
-   "Tests A–E auf der Quest",
+   "Test A: Leistung, Decke",
+   "wartet",
+   ""
+  ],
+  [
+   "Tests B, D, E",
    "wartet",
    ""
   ],
@@ -40,5 +45,5 @@
  ],
  "ziel": "Metro 0511 mit AD060 als 0.475, getestet, Rückmeldung bis 20 Uhr",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T20:00:00+01:00"
+ "bis": "2026-12-21T20:30:00+01:00"
 }
