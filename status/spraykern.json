@@ -2,48 +2,48 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T18:03:00+01:00",
+ "aktualisiert": "2026-12-21T19:31:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.475 auf der Brille"
+  "0.475 → 0.476"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.475 ist installiert. Tests laufen: Malen an den Spots, Speichern/Laden, Nässe, dann Leistung.",
+ "jetzt": "0.475 mit Lade-Fix ist auf der Quest, Nachtest Laden läuft. Code für das neue Menü 0.476 ist geschrieben, Bau danach.",
  "schritte": [
   [
-   "Blender: AD060 neu gebacken",
+   "0.475 Bau mit Lade-Fix fertig (19:27)",
    "fertig",
-   "14:41"
+   "19:27"
   ],
   [
-   "Entwickler-Build 0.475 installiert",
+   "Sicherung 0.475 (Code + APK)",
    "fertig",
-   "18:01"
+   "19:30"
   ],
   [
-   "Test C: Malen, Laden, Nässe",
+   "Nachtest Laden 0.475",
    "laeuft",
-   "18:03"
+   "19:31"
   ],
   [
-   "Test A: Leistung, Decke",
+   "Menü 0.476: Code geschrieben",
+   "fertig",
+   "19:25"
+  ],
+  [
+   "0.476 bauen und testen",
    "wartet",
    ""
   ],
   [
-   "Tests B, D, E",
-   "wartet",
-   ""
-  ],
-  [
-   "Rückmeldeordner 0475",
+   "Rückmeldeordner 0475 und 0476",
    "wartet",
    ""
   ]
  ],
- "ziel": "Metro 0511 mit AD060 als 0.475, getestet, Rückmeldung bis 20 Uhr",
+ "ziel": "0.475 sauber abschließen, dann Menü 0.476 bauen und auf der Quest testen",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T20:30:00+01:00"
+ "bis": "2026-12-21T21:30:00+01:00"
 }
