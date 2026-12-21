@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T22:27:00+01:00",
+ "aktualisiert": "2026-12-22T00:01:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
@@ -10,7 +10,7 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.476: A–E getestet (Backjump an allen 4 Zielen ok). 3. Bau für den Wechselschutz-Test läuft, danach 0.475-Reste und Rückmeldungen",
+ "jetzt": "Alle Tests 0.475 + 0.476 durch. 0.476-Rückmeldung mit ZIP fertig, 0.475-ZIP wird gepackt",
  "schritte": [
   [
    "0.475 Lade-Fix: 344/354 Flächen nach Neustart und Ortswechsel zurück",
@@ -45,5 +45,5 @@
  ],
  "ziel": "0.475 sauber abschließen, dann Menü 0.476 bauen und auf der Quest testen",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T23:50:00+01:00"
+ "bis": "2026-12-22T00:15:00+01:00"
 }
