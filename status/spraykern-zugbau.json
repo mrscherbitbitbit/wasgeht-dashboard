@@ -2,38 +2,38 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-21T13:08:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-21T21:07:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Züge",
-  "63 frei · 17 im Bau"
+  "Hannover neu vermessen",
+  "3/3"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "PC baut 17 korrigierte Züge neu (Hannover-Bahnen, ICE, Loks, Wendezüge u. a.).",
+ "jetzt": "Hannover TW 2000, TW 3000 und TW 6000 nach Seitenfotos neu vermessen und auf dem PC – wartet auf Martins Blick",
  "schritte": [
   [
-   "Nachtserie: 63 von 80 freigegeben",
+   "TW 2000 nach Seitenfoto und Ganzzugfoto korrigiert",
    "fertig",
-   "08:07"
+   "20:01"
   ],
   [
-   "17 Korrekturen geliefert",
+   "TW 3000 Höhen, Türen und Teillängen korrigiert",
    "fertig",
-   "13:07"
+   "20:30"
   ],
   [
-   "PC baut und prüft",
-   "laeuft",
-   "13:07"
+   "TW 6000 dreiteilig neu (vorher fälschlich zweiteilig)",
+   "fertig",
+   "21:05"
   ],
   [
-   "Internationale Züge (6)",
-   "wartet",
+   "Martin schaut die drei Vergleichsbilder an",
+   "nutzer",
    ""
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-21T20:00:00+01:00"
+ "bis": ""
 }
