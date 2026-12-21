@@ -2,35 +2,30 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-21T01:06:00+01:00",
+ "aktualisiert": "2026-12-21T13:08:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Züge",
-  "57 frei · 23 im Bau"
+  "63 frei · 17 im Bau"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "PC-Serie läuft wieder (seit 00:55): Neubauten mit Korrekturen und die restlichen deutschen Züge.",
+ "jetzt": "PC baut 17 korrigierte Züge neu (Hannover-Bahnen, ICE, Loks, Wendezüge u. a.).",
  "schritte": [
   [
-   "8 deutsche Züge Teil 3 geliefert",
+   "Nachtserie: 63 von 80 freigegeben",
    "fertig",
-   "20.12. 15:50"
+   "08:07"
   ],
   [
-   "Korrekturen SLT, Utrecht, Koploper",
+   "17 Korrekturen geliefert",
    "fertig",
-   "20.12. 17:25"
-  ],
-  [
-   "Korrekturen 423, FLIRT, 490, C2",
-   "fertig",
-   "01:05"
+   "13:07"
   ],
   [
    "PC baut und prüft",
    "laeuft",
-   "00:55"
+   "13:07"
   ],
   [
    "Internationale Züge (6)",
@@ -40,5 +35,5 @@
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-21T10:00:00+01:00"
+ "bis": "2026-12-21T20:00:00+01:00"
 }
