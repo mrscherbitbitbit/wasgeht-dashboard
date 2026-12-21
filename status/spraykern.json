@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T20:58:00+01:00",
+ "aktualisiert": "2026-12-21T21:19:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
@@ -10,7 +10,7 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.476 Nachbesserung (Ebenen, Schutz-Test, Klassik-Bild) wird gebaut, danach Testläufe",
+ "jetzt": "0.476 (2. Bau) auf der Quest – Testläufe A2, B2, D, C und 0.475-Reste laufen nacheinander",
  "schritte": [
   [
    "0.475 Lade-Fix: 344/354 Flächen nach Neustart und Ortswechsel zurück",
@@ -45,5 +45,5 @@
  ],
  "ziel": "0.475 sauber abschließen, dann Menü 0.476 bauen und auf der Quest testen",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T21:13:00+01:00"
+ "bis": "2026-12-21T23:00:00+01:00"
 }
