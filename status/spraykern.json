@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T09:33:00+01:00",
+ "aktualisiert": "2026-12-21T10:12:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
@@ -10,35 +10,30 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.474: Materialien neu aus Blender übertragen, jetzt Einbau in Unity, dann Bau und Tests auf der Quest",
+ "jetzt": "Entwickler-App 0.474 ist auf der Quest, Testlauf A (Farben, Leistung, Sichtweite) läuft",
  "schritte": [
   [
-   "0.473 gesichert (1210 Dateien)",
-   "fertig",
-   "09:00"
-  ],
-  [
-   "Materialfehler gefunden und behoben (alle 12 Pakete)",
+   "Materialfehler behoben (504 Materialien)",
    "fertig",
    "09:12"
   ],
   [
-   "Decken-Prüfung: Löcher liegen in der Codex-Datei, nicht im Export",
+   "Decken-Löcher: liegen in Codex-Datei",
    "fertig",
    "09:21"
   ],
   [
-   "Einbau in Unity",
+   "Entwickler-App 0.474 gebaut und installiert",
+   "fertig",
+   "10:10"
+  ],
+  [
+   "Test A: Farben, Leistung, Sichtweite",
    "laeuft",
-   "09:33"
+   "10:12"
   ],
   [
-   "Entwickler-App 0.474 bauen",
-   "wartet",
-   ""
-  ],
-  [
-   "Tests: Farben, Malen, Speichern, Leistung, Sichtweite, Stadt Tag/Nacht",
+   "Test B–D: Malflächen, Stadt Tag/Nacht, Malen + Speichern",
    "wartet",
    ""
   ],
