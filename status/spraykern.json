@@ -2,38 +2,38 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T19:31:00+01:00",
+ "aktualisiert": "2026-12-21T19:47:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.475 → 0.476"
+  "0.476 wird gebaut"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.475 mit Lade-Fix ist auf der Quest, Nachtest Laden läuft. Code für das neue Menü 0.476 ist geschrieben, Bau danach.",
+ "jetzt": "0.475: Laden nach Ortswechsel bestätigt. 0.476 (neues Menü) kompiliert fehlerfrei und wird gebaut, danach Tests auf der Quest.",
  "schritte": [
   [
-   "0.475 Bau mit Lade-Fix fertig (19:27)",
+   "0.475 Lade-Fix: 344/354 Flächen nach Neustart und Ortswechsel zurück",
    "fertig",
-   "19:27"
+   "19:41"
   ],
   [
-   "Sicherung 0.475 (Code + APK)",
+   "Sicherung 0.475 (Code + 2 APKs)",
    "fertig",
-   "19:30"
-  ],
-  [
-   "Nachtest Laden 0.475",
-   "laeuft",
    "19:31"
   ],
   [
-   "Menü 0.476: Code geschrieben",
+   "0.476 Menü kompiliert",
    "fertig",
-   "19:25"
+   "19:46"
   ],
   [
-   "0.476 bauen und testen",
+   "0.476 bauen und auf die Quest",
+   "laeuft",
+   "19:47"
+  ],
+  [
+   "Tests 0.476 (Menüs, Züge, Hallen, MR, Leistung)",
    "wartet",
    ""
   ],
@@ -45,5 +45,5 @@
  ],
  "ziel": "0.475 sauber abschließen, dann Menü 0.476 bauen und auf der Quest testen",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T21:30:00+01:00"
+ "bis": "2026-12-21T20:10:00+01:00"
 }
