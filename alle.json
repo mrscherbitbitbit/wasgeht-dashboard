@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-20T23:58:58+00:00",
+ "gebaut": "2026-12-21T00:06:35+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -241,40 +241,35 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-20T15:55:00+01:00",
+   "aktualisiert": "2026-12-21T01:06:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Züge",
-    "56 frei · 24 im Bau"
+    "57 frei · 23 im Bau"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "PC baut 8 deutsche Züge (ICE 1, ICE T, 425, 628, 111, 143, Silberlinge, Doppelstock) und 4 Korrekturen.",
+   "jetzt": "PC-Serie läuft wieder (seit 00:55): Neubauten mit Korrekturen und die restlichen deutschen Züge.",
    "schritte": [
-    [
-     "Niederländische Züge + Koploper-Front",
-     "fertig",
-     "12:30"
-    ],
-    [
-     "9 deutsche Züge (S-Bahnen, U-Bahnen, Hannover TW)",
-     "fertig",
-     "13:34"
-    ],
     [
      "8 deutsche Züge Teil 3 geliefert",
      "fertig",
-     "15:50"
+     "20.12. 15:50"
     ],
     [
-     "Korrekturen R33, Jakarta, SLT, Toronto",
+     "Korrekturen SLT, Utrecht, Koploper",
      "fertig",
-     "15:52"
+     "20.12. 17:25"
+    ],
+    [
+     "Korrekturen 423, FLIRT, 490, C2",
+     "fertig",
+     "01:05"
     ],
     [
      "PC baut und prüft",
      "laeuft",
-     "15:55"
+     "00:55"
     ],
     [
      "Internationale Züge (6)",
@@ -284,7 +279,7 @@
    ],
    "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "2026-12-20T21:00:00+01:00",
+   "bis": "2026-12-21T10:00:00+01:00",
    "datei": "spraykern-zugbau.json"
   },
   {
