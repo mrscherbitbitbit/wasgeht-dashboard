@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-21T22:54:21+00:00",
+ "gebaut": "2026-12-21T23:44:42+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,49 +286,55 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-21T23:55:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-22T00:45:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
-    "Version",
-    "0.476 (3. Bau)"
+    "Langtest 15 h",
+    "läuft seit 00:25"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.475 + 0.476 fertig getestet, beide Rückmeldungen mit geprüfter ZIP liegen in Level_Werkstatt\\Rueckmeldung. Wartet auf Martin (Anspielen)",
+   "jetzt": "Langtest: Echtzeit-Backjump-Test auf der Brille, Bau 0.477 (Menü schneller) vorbereitet, saubere Tester-Zugbilder in Blender",
    "schritte": [
     [
-     "0.475 Lade-Fix: 344/354 Flächen nach Neustart und Ortswechsel zurück",
+     "Sicherung Bau 3 + Tester 0.472",
      "fertig",
-     "19:41"
+     "00:28"
     ],
     [
-     "Sicherung 0.475 (Code + 2 APKs)",
-     "fertig",
-     "19:31"
-    ],
-    [
-     "0.476 Menü kompiliert",
-     "fertig",
-     "19:46"
-    ],
-    [
-     "0.476 bauen und auf die Quest",
+     "Backjump 5/10/15 min echt",
      "laeuft",
-     "19:47"
+     "00:30"
     ],
     [
-     "Tests 0.476 (Menüs, Züge, Hallen, MR, Leistung)",
+     "0.477 Code: Zugatlas, Schrift-Vorrat, HIER-Marke, Testprofil",
+     "fertig",
+     "00:45"
+    ],
+    [
+     "Tester-Züge ohne TSW-Texturen (Blender)",
+     "laeuft",
+     "00:42"
+    ],
+    [
+     "0.477 bauen + Katalog-Lauf",
+     "wartet",
+     "01:25"
+    ],
+    [
+     "Stresstests S1–S6, Laufwege, Matrix",
      "wartet",
      ""
     ],
     [
-     "Rückmeldeordner 0475 und 0476",
+     "Bericht Metro0511_Langtest_15h",
      "wartet",
-     ""
+     "15:25"
     ]
    ],
-   "ziel": "0.475 sauber abschließen, dann Menü 0.476 bauen und auf der Quest testen",
+   "ziel": "15-h-Langtest bis 15:25: Bauten, Tests, Bericht",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+   "bis": "2026-12-22T15:25:00+01:00",
    "datei": "spraykern.json"
   },
   {
