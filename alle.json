@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-21T00:06:35+00:00",
+ "gebaut": "2026-12-21T00:55:29+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,43 +286,38 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-21T00:59:00+01:00",
+   "aktualisiert": "2026-12-21T02:02:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
-    "0.473 gebaut, Brille nicht erreichbar"
+    "0.473 Metro 0511 auf der Brille, getestet"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.473 (Metro 0511) ist gebaut, konnte aber nicht auf die Brille: Brille nicht gefunden. Brille einschalten und per Kabel anstecken, dann teste ich. 0.472 liegt fertig zum Hochladen bereit.",
+   "jetzt": "Metro 0511 läuft in 0.473 auf der Brille: alle Stationen, T6, Fußring und 7 Tore getestet (98 Fotos). Rückmeldung für Codex liegt fertig. Nächster Schritt 0.474 (Neon, Bildrate, EW5-Decke) wartet auf Martins Wort.",
    "schritte": [
     [
-     "Tester-App 0.472 fertig, Upload-Ordner fest bereit",
-     "fertig",
-     "00:13"
-    ],
-    [
-     "Hochladen 0.472 (startest du)",
+     "0.472 fertig zum Hochladen (startest du)",
      "nutzer",
      ""
     ],
     [
-     "Entwickler-App 0.473 gebaut (361 Pakete)",
+     "0.473 auf der Brille, 2 Testläufe, 98 Fotos",
      "fertig",
-     "00:55"
+     "01:47"
     ],
     [
-     "Brille anstecken/einschalten",
-     "nutzer",
-     ""
+     "Rückmeldung Metro0511_AD050_AD059_Unity + ZIP",
+     "fertig",
+     "02:00"
     ],
     [
-     "Tests: Stationen, Tore, Fußring, Leistung (55 Fotos)",
+     "0.474: Neon dimmen, Sichtweite EW50, EW5-Decke prüfen",
      "wartet",
      ""
     ],
     [
-     "Rückmeldung an Codex + Bericht",
+     "Tester-App 0.473 + Hochladen",
      "wartet",
      ""
     ]
