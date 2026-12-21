@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-21T20:57:25+00:00",
+ "gebaut": "2026-12-21T21:24:53+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -276,7 +276,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-21T21:19:00+01:00",
+   "aktualisiert": "2026-12-21T22:27:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
@@ -284,7 +284,7 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "0.476 (2. Bau) auf der Quest – Testläufe A2, B2, D, C und 0.475-Reste laufen nacheinander",
+   "jetzt": "0.476: A–E getestet (Backjump an allen 4 Zielen ok). 3. Bau für den Wechselschutz-Test läuft, danach 0.475-Reste und Rückmeldungen",
    "schritte": [
     [
      "0.475 Lade-Fix: 344/354 Flächen nach Neustart und Ortswechsel zurück",
@@ -319,7 +319,7 @@
    ],
    "ziel": "0.475 sauber abschließen, dann Menü 0.476 bauen und auf der Quest testen",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-21T23:00:00+01:00",
+   "bis": "2026-12-21T23:50:00+01:00",
    "datei": "spraykern.json"
   },
   {
