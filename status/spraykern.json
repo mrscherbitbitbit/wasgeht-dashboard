@@ -2,43 +2,53 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T11:33:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-21T13:08:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.474 Entwickler (geprüft)"
+  "0.475 in Arbeit"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.474 fertig geprüft: Farben stimmen, Malen und Leistung ok. Rückmeldung liegt bereit, 3 Entscheidungen für Martin",
+ "jetzt": "AD060 (Fußring mit 3 Writer-Spots) wird in Blender neu gebacken; Code für Laden, Dauer-Nacht EW49 und Nässe ist drin.",
  "schritte": [
   [
-   "Materialfehler behoben (504 Materialien)",
+   "Sicherung 0.474",
    "fertig",
-   "09:12"
+   "12:50"
   ],
   [
-   "Entwickler-App 0.474 gebaut und installiert",
+   "Himmel EW49 gerendert",
    "fertig",
-   "10:10"
+   "12:55"
   ],
   [
-   "Tests: Farben, Leistung, Sichtweite, Malen, Speichern, Stadt Tag/Nacht",
+   "Code 0.475 eingespielt",
    "fertig",
-   "11:18"
+   "13:05"
   ],
   [
-   "Rückmeldung Metro0511_0474 + ZIP",
-   "fertig",
-   "11:30"
+   "Blender: Stationen neu backen (ca. 2 h)",
+   "laeuft",
+   "13:00"
   ],
   [
-   "Martin: Speichern/Laden, Stadt nur Nacht, eigener Stadt-Himmel",
-   "nutzer",
+   "Unity-Einbau + Entwickler-Build",
+   "wartet",
+   ""
+  ],
+  [
+   "Tests A–G bis 20 Uhr",
+   "wartet",
+   ""
+  ],
+  [
+   "Rückmeldeordner 0475",
+   "wartet",
    ""
   ]
  ],
- "ziel": "Auftrag 0.474: technische Prüfung Metro 0511 – kein Upload, Tester-App bleibt 0.472",
+ "ziel": "Metro 0511 mit AD060 als 0.475, getestet, Rückmeldung bis 20 Uhr",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": ""
+ "bis": "2026-12-21T20:00:00+01:00"
 }
