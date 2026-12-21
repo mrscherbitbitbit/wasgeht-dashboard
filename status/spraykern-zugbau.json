@@ -2,15 +2,15 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-21T21:52:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-21T22:26:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Hannover neu vermessen",
   "3/3"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "BR 423, dann ICE T und ICE 1 nach Seitenfotos neu vermessen",
+ "jetzt": "BR 423 geprüft: Modell passt zum Ganzzugfoto, kleine Abweichungen brauchen ein besseres Seitenfoto",
  "schritte": [
   [
    "Hannover TW 2000, 3000, 6000 nach Seitenfotos neu (auf dem PC)",
@@ -18,22 +18,17 @@
    "21:05"
   ],
   [
-   "BR 423 Seitenfotos vermessen",
-   "laeuft",
-   ""
+   "BR 423 mit Ganzzugfoto überlagert – passt bis etwa 0,5 m",
+   "fertig",
+   "22:25"
   ],
   [
-   "ICE T",
-   "wartet",
-   ""
-  ],
-  [
-   "ICE 1",
-   "wartet",
+   "Martin: weiter mit ICE T / ICE 1?",
+   "nutzer",
    ""
   ]
  ],
  "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
  "dashboard": "",
- "bis": "2026-12-22T00:00:00+01:00"
+ "bis": ""
 }
