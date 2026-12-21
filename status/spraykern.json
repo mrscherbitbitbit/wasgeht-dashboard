@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T13:08:00+01:00",
+ "aktualisiert": "2026-12-21T15:38:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
@@ -10,35 +10,25 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "AD060 (Fußring mit 3 Writer-Spots) wird in Blender neu gebacken; Code für Laden, Dauer-Nacht EW49 und Nässe ist drin.",
+ "jetzt": "Entwickler-Build 0.475 läuft (ca. 35 min), danach Tests A–E auf der Quest.",
  "schritte": [
   [
-   "Sicherung 0.474",
+   "Blender: alle Stationen + Fußring neu gebacken",
    "fertig",
-   "12:50"
+   "14:41"
   ],
   [
-   "Himmel EW49 gerendert",
+   "Unity: Einbau AD060",
    "fertig",
-   "12:55"
+   "15:33"
   ],
   [
-   "Code 0.475 eingespielt",
-   "fertig",
-   "13:05"
-  ],
-  [
-   "Blender: Stationen neu backen (ca. 2 h)",
+   "Entwickler-Build 0.475",
    "laeuft",
-   "13:00"
+   "15:37"
   ],
   [
-   "Unity-Einbau + Entwickler-Build",
-   "wartet",
-   ""
-  ],
-  [
-   "Tests A–G bis 20 Uhr",
+   "Tests A–E auf der Quest",
    "wartet",
    ""
   ],
