@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-21T00:55:29+00:00",
+ "gebaut": "2026-12-21T08:34:11+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -286,44 +286,55 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-21T02:02:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-21T09:33:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.473 Metro 0511 auf der Brille, getestet"
+    "0.474 (Prüfauftrag)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Metro 0511 läuft in 0.473 auf der Brille: alle Stationen, T6, Fußring und 7 Tore getestet (98 Fotos). Rückmeldung für Codex liegt fertig. Nächster Schritt 0.474 (Neon, Bildrate, EW5-Decke) wartet auf Martins Wort.",
+   "jetzt": "0.474: Materialien neu aus Blender übertragen, jetzt Einbau in Unity, dann Bau und Tests auf der Quest",
    "schritte": [
     [
-     "0.472 fertig zum Hochladen (startest du)",
-     "nutzer",
-     ""
-    ],
-    [
-     "0.473 auf der Brille, 2 Testläufe, 98 Fotos",
+     "0.473 gesichert (1210 Dateien)",
      "fertig",
-     "01:47"
+     "09:00"
     ],
     [
-     "Rückmeldung Metro0511_AD050_AD059_Unity + ZIP",
+     "Materialfehler gefunden und behoben (alle 12 Pakete)",
      "fertig",
-     "02:00"
+     "09:12"
     ],
     [
-     "0.474: Neon dimmen, Sichtweite EW50, EW5-Decke prüfen",
+     "Decken-Prüfung: Löcher liegen in der Codex-Datei, nicht im Export",
+     "fertig",
+     "09:21"
+    ],
+    [
+     "Einbau in Unity",
+     "laeuft",
+     "09:33"
+    ],
+    [
+     "Entwickler-App 0.474 bauen",
      "wartet",
      ""
     ],
     [
-     "Tester-App 0.473 + Hochladen",
+     "Tests: Farben, Malen, Speichern, Leistung, Sichtweite, Stadt Tag/Nacht",
+     "wartet",
+     ""
+    ],
+    [
+     "Rückmeldung Metro0511_0474 schreiben",
      "wartet",
      ""
     ]
    ],
-   "ziel": "0.462 mit Metro 0511, dann gemeinsames Tester-Update",
+   "ziel": "Auftrag 0.474: technische Prüfung Metro 0511 – kein Upload, Tester-App bleibt",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+   "bis": "2026-12-21T12:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
