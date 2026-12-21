@@ -2,15 +2,15 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-21T10:12:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-21T11:33:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.474 (Prüfauftrag)"
+  "0.474 Entwickler (geprüft)"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Entwickler-App 0.474 ist auf der Quest, Testlauf A (Farben, Leistung, Sichtweite) läuft",
+ "jetzt": "0.474 fertig geprüft: Farben stimmen, Malen und Leistung ok. Rückmeldung liegt bereit, 3 Entscheidungen für Martin",
  "schritte": [
   [
    "Materialfehler behoben (504 Materialien)",
@@ -18,32 +18,27 @@
    "09:12"
   ],
   [
-   "Decken-Löcher: liegen in Codex-Datei",
-   "fertig",
-   "09:21"
-  ],
-  [
    "Entwickler-App 0.474 gebaut und installiert",
    "fertig",
    "10:10"
   ],
   [
-   "Test A: Farben, Leistung, Sichtweite",
-   "laeuft",
-   "10:12"
+   "Tests: Farben, Leistung, Sichtweite, Malen, Speichern, Stadt Tag/Nacht",
+   "fertig",
+   "11:18"
   ],
   [
-   "Test B–D: Malflächen, Stadt Tag/Nacht, Malen + Speichern",
-   "wartet",
-   ""
+   "Rückmeldung Metro0511_0474 + ZIP",
+   "fertig",
+   "11:30"
   ],
   [
-   "Rückmeldung Metro0511_0474 schreiben",
-   "wartet",
+   "Martin: Speichern/Laden, Stadt nur Nacht, eigener Stadt-Himmel",
+   "nutzer",
    ""
   ]
  ],
- "ziel": "Auftrag 0.474: technische Prüfung Metro 0511 – kein Upload, Tester-App bleibt",
+ "ziel": "Auftrag 0.474: technische Prüfung Metro 0511 – kein Upload, Tester-App bleibt 0.472",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-21T12:30:00+01:00"
+ "bis": ""
 }
