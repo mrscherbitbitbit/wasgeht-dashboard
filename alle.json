@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T17:21:59+00:00",
+ "gebaut": "2026-12-22T18:41:00+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -266,50 +266,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-22T15:50:00+01:00",
+   "aktualisiert": "2026-12-22T19:45:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.478 Bau 2 auf der Brille"
+    "0.478 Bau 6"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Glasfarbe bestätigt (vorher/nachher). Test der neuen Funktionen (Malhalle, Polizeiautos, Blackbook, Zugkamera, Zeitraffer) läuft auf der Quest.",
+   "jetzt": "Welt AD062 abgenommen (B2–B5, B8, 7 Tore, 71,5 Bilder/s). Neue Funktionen getestet, 5 Fehler behoben, Bau 6 läuft. Danach Nachtest, Tester-App, Bericht.",
    "schritte": [
     [
-     "Bau 1 + Bau 2 gebaut und auf der Brille",
-     "fertig",
-     "15:11"
-    ],
-    [
-     "Glas vorher/nachher: Farbe auf Scheiben = Lack",
+     "Glas vorher/nachher bestätigt",
      "fertig",
      "15:43"
     ],
     [
-     "Welt AD062 aus Blender fertig (Sektoren, Stadt, Eingang)",
+     "Welt AD062 auf der Quest abgenommen",
      "fertig",
-     "15:17"
+     "17:48"
     ],
     [
-     "Test Bau 2 auf der Quest",
+     "Malhalle, Autos, Blackbook, Zeitraffer, Vorbeifahrt getestet",
+     "fertig",
+     "19:04"
+    ],
+    [
+     "Bau 6 mit Korrekturen",
      "laeuft",
-     "15:46"
+     "19:45"
     ],
     [
-     "Bau 3 mit Welt AD062 + Welt-Abnahme B1–B8",
+     "Nachtest, Tester-App, K1–K7",
      "wartet",
      ""
     ],
     [
-     "Bericht Metro0511_0478 + Codex-Rückmeldung",
+     "Bericht Metro0511_0478 + ZIP",
      "wartet",
      ""
     ]
    ],
    "ziel": "0.478 komplett eingebaut und getestet, Bericht Metro0511_0478",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-22T18:30:00+01:00",
+   "bis": "2026-12-22T23:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
