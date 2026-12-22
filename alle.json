@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T17:11:50+00:00",
+ "gebaut": "2026-12-22T17:19:31+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -187,53 +187,38 @@
    "chat": "Mortal Kopfnuss – Webversion (MK Neuu)",
    "projekt": "Mortal Kopfnuss",
    "link": "https://claude.ai/code/session_018Ru99Lv32wPuwBiDmMHwV1",
-   "aktualisiert": "2026-12-05T02:29:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-22T18:35:00+01:00",
+   "zustand": "fertig",
    "kennzahl": [
-    "Gesamt fertig",
-    "88,5 %"
+    "Komplettpaket",
+    "14 Dateien, 403 MB"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Nichts läuft – wartet auf deine Antwort: Was stört an der Grafik am meisten?",
+   "jetzt": "Komplettes Spiel liegt in Downloads\\Mortal-Kopfnuss-KOMPLETT – bereit zum Weitermachen an anderer Stelle.",
    "schritte": [
     [
-     "Galerie-Bilder neu gerendert (167)",
+     "Quellcode = Online-Stand (byte-gleich geprüft)",
      "fertig",
-     "05.12. 01:13"
+     "22.12. 18:15"
     ],
     [
-     "Fortschritts-Dashboard gebaut",
+     "Komplettpaket auf den PC gelegt",
      "fertig",
-     "05.12. 01:45"
+     "22.12. 18:30"
     ],
     [
-     "Look-Richtung klären",
+     "Quellcode zusätzlich auf GitHub (quelle/kk3d)",
+     "fertig",
+     "22.12. 18:32"
+    ],
+    [
+     "ALLES-VOM-PC-DAZUHOLEN.cmd ausführen",
      "nutzer",
-     "jetzt"
-    ],
-    [
-     "Galerie mit neuem Look veröffentlichen",
-     "wartet",
-     "~20 Min."
-    ],
-    [
-     "Leo comichaft neu einfärben (Meshy)",
-     "wartet",
-     "~1 Std."
-    ],
-    [
-     "Yokozunami: Bauchhaut-Segel reparieren",
-     "wartet",
-     "~1 Std."
-    ],
-    [
-     "Später: Yoko-Extras, Nikos Jackenfleck, nächster Promi",
-     "wartet",
-     "offen"
+     "wenn du willst"
     ]
    ],
-   "ziel": "Grafik, die vom Hocker haut",
+   "ziel": "Weitermachen an anderer Stelle",
    "dashboard": "https://claude.ai/artifact/9eQcaTJAnn46WLAFbVMnFh",
    "datei": "mortal-kopfnuss.json"
   },
