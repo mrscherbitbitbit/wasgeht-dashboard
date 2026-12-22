@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T01:31:47+00:00",
+ "gebaut": "2026-12-22T01:53:13+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -281,7 +281,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-22T01:34:00+01:00",
+   "aktualisiert": "2026-12-22T02:55:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
@@ -289,7 +289,7 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Bau 0.477 läuft (Menü-Atlas, Testprofil, echtes Gehen); Backjump 5/10/15 min in Echtzeit bestanden",
+   "jetzt": "0.477 Bau 2 läuft (Züge-Vormerkung, Halle-51-Menü); Katalog 0.477: Zugkatalog überall 72 Bilder/s ohne Ruckler, saubere Tester-Zugpakete gebaut",
    "schritte": [
     [
      "Backjump 5/10/15 min echt – bestanden",
@@ -297,32 +297,32 @@
      "01:20"
     ],
     [
-     "0.477 Code + Bilder auf dem PC, kompiliert",
+     "Bau 0.477 + Katalog: Menü ohne Ruckler (außer Halle 51)",
      "fertig",
-     "01:32"
+     "02:22"
     ],
     [
-     "Bau 0.477",
+     "22 Tester-Zugpakete ohne TSW gebaut",
+     "fertig",
+     "02:47"
+    ],
+    [
+     "Bau 0.477 (2)",
      "laeuft",
-     "01:33"
+     "02:53"
     ],
     [
-     "Katalog, Rundgang, Gehen, Malen im Testprofil",
-     "wartet",
-     "01:55"
-    ],
-    [
-     "Stresstests S1–S6",
+     "Rundgang, Gehen, Malen, Matrix, Stress",
      "wartet",
      ""
     ],
     [
-     "Tester-App ohne TSW-Texturen",
+     "Tester-App bauen + prüfen",
      "wartet",
      ""
     ],
     [
-     "Bericht Metro0511_Langtest_15h",
+     "Bericht",
      "wartet",
      "15:25"
     ]
