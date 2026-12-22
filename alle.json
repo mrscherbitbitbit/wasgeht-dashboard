@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T04:02:07+00:00",
+ "gebaut": "2026-12-22T06:34:57+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -281,7 +281,7 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-22T05:02:00+01:00",
+   "aktualisiert": "2026-12-22T07:36:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
@@ -289,42 +289,42 @@
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "15-h-Langtest: Tester-Hallen 51–53 repariert (OBB-Rechte), jetzt Geh-Test t477w (9 Stationen, Tore, Fußring) bis ca. 06:35",
+   "jetzt": "Langtest: Fix-Bau 0.477 Bau 3 läuft (Bahnpost-Start im Leeren behoben, Nässe Pflaster) – danach Matrix-, Stress- und Dauertests",
    "schritte": [
     [
-     "Tester-App bauen + prüfen",
-     "wartet",
-     ""
-    ],
-    [
-     "Bericht",
-     "wartet",
-     "15:25"
-    ],
-    [
-     "Tester-App: Hallen 51–53 + Metro-0511-Licht repariert",
+     "Tester-App: Hallen 51–53 + Metro-Licht repariert",
      "fertig",
      "05:00"
     ],
     [
-     "Geh-Test t477w",
-     "laeuft",
-     "05:01"
+     "Geh-Test: Treppen 18/18, Fußring 192/192 Punkte",
+     "fertig",
+     "06:17"
     ],
     [
-     "Profil-, Matrix-, Stress-Tests",
+     "Speichern/Wechselschutz/Zugfarbe 134/134",
+     "fertig",
+     "07:26"
+    ],
+    [
+     "Fix-Bau Bau 3",
+     "laeuft",
+     "07:30"
+    ],
+    [
+     "Matrix, Stress S1–S6, Abend-Schleife",
      "wartet",
      ""
     ],
     [
-     "Bericht + ZIP",
+     "Tester-Bau + Bericht + ZIP",
      "wartet",
      ""
     ]
    ],
    "ziel": "15-h-Langtest bis 15:25: Bauten, Tests, Bericht",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-22T06:40:00+01:00",
+   "bis": "2026-12-22T08:10:00+01:00",
    "datei": "spraykern.json"
   },
   {
