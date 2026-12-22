@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T09:51:42+00:00",
+ "gebaut": "2026-12-22T11:32:24+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -281,50 +281,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-22T10:55:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-22T12:40:00+01:00",
+   "zustand": "fertig",
    "kennzahl": [
     "Version",
     "0.477 Bau 3"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Langtest: Dauerschleife S6 (12 Runden Ort wechseln/malen/laden + 2 Malabende) läuft – danach Aufräumen, Bericht und ZIP bis 15:25",
+   "jetzt": "15-h-Langtest fertig: 7 Fehler gefunden und behoben, Bericht + ZIP in Level_Werkstatt\\Rueckmeldung\\Metro0511_Langtest_15h – Brille bereit, Testprofil aus",
    "schritte": [
-    [
-     "Speichern/Wechselschutz/Zugfarbe 134/134",
-     "fertig",
-     "07:26"
-    ],
     [
      "Bau 3: Bahnpost-Start + Nässe behoben",
      "fertig",
      "07:57"
     ],
     [
-     "Matrix 30/42 auf Quest, Stress S1–S5",
-     "fertig",
-     "10:15"
-    ],
-    [
-     "Tester Bau 3 installiert, Hallen + Bahnpost ✔",
+     "Tester Bau 3 geprüft",
      "fertig",
      "10:45"
     ],
     [
-     "Dauerschleife S6 + Malabende",
-     "laeuft",
-     "10:51"
+     "Dauerschleife S6 + Malabend",
+     "fertig",
+     "12:07"
     ],
     [
-     "Aufräumen + Bericht + ZIP",
-     "wartet",
+     "Einstellungen zurück, Testprofil aus",
+     "fertig",
+     "12:28"
+    ],
+    [
+     "Bericht + ZIP auf der Platte",
+     "fertig",
+     "12:38"
+    ],
+    [
+     "Brillenliste anspielen",
+     "nutzer",
      ""
     ]
    ],
    "ziel": "15-h-Langtest bis 15:25: Bauten, Tests, Bericht",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-22T12:30:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
