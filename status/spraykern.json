@@ -2,43 +2,48 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-22T14:24:00+01:00",
+ "aktualisiert": "2026-12-22T15:50:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.478 Bau 2"
+  "0.478 Bau 2 auf der Brille"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Bau 1 (Glas, Projektor) fertig auf der Brille; Bau 2 (Malhalle, Polizeiautos, Blackbook, Zugkamera) wird kompiliert.",
+ "jetzt": "Glasfarbe bestätigt (vorher/nachher). Test der neuen Funktionen (Malhalle, Polizeiautos, Blackbook, Zugkamera, Zeitraffer) läuft auf der Quest.",
  "schritte": [
   [
-   "Bau 1: Glas, Projektor, Nullkammer-Sicht",
+   "Bau 1 + Bau 2 gebaut und auf der Brille",
    "fertig",
-   "14:14"
+   "15:11"
   ],
   [
-   "Welt AD062 in Blender (Sektor 7 von 11)",
+   "Glas vorher/nachher: Farbe auf Scheiben = Lack",
+   "fertig",
+   "15:43"
+  ],
+  [
+   "Welt AD062 aus Blender fertig (Sektoren, Stadt, Eingang)",
+   "fertig",
+   "15:17"
+  ],
+  [
+   "Test Bau 2 auf der Quest",
    "laeuft",
-   "14:24"
+   "15:46"
   ],
   [
-   "Bau 2: Malhalle, Blackbook, Zugkamera, Zeitraffer",
-   "laeuft",
-   "14:24"
-  ],
-  [
-   "Tests auf der Quest (Glas vorher/nachher, Bau 2)",
+   "Bau 3 mit Welt AD062 + Welt-Abnahme B1–B8",
    "wartet",
    ""
   ],
   [
-   "Bericht Metro0511_0478",
+   "Bericht Metro0511_0478 + Codex-Rückmeldung",
    "wartet",
    ""
   ]
  ],
  "ziel": "0.478 komplett eingebaut und getestet, Bericht Metro0511_0478",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-22T17:30:00+01:00"
+ "bis": "2026-12-22T18:30:00+01:00"
 }
