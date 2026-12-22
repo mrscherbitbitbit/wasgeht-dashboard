@@ -2,43 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-22T00:45:00+01:00",
+ "aktualisiert": "2026-12-22T01:34:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
-  "Langtest 15 h",
-  "läuft seit 00:25"
+  "Version",
+  "0.477 im Bau"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Langtest: Echtzeit-Backjump-Test auf der Brille, Bau 0.477 (Menü schneller) vorbereitet, saubere Tester-Zugbilder in Blender",
+ "jetzt": "Bau 0.477 läuft (Menü-Atlas, Testprofil, echtes Gehen); Backjump 5/10/15 min in Echtzeit bestanden",
  "schritte": [
   [
-   "Sicherung Bau 3 + Tester 0.472",
+   "Backjump 5/10/15 min echt – bestanden",
    "fertig",
-   "00:28"
+   "01:20"
   ],
   [
-   "Backjump 5/10/15 min echt",
-   "laeuft",
-   "00:30"
-  ],
-  [
-   "0.477 Code: Zugatlas, Schrift-Vorrat, HIER-Marke, Testprofil",
+   "0.477 Code + Bilder auf dem PC, kompiliert",
    "fertig",
-   "00:45"
+   "01:32"
   ],
   [
-   "Tester-Züge ohne TSW-Texturen (Blender)",
+   "Bau 0.477",
    "laeuft",
-   "00:42"
+   "01:33"
   ],
   [
-   "0.477 bauen + Katalog-Lauf",
+   "Katalog, Rundgang, Gehen, Malen im Testprofil",
    "wartet",
-   "01:25"
+   "01:55"
   ],
   [
-   "Stresstests S1–S6, Laufwege, Matrix",
+   "Stresstests S1–S6",
+   "wartet",
+   ""
+  ],
+  [
+   "Tester-App ohne TSW-Texturen",
    "wartet",
    ""
   ],
