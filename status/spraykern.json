@@ -2,53 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-22T13:40:00+01:00",
+ "aktualisiert": "2026-12-22T14:24:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.478 in Arbeit"
+  "0.478 Bau 2"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.478: Glas-Vorher-Test auf der Brille, Welt AD062 wird in Blender neu gebacken",
+ "jetzt": "Bau 1 (Glas, Projektor) fertig auf der Brille; Bau 2 (Malhalle, Polizeiautos, Blackbook, Zugkamera) wird kompiliert.",
  "schritte": [
   [
-   "15-h-Langtest 0.477 fertig",
+   "Bau 1: Glas, Projektor, Nullkammer-Sicht",
    "fertig",
-   "12:20"
+   "14:14"
   ],
   [
-   "Auftrag 0.478 gelesen, Sicherung 0.477",
-   "fertig",
-   "13:15"
-  ],
-  [
-   "Glasfarbe: Vorher-Fotos auf der Quest",
+   "Welt AD062 in Blender (Sektor 7 von 11)",
    "laeuft",
-   "13:40"
+   "14:24"
   ],
   [
-   "Welt AD062: 12 Sektoren backen, EW50, Stadt",
+   "Bau 2: Malhalle, Blackbook, Zugkamera, Zeitraffer",
    "laeuft",
-   "13:40"
+   "14:24"
   ],
   [
-   "Glas einbauen, Bau 1",
+   "Tests auf der Quest (Glas vorher/nachher, Bau 2)",
    "wartet",
    ""
   ],
   [
-   "Menü, Projektor, Zeitraffer, Malhalle, Zugkamera",
-   "wartet",
-   ""
-  ],
-  [
-   "Tests, Tester-App, Bericht",
+   "Bericht Metro0511_0478",
    "wartet",
    ""
   ]
  ],
  "ziel": "0.478 komplett eingebaut und getestet, Bericht Metro0511_0478",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-22T16:30:00+01:00"
+ "bis": "2026-12-22T17:30:00+01:00"
 }
