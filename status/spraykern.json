@@ -2,7 +2,7 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-22T02:55:00+01:00",
+ "aktualisiert": "2026-12-22T05:02:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
@@ -10,33 +10,8 @@
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.477 Bau 2 läuft (Züge-Vormerkung, Halle-51-Menü); Katalog 0.477: Zugkatalog überall 72 Bilder/s ohne Ruckler, saubere Tester-Zugpakete gebaut",
+ "jetzt": "15-h-Langtest: Tester-Hallen 51–53 repariert (OBB-Rechte), jetzt Geh-Test t477w (9 Stationen, Tore, Fußring) bis ca. 06:35",
  "schritte": [
-  [
-   "Backjump 5/10/15 min echt – bestanden",
-   "fertig",
-   "01:20"
-  ],
-  [
-   "Bau 0.477 + Katalog: Menü ohne Ruckler (außer Halle 51)",
-   "fertig",
-   "02:22"
-  ],
-  [
-   "22 Tester-Zugpakete ohne TSW gebaut",
-   "fertig",
-   "02:47"
-  ],
-  [
-   "Bau 0.477 (2)",
-   "laeuft",
-   "02:53"
-  ],
-  [
-   "Rundgang, Gehen, Malen, Matrix, Stress",
-   "wartet",
-   ""
-  ],
   [
    "Tester-App bauen + prüfen",
    "wartet",
@@ -46,9 +21,29 @@
    "Bericht",
    "wartet",
    "15:25"
+  ],
+  [
+   "Tester-App: Hallen 51–53 + Metro-0511-Licht repariert",
+   "fertig",
+   "05:00"
+  ],
+  [
+   "Geh-Test t477w",
+   "laeuft",
+   "05:01"
+  ],
+  [
+   "Profil-, Matrix-, Stress-Tests",
+   "wartet",
+   ""
+  ],
+  [
+   "Bericht + ZIP",
+   "wartet",
+   ""
   ]
  ],
  "ziel": "15-h-Langtest bis 15:25: Bauten, Tests, Bericht",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-22T15:25:00+01:00"
+ "bis": "2026-12-22T06:40:00+01:00"
 }
