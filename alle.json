@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T18:41:00+00:00",
+ "gebaut": "2026-12-22T19:54:19+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -266,43 +266,38 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-22T19:45:00+01:00",
+   "aktualisiert": "2026-12-22T20:54:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.478 Bau 6"
+    "0.478 Bau 7"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Welt AD062 abgenommen (B2–B5, B8, 7 Tore, 71,5 Bilder/s). Neue Funktionen getestet, 5 Fehler behoben, Bau 6 läuft. Danach Nachtest, Tester-App, Bericht.",
+   "jetzt": "Bau 7 läuft: Video-Farbstreifen behoben, Speichern schneller im Test, danach Nachtest und Tester-App.",
    "schritte": [
     [
-     "Glas vorher/nachher bestätigt",
+     "Bau 6 getestet (Malhalle, 13 Polizeiautos, Vorbeifahrt)",
      "fertig",
-     "15:43"
+     "20:39"
     ],
     [
-     "Welt AD062 auf der Quest abgenommen",
+     "Tester-App 0.478 gebaut und installiert",
      "fertig",
-     "17:48"
+     "20:52"
     ],
     [
-     "Malhalle, Autos, Blackbook, Zeitraffer, Vorbeifahrt getestet",
-     "fertig",
-     "19:04"
-    ],
-    [
-     "Bau 6 mit Korrekturen",
+     "Bau 7 (Video-Farbe, Speichern, Vorbeifahrt-Start)",
      "laeuft",
-     "19:45"
+     "20:54"
     ],
     [
-     "Nachtest, Tester-App, K1–K7",
+     "Nachtest Bau 7, Tester-App-Test",
      "wartet",
      ""
     ],
     [
-     "Bericht Metro0511_0478 + ZIP",
+     "Bericht und ZIP für Martin",
      "wartet",
      ""
     ]
