@@ -2,48 +2,48 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-22T07:36:00+01:00",
+ "aktualisiert": "2026-12-22T10:55:00+01:00",
  "zustand": "laeuft",
  "kennzahl": [
   "Version",
-  "0.477 im Bau"
+  "0.477 Bau 3"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Langtest: Fix-Bau 0.477 Bau 3 läuft (Bahnpost-Start im Leeren behoben, Nässe Pflaster) – danach Matrix-, Stress- und Dauertests",
+ "jetzt": "Langtest: Dauerschleife S6 (12 Runden Ort wechseln/malen/laden + 2 Malabende) läuft – danach Aufräumen, Bericht und ZIP bis 15:25",
  "schritte": [
-  [
-   "Tester-App: Hallen 51–53 + Metro-Licht repariert",
-   "fertig",
-   "05:00"
-  ],
-  [
-   "Geh-Test: Treppen 18/18, Fußring 192/192 Punkte",
-   "fertig",
-   "06:17"
-  ],
   [
    "Speichern/Wechselschutz/Zugfarbe 134/134",
    "fertig",
    "07:26"
   ],
   [
-   "Fix-Bau Bau 3",
+   "Bau 3: Bahnpost-Start + Nässe behoben",
+   "fertig",
+   "07:57"
+  ],
+  [
+   "Matrix 30/42 auf Quest, Stress S1–S5",
+   "fertig",
+   "10:15"
+  ],
+  [
+   "Tester Bau 3 installiert, Hallen + Bahnpost ✔",
+   "fertig",
+   "10:45"
+  ],
+  [
+   "Dauerschleife S6 + Malabende",
    "laeuft",
-   "07:30"
+   "10:51"
   ],
   [
-   "Matrix, Stress S1–S6, Abend-Schleife",
-   "wartet",
-   ""
-  ],
-  [
-   "Tester-Bau + Bericht + ZIP",
+   "Aufräumen + Bericht + ZIP",
    "wartet",
    ""
   ]
  ],
  "ziel": "15-h-Langtest bis 15:25: Bauten, Tests, Bericht",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-22T08:10:00+01:00"
+ "bis": "2026-12-22T12:30:00+01:00"
 }
