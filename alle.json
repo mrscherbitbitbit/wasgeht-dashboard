@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T17:19:31+00:00",
+ "gebaut": "2026-12-22T17:21:59+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -191,7 +191,7 @@
    "zustand": "fertig",
    "kennzahl": [
     "Komplettpaket",
-    "14 Dateien, 403 MB"
+    "14 Dateien, 346 MB"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
@@ -226,15 +226,15 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-22T18:11:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-22T18:21:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Freigegeben",
-    "74 von 80"
+    "74 von 80 (6 nachgebessert)"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Letzte 5 Züge (Hamburg 490, DT5, 425, 628, 143) werden nach Fotos nachgebessert; Doppelstock ist schon neu geliefert.",
+   "jetzt": "Alle 6 offenen Züge nachgebessert und auf dem PC. Martin startet Zugserie_v21_starten.cmd.",
    "schritte": [
     [
      "Serie gelaufen: 74 von 80 freigegeben",
@@ -242,14 +242,9 @@
      "17:44"
     ],
     [
-     "Doppelstock: zu viele Dreiecke behoben, geliefert",
+     "Doppelstock, 628, DT5, 490, 143, 425 nachgebessert und geliefert",
      "fertig",
-     "18:05"
-    ],
-    [
-     "490, DT5, 425, 628, 143 nachbessern",
-     "laeuft",
-     ""
+     "18:21"
     ],
     [
      "Zugserie_v21_starten.cmd starten",
@@ -264,7 +259,7 @@
    ],
    "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
    "dashboard": "",
-   "bis": "2026-12-22T20:30:00+01:00",
+   "bis": "",
    "datei": "spraykern-zugbau.json"
   },
   {
