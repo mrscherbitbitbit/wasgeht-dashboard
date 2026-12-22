@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-22T21:26:43+00:00",
+ "gebaut": "2026-12-22T22:07:43+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -266,45 +266,40 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-22T22:27:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-22T23:07:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
-    "0.478 Bau 8"
+    "0.478 Bau 8 fertig"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Bau 8 (Video-Farbe) wird geprüft, danach Tester-App bauen und testen, dann Bericht.",
+   "jetzt": "0.478 fertig, beide Apps installiert. Bericht und ZIP liegen in Rueckmeldung/Metro0511_0478. Offen sind nur Handtests (Brillenliste).",
    "schritte": [
     [
-     "Bau 7 getestet: Speichern 0,3 s, zwei Stände über Neustart, Vorbeifahrt-Start",
+     "Bau 8: Video-Farbe richtig, kein grüner Streifen",
      "fertig",
-     "21:41"
+     "22:36"
     ],
     [
-     "Bau 8 gebaut (Video-Farbebene)",
+     "Tester-App 0.478 gebaut, installiert, Test bestanden",
      "fertig",
-     "22:25"
+     "23:01"
     ],
     [
-     "Videotest Bau 8",
-     "laeuft",
-     "22:27"
+     "Bericht + geprüfte ZIP abgelegt",
+     "fertig",
+     "23:07"
     ],
     [
-     "Tester-App bauen und testen",
-     "wartet",
-     ""
-    ],
-    [
-     "Bericht und ZIP für Martin",
-     "wartet",
+     "Handtests laut Brillenliste",
+     "nutzer",
      ""
     ]
    ],
    "ziel": "0.478 komplett eingebaut und getestet, Bericht Metro0511_0478",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-22T23:50:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
