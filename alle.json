@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-23T10:45:52+00:00",
+ "gebaut": "2026-12-23T12:40:12+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -266,49 +266,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-23T11:52:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-23T13:40:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.479 Bau 2 wird gebaut"
+    "0.479 Bau 4 auf der Quest"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Quest nicht erreichbar – bitte einschalten, ins WLAN, ans Kabel. Bau 2 (Speicherschutz + Menü Nachtschicht) läuft.",
+   "jetzt": "Bau 4 installiert – Speicherschutz-Test im Testprofil läuft, danach Menü Nachtschicht",
    "schritte": [
     [
-     "Speicherschutz eingebaut, Bau 1 fertig",
+     "Speicherschutz + Menü Nachtschicht gebaut (Bau 4)",
      "fertig",
-     "11:37"
+     "13:29"
     ],
     [
-     "Quest aufwecken / verbinden",
-     "nutzer",
-     "11:38"
+     "Quest wieder da, Bau 4 installiert",
+     "fertig",
+     "13:37"
     ],
     [
-     "Menü Nachtschicht nach Entwurf",
+     "Test Speicherschutz (t479a)",
      "laeuft",
-     "11:42"
+     "13:40"
     ],
     [
-     "Bau 2",
-     "laeuft",
-     "11:47"
-    ],
-    [
-     "Fehlertests auf der Quest",
+     "Test Menü Nachtschicht (t479m)",
      "wartet",
      ""
     ],
     [
-     "Abnahme + Bericht",
+     "K1–K7, Mischbetrieb 2 h",
+     "wartet",
+     ""
+    ],
+    [
+     "Bericht",
      "wartet",
      ""
     ]
    ],
    "ziel": "0.479 Nachtschicht Speicherschutz – kein Writer verliert sein Piece",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
+   "bis": "2026-12-23T14:40:00+01:00",
    "datei": "spraykern.json"
   },
   {
