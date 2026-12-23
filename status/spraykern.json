@@ -2,38 +2,43 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-22T23:07:00+01:00",
- "zustand": "wartet_auf_dich",
+ "aktualisiert": "2026-12-23T02:28:00+01:00",
+ "zustand": "laeuft",
  "kennzahl": [
-  "Version",
-  "0.478 Bau 8 fertig"
+  "Nacht 0511",
+  "Bau 9 läuft"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "0.478 fertig, beide Apps installiert. Bericht und ZIP liegen in Rueckmeldung/Metro0511_0478. Offen sind nur Handtests (Brillenliste).",
+ "jetzt": "Nachtschicht mit Codex: neues Menü 0511 und sicherer Ladepfad, nur Entwickler-App und Testprofil.",
  "schritte": [
   [
-   "Bau 8: Video-Farbe richtig, kein grüner Streifen",
+   "Grundmessung K1–K7 Bau 8",
    "fertig",
-   "22:36"
+   "02:14"
   ],
   [
-   "Tester-App 0.478 gebaut, installiert, Test bestanden",
+   "Menü 0511 nach Codex-Tafel + Ladepfad eingebaut",
    "fertig",
-   "23:01"
+   "02:24"
   ],
   [
-   "Bericht + geprüfte ZIP abgelegt",
-   "fertig",
-   "23:07"
+   "Bau 9 Entwickler",
+   "laeuft",
+   "02:25"
   ],
   [
-   "Handtests laut Brillenliste",
-   "nutzer",
+   "Menü- und Ladetests im Testprofil",
+   "wartet",
    ""
+  ],
+  [
+   "Morgenbericht",
+   "wartet",
+   "bis 10:00"
   ]
  ],
  "ziel": "0.478 komplett eingebaut und getestet, Bericht Metro0511_0478",
  "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": ""
+ "bis": "2026-12-23T10:00:00+01:00"
 }
