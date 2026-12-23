@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-23T18:09:05+00:00",
+ "gebaut": "2026-12-23T18:45:09+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -271,15 +271,15 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-23T19:09:00+01:00",
-   "zustand": "pause",
+   "aktualisiert": "2026-12-23T19:52:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Version",
-    "0.479 Bau 6 auf der Quest"
+    "0.479 Entwickler + Tester gebaut"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Tests für Martins Spielabend beendet. Brille frei, Testprofil aus, Briefkasten frei. Offene Prüfungen sind notiert.",
+   "jetzt": "Tester-App 0.479 gebaut (gleicher Stand wie Entwickler-App Bau 6). Hochladen: VMN_0479_ALPHA_hochladen.cmd doppelklicken.",
    "schritte": [
     [
      "Speicherschutz + Menü Nachtschicht gebaut (Bau 4)",
