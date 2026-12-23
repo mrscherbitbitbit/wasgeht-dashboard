@@ -2,38 +2,38 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-23T11:04:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-23T11:52:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Version",
-  "0.479 Bau 1 wird gebaut"
+  "0.479 Bau 2 wird gebaut"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Speicherschutz F1–F8 eingebaut, übersetzt ohne Fehler – Entwickler-Bau 1 läuft, danach Fehlertests im Testprofil",
+ "jetzt": "Quest nicht erreichbar – bitte einschalten, ins WLAN, ans Kabel. Bau 2 (Speicherschutz + Menü Nachtschicht) läuft.",
  "schritte": [
   [
-   "Auftrag + Prüfbericht + Entwurf gelesen",
+   "Speicherschutz eingebaut, Bau 1 fertig",
    "fertig",
-   "10:55"
+   "11:37"
   ],
   [
-   "Speicherschutz (neue Stände, prüfen vor Leeren, 50/50)",
-   "fertig",
-   "11:02"
-  ],
-  [
-   "Bau 1 (Entwickler-App)",
-   "laeuft",
-   "11:04"
-  ],
-  [
-   "Fehlertests auf der Quest",
-   "wartet",
-   ""
+   "Quest aufwecken / verbinden",
+   "nutzer",
+   "11:38"
   ],
   [
    "Menü Nachtschicht nach Entwurf",
+   "laeuft",
+   "11:42"
+  ],
+  [
+   "Bau 2",
+   "laeuft",
+   "11:47"
+  ],
+  [
+   "Fehlertests auf der Quest",
    "wartet",
    ""
   ],
@@ -44,6 +44,5 @@
   ]
  ],
  "ziel": "0.479 Nachtschicht Speicherschutz – kein Writer verliert sein Piece",
- "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
- "bis": "2026-12-23T11:25:00+01:00"
+ "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB"
 }
