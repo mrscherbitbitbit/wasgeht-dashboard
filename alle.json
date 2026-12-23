@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-23T01:25:54+00:00",
+ "gebaut": "2026-12-23T05:55:18+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -266,45 +266,45 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-23T02:28:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-23T06:56:00+01:00",
+   "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Nacht 0511",
-    "Bau 9 läuft"
+    "Bau 12 fertig"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nachtschicht mit Codex: neues Menü 0511 und sicherer Ladepfad, nur Entwickler-App und Testprofil.",
+   "jetzt": "Nachtschicht fertig: neues Menü 0511 (schaltbar) und sicherer Ladepfad in der Entwickler-App, Bericht liegt im Nachtordner.",
    "schritte": [
     [
-     "Grundmessung K1–K7 Bau 8",
+     "Menü 0511 nach Codex-Tafel, Netzplan räumlich",
      "fertig",
-     "02:14"
+     "05:54"
     ],
     [
-     "Menü 0511 nach Codex-Tafel + Ladepfad eingebaut",
+     "Tests auf der Quest im Testprofil",
      "fertig",
-     "02:24"
+     "06:10"
     ],
     [
-     "Bau 9 Entwickler",
-     "laeuft",
-     "02:25"
-    ],
-    [
-     "Menü- und Ladetests im Testprofil",
-     "wartet",
-     ""
+     "K1–K7 Bau 12",
+     "fertig",
+     "06:43"
     ],
     [
      "Morgenbericht",
-     "wartet",
-     "bis 10:00"
+     "fertig",
+     "06:55"
+    ],
+    [
+     "Anspielen von Hand",
+     "nutzer",
+     ""
     ]
    ],
    "ziel": "0.478 komplett eingebaut und getestet, Bericht Metro0511_0478",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-23T10:00:00+01:00",
+   "bis": "",
    "datei": "spraykern.json"
   },
   {
