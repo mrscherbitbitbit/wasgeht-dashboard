@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-23T17:21:59+00:00",
+ "gebaut": "2026-12-23T18:09:05+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -271,15 +271,15 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-23T18:32:00+01:00",
-   "zustand": "laeuft",
+   "aktualisiert": "2026-12-23T19:09:00+01:00",
+   "zustand": "pause",
    "kennzahl": [
     "Version",
     "0.479 Bau 6 auf der Quest"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "K1–K7 bei 71,8 Bilder/s (außer Halle 51, liegt an der Halle), Bestand wie 0.476. Jetzt Wiederholung aller 0.478-Läufe, danach 2-h-Mischtest.",
+   "jetzt": "Tests für Martins Spielabend beendet. Brille frei, Testprofil aus, Briefkasten frei. Offene Prüfungen sind notiert.",
    "schritte": [
     [
      "Speicherschutz + Menü Nachtschicht gebaut (Bau 4)",
@@ -314,7 +314,6 @@
    ],
    "ziel": "0.479 Nachtschicht Speicherschutz – kein Writer verliert sein Piece",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-24T02:00:00+01:00",
    "datei": "spraykern.json"
   },
   {
