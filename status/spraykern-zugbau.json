@@ -2,25 +2,30 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-22T18:21:00+01:00",
+ "aktualisiert": "2026-12-23T16:27:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Freigegeben",
-  "74 von 80 (6 nachgebessert)"
+  "78 von 80"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Alle 6 offenen Züge nachgebessert und auf dem PC. Martin startet Zugserie_v21_starten.cmd.",
+ "jetzt": "Fronten aller Züge mit ihren Vorversionen verglichen; 2 Fehler gefunden und behoben (628, Doppelstock). Martin startet Zugserie_v21_starten.cmd.",
  "schritte": [
   [
-   "Serie gelaufen: 74 von 80 freigegeben",
+   "Serie: 78 von 80 freigegeben",
    "fertig",
-   "17:44"
+   "23.12."
   ],
   [
-   "Doppelstock, 628, DT5, 490, 143, 425 nachgebessert und geliefert",
+   "Versionsvergleich aller Fronten (72 Züge)",
    "fertig",
-   "18:21"
+   "16:00"
+  ],
+  [
+   "628 und Doppelstock korrigiert und geliefert",
+   "fertig",
+   "16:25"
   ],
   [
    "Zugserie_v21_starten.cmd starten",
