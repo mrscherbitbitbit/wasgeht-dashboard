@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-23T05:55:18+00:00",
+ "gebaut": "2026-12-23T10:05:04+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -266,45 +266,50 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-23T06:56:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-23T11:04:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
-    "Nacht 0511",
-    "Bau 12 fertig"
+    "Version",
+    "0.479 Bau 1 wird gebaut"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Nachtschicht fertig: neues Menü 0511 (schaltbar) und sicherer Ladepfad in der Entwickler-App, Bericht liegt im Nachtordner.",
+   "jetzt": "Speicherschutz F1–F8 eingebaut, übersetzt ohne Fehler – Entwickler-Bau 1 läuft, danach Fehlertests im Testprofil",
    "schritte": [
     [
-     "Menü 0511 nach Codex-Tafel, Netzplan räumlich",
+     "Auftrag + Prüfbericht + Entwurf gelesen",
      "fertig",
-     "05:54"
+     "10:55"
     ],
     [
-     "Tests auf der Quest im Testprofil",
+     "Speicherschutz (neue Stände, prüfen vor Leeren, 50/50)",
      "fertig",
-     "06:10"
+     "11:02"
     ],
     [
-     "K1–K7 Bau 12",
-     "fertig",
-     "06:43"
+     "Bau 1 (Entwickler-App)",
+     "laeuft",
+     "11:04"
     ],
     [
-     "Morgenbericht",
-     "fertig",
-     "06:55"
+     "Fehlertests auf der Quest",
+     "wartet",
+     ""
     ],
     [
-     "Anspielen von Hand",
-     "nutzer",
+     "Menü Nachtschicht nach Entwurf",
+     "wartet",
+     ""
+    ],
+    [
+     "Abnahme + Bericht",
+     "wartet",
      ""
     ]
    ],
-   "ziel": "0.478 komplett eingebaut und getestet, Bericht Metro0511_0478",
+   "ziel": "0.479 Nachtschicht Speicherschutz – kein Writer verliert sein Piece",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "",
+   "bis": "2026-12-23T11:25:00+01:00",
    "datei": "spraykern.json"
   },
   {
