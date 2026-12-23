@@ -2,44 +2,29 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-23T19:52:00+01:00",
+ "aktualisiert": "2026-12-24T00:00:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Version",
-  "0.479 Entwickler + Tester gebaut"
+  "Stand",
+  "Menü 0511 als Klick-Seite fertig"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Tester-App 0.479 gebaut (gleicher Stand wie Entwickler-App Bau 6). Hochladen: VMN_0479_ALPHA_hochladen.cmd doppelklicken.",
+ "jetzt": "Klick-Seite mit 56 echten Quest-Bildern steht – wartet auf Martins Kommentare. Codex hat Unity und Quest.",
  "schritte": [
   [
-   "Speicherschutz + Menü Nachtschicht gebaut (Bau 4)",
+   "0.479 Entwickler + Tester gebaut, hochgeladen",
    "fertig",
-   "13:29"
+   "23.12. 21:38"
   ],
   [
-   "Quest wieder da, Bau 4 installiert",
+   "Menü 0511 zum Durchklicken (mit Kommentaren)",
    "fertig",
-   "13:37"
+   "24.12. 00:00"
   ],
   [
-   "Test Speicherschutz (t479a)",
-   "laeuft",
-   "13:40"
-  ],
-  [
-   "Test Menü Nachtschicht (t479m)",
-   "wartet",
-   ""
-  ],
-  [
-   "K1–K7, Mischbetrieb 2 h",
-   "wartet",
-   ""
-  ],
-  [
-   "Bericht",
-   "wartet",
+   "Martin klickt durch und schreibt Wünsche",
+   "nutzer",
    ""
   ]
  ],
