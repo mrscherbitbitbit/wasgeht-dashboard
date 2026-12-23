@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-23T14:39:40+00:00",
+ "gebaut": "2026-12-23T15:34:54+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -226,7 +226,7 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-23T16:27:00+01:00",
+   "aktualisiert": "2026-12-23T15:39:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Freigegeben",
@@ -244,12 +244,12 @@
     [
      "Versionsvergleich aller Fronten (72 Züge)",
      "fertig",
-     "16:00"
+     "15:20"
     ],
     [
      "628 und Doppelstock korrigiert und geliefert",
      "fertig",
-     "16:25"
+     "15:38"
     ],
     [
      "Zugserie_v21_starten.cmd starten",
@@ -271,15 +271,15 @@
    "chat": "SprayKern – Regie",
    "projekt": "SprayKern",
    "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
-   "aktualisiert": "2026-12-23T14:45:00+01:00",
+   "aktualisiert": "2026-12-23T16:35:00+01:00",
    "zustand": "laeuft",
    "kennzahl": [
     "Version",
-    "0.479 Bau 5 wird gebaut"
+    "0.479 Bau 6 auf der Quest"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Quest-Test Speicherschutz ausgewertet: 1 Fehler gefunden und behoben (Index-Probe), Bau 5 läuft, dann Nachtest.",
+   "jetzt": "Speicherschutz auf der Quest bestanden (2 Fehler gefunden und behoben), Menü fotografiert, 378 Wände abgeglichen. Jetzt Leistung K1–K7, dann Bestand und 2-h-Mischtest.",
    "schritte": [
     [
      "Speicherschutz + Menü Nachtschicht gebaut (Bau 4)",
@@ -314,7 +314,7 @@
    ],
    "ziel": "0.479 Nachtschicht Speicherschutz – kein Writer verliert sein Piece",
    "dashboard": "https://claude.ai/artifact/Ehf1dN8U7eZ3jbd2gRS8jB",
-   "bis": "2026-12-23T15:45:00+01:00",
+   "bis": "2026-12-24T01:30:00+01:00",
    "datei": "spraykern.json"
   },
   {
