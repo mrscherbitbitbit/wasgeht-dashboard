@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-24T20:38:34+00:00",
+ "gebaut": "2026-12-24T23:25:16+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -50,35 +50,35 @@
    "chat": "Junky Island – Regie",
    "projekt": "Junky Island",
    "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
-   "aktualisiert": "2026-12-24T20:07:00+01:00",
+   "aktualisiert": "2026-12-25T00:28:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Werkstatt-Runden",
-    "10 von 10"
+    "24 in zwei Serien"
    ],
    "wecker": "kein Wecker",
    "wecker_zeit": "",
-   "jetzt": "Werkstatt-Auftrag fertig: 10 Runden an einer getrennten Kopie, alle Lösungsläufe grün. Original 0.4.56 unberührt, nichts veröffentlicht. Bericht mit Vorher-Nachher-Bildern liegt im Chat.",
+   "jetzt": "Zweite Werkstatt-Serie fertig: 14 weitere Runden an der getrennten Kopie, alle Lösungsläufe grün, elf Blindtests. Original 0.4.56 unberührt, nichts veröffentlicht. Bericht mit Vorher-Nachher-Bildern liegt im Chat.",
    "schritte": [
     [
-     "Sicherung, Einarbeitung, zwei Blindtests am Original",
+     "Serie 1: zehn Runden (Bedienung, Bild, Leistung, Handy)",
      "fertig",
      "24.12."
     ],
     [
-     "Runde 1–8: Bedienung, Bild, gemalte Teile, Leistung, Handy",
+     "Serie 2, Runde 11–19: Hinweise, Reisekarten, Kantenlicht, Mess-Tests",
      "fertig",
      "24.12."
     ],
     [
-     "Runde 9: zwei neue Blindtests, Korrekturen",
+     "Runde 20–21: gemalte Nahbilder für Schlüsselmomente",
      "fertig",
-     "20:00"
+     "24.12."
     ],
     [
-     "Runde 10: Probe für Akt 6",
+     "Runde 22–24: Blindtests Akt 1 und Akt 3 ausgewertet",
      "fertig",
-     "19:15"
+     "00:25"
     ],
     [
      "Bericht lesen, dann: Vorschau im Netz ja/nein",
@@ -87,6 +87,11 @@
     ],
     [
      "Anspielen und Übernahme entscheiden",
+     "nutzer",
+     "wartet auf dich"
+    ],
+    [
+     "Akt 1: Ketten kürzen lassen ja/nein",
      "nutzer",
      "wartet auf dich"
     ],
