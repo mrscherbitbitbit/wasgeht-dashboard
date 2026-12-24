@@ -2,30 +2,25 @@
  "chat": "Mortal Kopfnuss – Webversion (MK Neuu)",
  "projekt": "Mortal Kopfnuss",
  "link": "https://claude.ai/code/session_018Ru99Lv32wPuwBiDmMHwV1",
- "aktualisiert": "2026-12-24T20:19:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-24T21:39:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Komplettpaket",
-  "14 Dateien, 346 MB"
+  "Kämpfer",
+  "4 (1 neu)"
  ],
  "wecker": "keiner",
  "wecker_zeit": "",
- "jetzt": "Zweite große Verbesserungsrunde in der Arbeitskopie, live bleibt unverändert.",
+ "jetzt": "Runde 2 ist fertig. Wartet auf dein Anspielen; live ist unverändert.",
  "schritte": [
   [
-   "Neue Fassung 1 fertig, private Vorschau",
-   "fertig",
-   "18:22"
-  ],
-  [
    "Neuer Kämpfer, Mimik, neue Spielmodi",
-   "laeuft",
-   ""
+   "fertig",
+   "21:00"
   ],
   [
-   "Prüfen und Vorschau aktualisieren",
-   "wartet",
-   ""
+   "Zweite Prüfung, Fehler behoben, Vorschau aktualisiert",
+   "fertig",
+   "21:38"
   ],
   [
    "Anspielen und Freigabe für live",
@@ -33,7 +28,6 @@
    ""
   ]
  ],
- "ziel": "Weitermachen an anderer Stelle",
- "dashboard": "https://claude.ai/artifact/9eQcaTJAnn46WLAFbVMnFh",
- "bis": "2026-12-24T22:00:00+01:00"
+ "ziel": "Neue Fassung live stellen",
+ "dashboard": "https://claude.ai/artifact/9eQcaTJAnn46WLAFbVMnFh"
 }
