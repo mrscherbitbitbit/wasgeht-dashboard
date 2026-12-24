@@ -2,40 +2,50 @@
  "chat": "Junky Island – Regie",
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
- "aktualisiert": "2026-12-17T18:12:00+01:00",
+ "aktualisiert": "2026-12-24T20:07:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Junky-Version",
-  "0.4.56"
+  "Werkstatt-Runden",
+  "10 von 10"
  ],
  "wecker": "kein Wecker",
  "wecker_zeit": "",
- "jetzt": "Die drei Bilder sind gemalt und eingebaut – wartet aufs Anspielen und auf vier Antworten.",
+ "jetzt": "Werkstatt-Auftrag fertig: 10 Runden an einer getrennten Kopie, alle Lösungsläufe grün. Original 0.4.56 unberührt, nichts veröffentlicht. Bericht mit Vorher-Nachher-Bildern liegt im Chat.",
  "schritte": [
   [
-   "Spielführer: Warum, Wo, So geht’s, Vorspulen (0.4.55)",
+   "Sicherung, Einarbeitung, zwei Blindtests am Original",
    "fertig",
-   "05.12."
+   "24.12."
   ],
   [
-   "3 Bilder gemalt und eingebaut (0.4.56)",
+   "Runde 1–8: Bedienung, Bild, gemalte Teile, Leistung, Handy",
    "fertig",
-   "18:10"
+   "24.12."
   ],
   [
-   "Anspielen: Taxi-Karte, Ost-Karte, Professor, Maya, Entwicklermodus",
+   "Runde 9: zwei neue Blindtests, Korrekturen",
+   "fertig",
+   "20:00"
+  ],
+  [
+   "Runde 10: Probe für Akt 6",
+   "fertig",
+   "19:15"
+  ],
+  [
+   "Bericht lesen, dann: Vorschau im Netz ja/nein",
    "nutzer",
    "wartet auf dich"
   ],
   [
-   "4 Fragen: Carl, Maya Akt 2, Mayas Farbe, Akt 6",
+   "Anspielen und Übernahme entscheiden",
    "nutzer",
    "wartet auf dich"
   ],
   [
-   "Danach: Figurenrunde, Krümel, Gerüst Akt 6",
-   "wartet",
-   "offen"
+   "4 alte Fragen: Carl, Maya Akt 2, Mayas Farbe, Akt 6",
+   "nutzer",
+   "wartet auf dich"
   ]
  ],
  "ziel": "Ziel: Akt 6 (Coup im Ihme-Zentrum)",
