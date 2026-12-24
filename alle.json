@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-24T19:07:29+00:00",
+ "gebaut": "2026-12-24T19:17:46+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -153,25 +153,25 @@
    "chat": "Monopoly Enschede – Regie",
    "projekt": "Monopoly Enschede",
    "link": "https://claude.ai/code/session_018Ru99Mq7QLmkkN8wWPfAi7",
-   "aktualisiert": "2026-12-24T18:25:00+01:00",
-   "zustand": "wartet_auf_dich",
+   "aktualisiert": "2026-12-24T20:18:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Entwicklungsrunden Version 2",
     "12"
    ],
    "wecker": "",
    "wecker_zeit": "",
-   "jetzt": "Version 2 ist fertig zum Anspielen. Das laufende Spiel ist unverändert.",
+   "jetzt": "Version 2 bekommt eine zweite Ausbauserie. Das laufende Spiel bleibt unverändert.",
    "schritte": [
     [
-     "Laufendes Spiel gesichert",
-     "fertig",
-     "24.12. 16:55"
-    ],
-    [
-     "Version 2 ausgebaut (12 Runden)",
+     "Version 2, erste Serie (12 Runden)",
      "fertig",
      "18:15"
+    ],
+    [
+     "Zweite Ausbauserie",
+     "laeuft",
+     "seit 20:18"
     ],
     [
      "Version 2 anspielen",
@@ -186,7 +186,7 @@
    ],
    "ziel": "Entscheiden, ob Version 2 das laufende Spiel ersetzt",
    "dashboard": "https://monopoly-enschede.pages.dev",
-   "bis": "",
+   "bis": "2026-12-24T23:00:00+01:00",
    "datei": "monopoly-enschede.json"
   },
   {
