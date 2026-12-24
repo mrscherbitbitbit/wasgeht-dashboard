@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-23T23:00:59+00:00",
+ "gebaut": "2026-12-24T15:55:12+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -143,44 +143,45 @@
    "chat": "Monopoly Enschede – Regie",
    "projekt": "Monopoly Enschede",
    "link": "https://claude.ai/code/session_018Ru99Mq7QLmkkN8wWPfAi7",
-   "aktualisiert": "2026-12-05T12:10:00+01:00",
-   "zustand": "pause",
+   "aktualisiert": "2026-12-24T17:05:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
-    "Bretter im Spiel",
-    "2 (Enschede, Los Santos)"
+    "Entwicklungsrunden Version 2",
+    "0/10"
    ],
-   "wecker": "Mi 09.12., 21:05 – Malrunde",
-   "wecker_zeit": "2026-12-09T21:05:00+01:00",
-   "jetzt": "Zocker-Brett „Los Santos – Ghostbusters“ ist spielbar (Platzhalter-Bilder). Malrunde am 09.12.",
+   "wecker": "",
+   "wecker_zeit": "",
+   "jetzt": "Zweite Kopie des Spiels wird ausgebaut. Das laufende Spiel bleibt unverändert.",
    "schritte": [
     [
-     "Interview und Inhalte",
+     "Zocker-Brett „Los Santos“ spielbar",
      "fertig",
-     "10:45"
+     "05.12."
     ],
     [
-     "Brett wählen + 2 Kartenstapel im Spiel",
+     "Laufendes Spiel gesichert",
      "fertig",
-     "12:05"
+     "24.12. 16:55"
     ],
     [
-     "Platzhalter-Brett und Besitzkarten",
-     "fertig",
-     "12:05"
+     "Version 2 ausbauen",
+     "laeuft",
+     "seit 17:00"
     ],
     [
-     "Bilder malen (Malwerkstatt)",
+     "Prüfen und übergeben",
      "wartet",
-     "09.12. 21:05"
+     ""
     ],
     [
-     "Brett neu zusammensetzen mit Bildern",
-     "wartet",
-     "nach dem Malen"
+     "Malrunde Zocker-Brett (kein Termin)",
+     "nutzer",
+     ""
     ]
    ],
-   "ziel": "Erstes neues Brett spielbar",
+   "ziel": "Version 2 zum Ausprobieren",
    "dashboard": "https://monopoly-enschede.pages.dev",
+   "bis": "2026-12-24T20:30:00+01:00",
    "datei": "monopoly-enschede.json"
   },
   {
