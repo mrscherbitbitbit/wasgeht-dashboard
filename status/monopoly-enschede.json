@@ -2,34 +2,29 @@
  "chat": "Monopoly Enschede – Regie",
  "projekt": "Monopoly Enschede",
  "link": "https://claude.ai/code/session_018Ru99Mq7QLmkkN8wWPfAi7",
- "aktualisiert": "2026-12-24T17:05:00+01:00",
- "zustand": "laeuft",
+ "aktualisiert": "2026-12-24T18:25:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Entwicklungsrunden Version 2",
-  "0/10"
+  "12"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Zweite Kopie des Spiels wird ausgebaut. Das laufende Spiel bleibt unverändert.",
+ "jetzt": "Version 2 ist fertig zum Anspielen. Das laufende Spiel ist unverändert.",
  "schritte": [
-  [
-   "Zocker-Brett „Los Santos“ spielbar",
-   "fertig",
-   "05.12."
-  ],
   [
    "Laufendes Spiel gesichert",
    "fertig",
    "24.12. 16:55"
   ],
   [
-   "Version 2 ausbauen",
-   "laeuft",
-   "seit 17:00"
+   "Version 2 ausgebaut (12 Runden)",
+   "fertig",
+   "18:15"
   ],
   [
-   "Prüfen und übergeben",
-   "wartet",
+   "Version 2 anspielen",
+   "nutzer",
    ""
   ],
   [
@@ -38,7 +33,7 @@
    ""
   ]
  ],
- "ziel": "Version 2 zum Ausprobieren",
+ "ziel": "Entscheiden, ob Version 2 das laufende Spiel ersetzt",
  "dashboard": "https://monopoly-enschede.pages.dev",
- "bis": "2026-12-24T20:30:00+01:00"
+ "bis": ""
 }
