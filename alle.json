@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-24T23:25:16+00:00",
+ "gebaut": "2026-12-24T23:49:32+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -198,7 +198,7 @@
    "chat": "Mortal Kopfnuss – Webversion (MK Neuu)",
    "projekt": "Mortal Kopfnuss",
    "link": "https://claude.ai/code/session_018Ru99Lv32wPuwBiDmMHwV1",
-   "aktualisiert": "2026-12-24T21:39:00+01:00",
+   "aktualisiert": "2026-12-25T00:50:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Kämpfer",
@@ -206,17 +206,17 @@
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Runde 2 ist fertig. Wartet auf dein Anspielen; live ist unverändert.",
+   "jetzt": "Runde 3 ist fertig. Wartet auf dein Anspielen; live ist unverändert.",
    "schritte": [
     [
-     "Neuer Kämpfer, Mimik, neue Spielmodi",
+     "Runde 2: neuer Kämpfer, neue Spielarten",
      "fertig",
-     "21:00"
+     "24.12."
     ],
     [
-     "Zweite Prüfung, Fehler behoben, Vorschau aktualisiert",
+     "Runde 3: Bühnenwechsel im Kampf, Winter, Foto-Modus",
      "fertig",
-     "21:38"
+     "00:50"
     ],
     [
      "Anspielen und Freigabe für live",
