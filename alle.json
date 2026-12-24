@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-24T15:55:12+00:00",
+ "gebaut": "2026-12-24T16:06:41+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -188,39 +188,45 @@
    "chat": "Mortal Kopfnuss – Webversion (MK Neuu)",
    "projekt": "Mortal Kopfnuss",
    "link": "https://claude.ai/code/session_018Ru99Lv32wPuwBiDmMHwV1",
-   "aktualisiert": "2026-12-22T18:35:00+01:00",
-   "zustand": "fertig",
+   "aktualisiert": "2026-12-24T17:06:00+01:00",
+   "zustand": "laeuft",
    "kennzahl": [
     "Komplettpaket",
     "14 Dateien, 346 MB"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Komplettes Spiel liegt in Downloads\\Mortal-Kopfnuss-KOMPLETT – bereit zum Weitermachen an anderer Stelle.",
+   "jetzt": "Großer Umbau in einer Arbeitskopie, das Live-Spiel bleibt unverändert.",
    "schritte": [
     [
-     "Quellcode = Online-Stand (byte-gleich geprüft)",
+     "Figuren repariert, Ladegröße 29 auf 11 MB",
      "fertig",
-     "22.12. 18:15"
+     "24.12."
     ],
     [
-     "Komplettpaket auf den PC gelegt",
+     "3D-Bühnen, Treffer-Effekte, Fall-Fehler behoben",
      "fertig",
-     "22.12. 18:30"
+     "17:05"
     ],
     [
-     "Quellcode zusätzlich auf GitHub (quelle/kk3d)",
-     "fertig",
-     "22.12. 18:32"
+     "Kopfnuss-Technik, Menü, Spielmodi, Musik",
+     "laeuft",
+     ""
     ],
     [
-     "ALLES-VOM-PC-DAZUHOLEN.cmd ausführen",
+     "Test und private Vorschau",
+     "wartet",
+     ""
+    ],
+    [
+     "Freigabe für live",
      "nutzer",
-     "wenn du willst"
+     ""
     ]
    ],
    "ziel": "Weitermachen an anderer Stelle",
    "dashboard": "https://claude.ai/artifact/9eQcaTJAnn46WLAFbVMnFh",
+   "bis": "2026-12-24T19:00:00+01:00",
    "datei": "mortal-kopfnuss.json"
   },
   {
