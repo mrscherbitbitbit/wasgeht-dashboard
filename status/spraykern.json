@@ -2,28 +2,28 @@
  "chat": "SprayKern – Regie",
  "projekt": "SprayKern",
  "link": "https://claude.ai/code/session_018Ru99KoikgATYCQHLrVwVY",
- "aktualisiert": "2026-12-24T00:00:00+01:00",
+ "aktualisiert": "2026-12-25T11:15:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Stand",
-  "Menü 0511 als Klick-Seite fertig"
+  "Baum-Test vorbereitet"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Klick-Seite mit 56 echten Quest-Bildern steht – wartet auf Martins Kommentare. Codex hat Unity und Quest.",
+ "jetzt": "Baum-Test (Imposter) fertig vorbereitet in Modelle_Eingang\\Baum_Imposter – Einbau, wenn Unity frei ist. Codex hat Unity.",
  "schritte": [
   [
-   "0.479 Entwickler + Tester gebaut, hochgeladen",
-   "fertig",
-   "23.12. 21:38"
-  ],
-  [
-   "Menü 0511 zum Durchklicken (mit Kommentaren)",
+   "Menü 0511 zum Durchklicken",
    "fertig",
    "24.12. 00:00"
   ],
   [
-   "Martin klickt durch und schreibt Wünsche",
+   "Baum-Test: 4 Bäume, Imposter, Shader, Vorschau",
+   "fertig",
+   "25.12. 11:15"
+  ],
+  [
+   "Martin schaut Vorschau an, Einbau später",
    "nutzer",
    ""
   ]
