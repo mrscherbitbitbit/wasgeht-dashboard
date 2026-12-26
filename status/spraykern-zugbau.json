@@ -2,30 +2,25 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-23T15:39:00+01:00",
+ "aktualisiert": "2026-12-26T22:30:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Freigegeben",
-  "78 von 80"
+  "79 von 80"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Fronten aller Züge mit ihren Vorversionen verglichen; 2 Fehler gefunden und behoben (628, Doppelstock). Martin startet Zugserie_v21_starten.cmd.",
+ "jetzt": "Letzter offener Zug (Doppelstock) nachgebessert und auf dem PC. Martin startet Zugserie_v21_starten.cmd; danach Zugpaket fürs Spiel.",
  "schritte": [
   [
-   "Serie: 78 von 80 freigegeben",
+   "Serie: 79 von 80 freigegeben",
    "fertig",
    "23.12."
   ],
   [
-   "Versionsvergleich aller Fronten (72 Züge)",
+   "Doppelstock: Kopf und Steuerwagenfenster nachgebessert",
    "fertig",
-   "15:20"
-  ],
-  [
-   "628 und Doppelstock korrigiert und geliefert",
-   "fertig",
-   "15:38"
+   "26.12."
   ],
   [
    "Zugserie_v21_starten.cmd starten",
@@ -33,7 +28,12 @@
    ""
   ],
   [
-   "Danach neues Paket: Pjöngjang, Teheran u. a.",
+   "80 Züge als Paket an die Technik-Regie, Quest-Test",
+   "wartet",
+   ""
+  ],
+  [
+   "Neues Paket: Pjöngjang, Teheran u. a.",
    "wartet",
    ""
   ]
