@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-31T06:08:13+00:00",
+ "gebaut": "2026-12-31T10:07:30+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -95,7 +95,7 @@
    "chat": "Junky Island – Regie",
    "projekt": "Junky Island",
    "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
-   "aktualisiert": "2026-12-31T01:29:41+01:00",
+   "aktualisiert": "2026-12-31T11:08:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Spielbare Akte",
@@ -103,15 +103,10 @@
    ],
    "wecker": "kein Wecker",
    "wecker_zeit": "",
-   "jetzt": "Die Geschichte ist von der Vorgeschichte bis zum Ende spielbar. Neue Orte und Figuren sind noch Platzhalter. Nichts veröffentlicht, Original 0.4.56 unberührt.",
+   "jetzt": "308 Malaufträge liegen fertig auf dem PC. Als Nächstes 8 Proben per Doppelklick. Nichts veröffentlicht, Original unberührt.",
    "schritte": [
     [
      "Vorgeschichte: drei Kapitel, neu",
-     "fertig",
-     "30.12."
-    ],
-    [
-     "Akt 1 neu gedacht",
      "fertig",
      "30.12."
     ],
@@ -131,6 +126,16 @@
      "31.12."
     ],
     [
+     "308 Malaufträge geschrieben",
+     "fertig",
+     "31.12."
+    ],
+    [
+     "8 Proben malen (Doppelklick)",
+     "nutzer",
+     "wartet auf dich"
+    ],
+    [
      "Vorschau im Netz ja/nein",
      "nutzer",
      "wartet auf dich"
@@ -141,9 +146,9 @@
      "danach"
     ],
     [
-     "Alles zusammen malen",
+     "Übrige 300 Bilder malen und einbauen",
      "wartet",
-     "am Ende"
+     "nach den Proben"
     ]
    ],
    "ziel": "Ziel: alles malen, dann veröffentlichen",
