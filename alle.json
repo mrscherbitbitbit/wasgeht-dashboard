@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-26T21:09:31+00:00",
+ "gebaut": "2026-12-31T00:29:41+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -50,58 +50,58 @@
    "chat": "Junky Island – Regie",
    "projekt": "Junky Island",
    "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
-   "aktualisiert": "2026-12-25T00:28:00+01:00",
+   "aktualisiert": "2026-12-31T01:29:41+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
-    "Werkstatt-Runden",
-    "24 in zwei Serien"
+    "Spielbare Akte",
+    "Vorgeschichte + 1 bis 6"
    ],
    "wecker": "kein Wecker",
    "wecker_zeit": "",
-   "jetzt": "Zweite Werkstatt-Serie fertig: 14 weitere Runden an der getrennten Kopie, alle Lösungsläufe grün, elf Blindtests. Original 0.4.56 unberührt, nichts veröffentlicht. Bericht mit Vorher-Nachher-Bildern liegt im Chat.",
+   "jetzt": "Die Geschichte ist von der Vorgeschichte bis zum Ende spielbar. Neue Orte und Figuren sind noch Platzhalter. Nichts veröffentlicht, Original 0.4.56 unberührt.",
    "schritte": [
     [
-     "Serie 1: zehn Runden (Bedienung, Bild, Leistung, Handy)",
+     "Vorgeschichte: drei Kapitel, neu",
      "fertig",
-     "24.12."
+     "30.12."
     ],
     [
-     "Serie 2, Runde 11–19: Hinweise, Reisekarten, Kantenlicht, Mess-Tests",
+     "Akt 1 neu gedacht",
      "fertig",
-     "24.12."
+     "30.12."
     ],
     [
-     "Runde 20–21: gemalte Nahbilder für Schlüsselmomente",
+     "Akt 2 bis 5: roter Faden und erste neue Rätsel",
      "fertig",
-     "24.12."
+     "31.12."
     ],
     [
-     "Runde 22–24: Blindtests Akt 1 und Akt 3 ausgewertet",
+     "Akt 6 mit Ende",
      "fertig",
-     "00:25"
+     "31.12."
     ],
     [
-     "Bericht lesen, dann: Vorschau im Netz ja/nein",
+     "Zwei Blindtests, Befunde behoben, alle Prüfungen grün",
+     "fertig",
+     "31.12."
+    ],
+    [
+     "Vorschau im Netz ja/nein",
      "nutzer",
      "wartet auf dich"
     ],
     [
-     "Anspielen und Übernahme entscheiden",
-     "nutzer",
-     "wartet auf dich"
+     "Weitere Rätsel in Akt 2 bis 5",
+     "wartet",
+     "danach"
     ],
     [
-     "Akt 1: Ketten kürzen lassen ja/nein",
-     "nutzer",
-     "wartet auf dich"
-    ],
-    [
-     "4 alte Fragen: Carl, Maya Akt 2, Mayas Farbe, Akt 6",
-     "nutzer",
-     "wartet auf dich"
+     "Alles zusammen malen",
+     "wartet",
+     "am Ende"
     ]
    ],
-   "ziel": "Ziel: Akt 6 (Coup im Ihme-Zentrum)",
+   "ziel": "Ziel: alles malen, dann veröffentlichen",
    "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc",
    "datei": "junky-island.json"
   },
@@ -232,7 +232,7 @@
    "chat": "Zugserie v20 (Vorbild Paris MF01)",
    "projekt": "VRiting My Name",
    "link": "",
-   "aktualisiert": "2026-12-26T22:30:00+01:00",
+   "aktualisiert": "2026-12-26T22:09:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Freigegeben",
