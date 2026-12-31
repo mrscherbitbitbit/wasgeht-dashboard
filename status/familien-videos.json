@@ -2,40 +2,34 @@
  "chat": "Familien-Videoserie – 4-Minuten-Folgen",
  "projekt": "Familien-Videos",
  "link": "https://claude.ai/code/session_01HUud5gxsYX629qo2FgwCLW",
- "aktualisiert": "2026-12-31T07:10:00+01:00",
- "zustand": "laeuft",
- "bis": "2026-12-31T10:45:00+01:00",
+ "aktualisiert": "2026-12-31T11:25:00+01:00",
+ "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Lange Folgen",
-  "34/58"
+  "Fertige Videos",
+  "131"
  ],
  "wecker": "keiner",
  "wecker_zeit": "",
- "jetzt": "34 lange Folgen (rund 4 Minuten) sind auf dem PC, 24 werden noch gerechnet, danach die 6 Reisefolgen.",
+ "jetzt": "Alles fertig: 58 lange und 67 kurze Folgen, 6 Reisefolgen. Danach große Pause.",
  "schritte": [
   [
-   "Plan umgestellt: lange Themenfolgen",
+   "58 lange Folgen",
    "fertig",
-   "02:00"
+   "09:35"
   ],
   [
-   "Lange Folgen schneiden",
-   "laeuft",
-   "bis ca. 06:30"
+   "6 Reisefolgen scharf",
+   "fertig",
+   "11:11"
   ],
   [
-   "Neues Material sichten, weitere Folgen bauen",
-   "laeuft",
-   ""
+   "Alles auf dem PC, Listen im Chat",
+   "fertig",
+   "11:25"
   ],
   [
-   "6 Reisefolgen scharf neu rechnen",
-   "wartet",
-   ""
-  ],
-  [
-   "Übersichtsseite bauen, alles auf den PC",
-   "wartet",
+   "Auf den USB-Stick kopieren",
+   "nutzer",
    ""
   ]
  ],
