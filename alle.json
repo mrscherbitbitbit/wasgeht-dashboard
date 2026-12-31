@@ -1,5 +1,5 @@
 {
- "gebaut": "2026-12-31T02:28:57+00:00",
+ "gebaut": "2026-12-31T06:08:13+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -50,16 +50,16 @@
    "chat": "Familien-Videoserie – 4-Minuten-Folgen",
    "projekt": "Familien-Videos",
    "link": "https://claude.ai/code/session_01HUud5gxsYX629qo2FgwCLW",
-   "aktualisiert": "2026-12-31T03:30:00+01:00",
+   "aktualisiert": "2026-12-31T07:10:00+01:00",
    "zustand": "laeuft",
-   "bis": "2026-12-31T08:30:00+01:00",
+   "bis": "2026-12-31T10:45:00+01:00",
    "kennzahl": [
-    "Lange Folgen fertig",
-    "5/38"
+    "Lange Folgen",
+    "34/58"
    ],
    "wecker": "keiner",
    "wecker_zeit": "",
-   "jetzt": "Umgebaut auf Folgen von rund 4 Minuten; der PC liest den Rest der langen Videos ein.",
+   "jetzt": "34 lange Folgen (rund 4 Minuten) sind auf dem PC, 24 werden noch gerechnet, danach die 6 Reisefolgen.",
    "schritte": [
     [
      "Plan umgestellt: lange Themenfolgen",
