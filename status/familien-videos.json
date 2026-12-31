@@ -1,35 +1,30 @@
 {
- "chat": "Familien-Videoserie – 300 Kurzfolgen",
+ "chat": "Familien-Videoserie – 4-Minuten-Folgen",
  "projekt": "Familien-Videos",
  "link": "https://claude.ai/code/session_01HUud5gxsYX629qo2FgwCLW",
- "aktualisiert": "2026-12-31T01:33:00+01:00",
+ "aktualisiert": "2026-12-31T03:30:00+01:00",
  "zustand": "laeuft",
- "bis": "2026-12-31T06:30:00+01:00",
+ "bis": "2026-12-31T08:30:00+01:00",
  "kennzahl": [
-  "Kurze Folgen fertig",
-  "48/293"
+  "Lange Folgen fertig",
+  "5/38"
  ],
  "wecker": "keiner",
  "wecker_zeit": "",
- "jetzt": "Nachtlauf: Kurze Folgen werden geschnitten, der PC liefert dazu scharfe Kopien.",
+ "jetzt": "Umgebaut auf Folgen von rund 4 Minuten; der PC liest den Rest der langen Videos ein.",
  "schritte": [
   [
-   "Alle 1.300 Clips durchgesehen",
+   "Plan umgestellt: lange Themenfolgen",
    "fertig",
-   "00:00"
+   "02:00"
   ],
   [
-   "10 große Folgen scharf und auf dem PC",
-   "fertig",
-   "01:18"
-  ],
-  [
-   "293 kurze Folgen schneiden",
+   "Lange Folgen schneiden",
    "laeuft",
-   "bis ca. 04:30"
+   "bis ca. 06:30"
   ],
   [
-   "Folgen prüfen, Fehler neu schneiden",
+   "Neues Material sichten, weitere Folgen bauen",
    "laeuft",
    ""
   ],
@@ -44,6 +39,6 @@
    ""
   ]
  ],
- "ziel": "Über 300 Folgen bis zum Morgen",
+ "ziel": "Mindestens 40 lange Folgen, dazu kurze als Bonus",
  "dashboard": ""
 }
