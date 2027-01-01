@@ -2,43 +2,43 @@
  "chat": "Zugserie v20 (Vorbild Paris MF01)",
  "projekt": "VRiting My Name",
  "link": "",
- "aktualisiert": "2026-12-26T22:09:00+01:00",
+ "aktualisiert": "2027-01-01T14:10:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
-  "Freigegeben",
-  "79 von 80"
+  "Geprüft",
+  "145 von 145"
  ],
  "wecker": "",
  "wecker_zeit": "",
- "jetzt": "Letzter offener Zug (Doppelstock) nachgebessert und auf dem PC. Martin startet Zugserie_v21_starten.cmd; danach Zugpaket fürs Spiel.",
+ "jetzt": "Alle 145 Züge geprüft: 11 sollten nachgebessert werden. Martin wählt aus.",
  "schritte": [
   [
-   "Serie: 79 von 80 freigegeben",
+   "Alle Züge an einem Ort gesammelt",
    "fertig",
-   "23.12."
+   "01.01."
   ],
   [
-   "Doppelstock: Kopf und Steuerwagenfenster nachgebessert",
+   "Aussehen und Wholecar-Test für alle 145",
    "fertig",
-   "26.12."
+   "01.01."
   ],
   [
-   "Zugserie_v21_starten.cmd starten",
+   "Züge fürs Spiel auswählen",
    "nutzer",
    ""
   ],
   [
-   "80 Züge als Paket an die Technik-Regie, Quest-Test",
+   "Auswahl durch Codex prüfen",
    "wartet",
    ""
   ],
   [
-   "Neues Paket: Pjöngjang, Teheran u. a.",
+   "Einbau durch die Technik-Regie, Quest-Test",
    "wartet",
    ""
   ]
  ],
- "ziel": "46 Züge im Paris-MF01- / Amsterdam-15G-Standard, danach Quest-Test und Spielfreigabe",
+ "ziel": "Ausgewählte Züge gesammelt ins Spiel",
  "dashboard": "",
  "bis": ""
 }
