@@ -2,7 +2,7 @@
  "chat": "Junky Island – Regie",
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
- "aktualisiert": "2026-12-31T11:08:00+01:00",
+ "aktualisiert": "2027-01-01T13:08:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Spielbare Akte",
@@ -10,7 +10,7 @@
  ],
  "wecker": "kein Wecker",
  "wecker_zeit": "",
- "jetzt": "308 Malaufträge liegen fertig auf dem PC. Als Nächstes 8 Proben per Doppelklick. Nichts veröffentlicht, Original unberührt.",
+ "jetzt": "Die 8 Proben sind da und geprüft. Als Nächstes der große Lauf per Doppelklick. Nichts veröffentlicht, Original unberührt.",
  "schritte": [
   [
    "Vorgeschichte: drei Kapitel, neu",
@@ -38,7 +38,12 @@
    "31.12."
   ],
   [
-   "8 Proben malen (Doppelklick)",
+   "8 Proben gemalt und geprüft",
+   "fertig",
+   "01.01."
+  ],
+  [
+   "Großer Mallauf, 306 Bilder (Doppelklick)",
    "nutzer",
    "wartet auf dich"
   ],
@@ -53,9 +58,9 @@
    "danach"
   ],
   [
-   "Übrige 300 Bilder malen und einbauen",
+   "Bilder prüfen und einbauen",
    "wartet",
-   "nach den Proben"
+   "danach"
   ]
  ],
  "ziel": "Ziel: alles malen, dann veröffentlichen",
