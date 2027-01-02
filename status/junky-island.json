@@ -2,7 +2,7 @@
  "chat": "Junky Island – Regie",
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
- "aktualisiert": "2027-01-02T09:24:00+01:00",
+ "aktualisiert": "2027-01-02T11:38:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Spielbare Akte",
@@ -10,7 +10,7 @@
  ],
  "wecker": "kein Wecker",
  "wecker_zeit": "",
- "jetzt": "Die Vorschau ist online, alle Akte sind offen. Jetzt bist du dran: selbst spielen. main und die normale Junky-Island-Seite sind unverändert.",
+ "jetzt": "junkyisland.pages.dev zeigt jetzt die neue Fassung mit Vorgeschichte, Akt 6, allen Bildern und neuen Sounds. Jetzt bist du dran: spielen.",
  "schritte": [
   [
    "Vorgeschichte und Akt 1 bis 6, mit Ende",
@@ -33,12 +33,17 @@
    "02.01. 02:45"
   ],
   [
-   "Vorschau im Netz",
+   "Neue Sounds und Musik",
    "fertig",
    "02.01."
   ],
   [
-   "Vorschau spielen und Feedback geben",
+   "Neue Fassung auf junkyisland.pages.dev",
+   "fertig",
+   "02.01."
+  ],
+  [
+   "Spielen und Feedback geben",
    "nutzer",
    "wartet auf dich"
   ],
@@ -53,6 +58,6 @@
    "danach"
   ]
  ],
- "ziel": "Ziel: selbst durchspielen, dann veröffentlichen",
+ "ziel": "Ziel: nach deinem Feedback feilen",
  "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc"
 }
