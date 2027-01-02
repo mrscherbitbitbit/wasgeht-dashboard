@@ -1,5 +1,5 @@
 {
- "gebaut": "2027-01-01T13:10:11+00:00",
+ "gebaut": "2027-01-02T01:46:13+00:00",
  "chats": [
   {
    "chat": "Archiv I: – Sortieren und Erfassen",
@@ -89,7 +89,7 @@
    "chat": "Junky Island – Regie",
    "projekt": "Junky Island",
    "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
-   "aktualisiert": "2027-01-01T13:08:00+01:00",
+   "aktualisiert": "2027-01-02T02:46:00+01:00",
    "zustand": "wartet_auf_dich",
    "kennzahl": [
     "Spielbare Akte",
@@ -97,42 +97,27 @@
    ],
    "wecker": "kein Wecker",
    "wecker_zeit": "",
-   "jetzt": "Die 8 Proben sind da und geprüft. Als Nächstes der große Lauf per Doppelklick. Nichts veröffentlicht, Original unberührt.",
+   "jetzt": "Alle 308 Bilder sind gemalt und im Spiel. Keine Platzhalter mehr. Alle Prüfungen grün. Nichts veröffentlicht, Original unberührt.",
    "schritte": [
     [
-     "Vorgeschichte: drei Kapitel, neu",
-     "fertig",
-     "30.12."
-    ],
-    [
-     "Akt 2 bis 5: roter Faden und erste neue Rätsel",
+     "Vorgeschichte und Akt 1 bis 6, mit Ende",
      "fertig",
      "31.12."
     ],
     [
-     "Akt 6 mit Ende",
-     "fertig",
-     "31.12."
-    ],
-    [
-     "Zwei Blindtests, Befunde behoben, alle Prüfungen grün",
-     "fertig",
-     "31.12."
-    ],
-    [
-     "308 Malaufträge geschrieben",
-     "fertig",
-     "31.12."
-    ],
-    [
-     "8 Proben gemalt und geprüft",
+     "Akt 3 und 4 umgebaut, Blindtests behoben",
      "fertig",
      "01.01."
     ],
     [
-     "Großer Mallauf, 306 Bilder (Doppelklick)",
-     "nutzer",
-     "wartet auf dich"
+     "308 Bilder gemalt",
+     "fertig",
+     "01.01."
+    ],
+    [
+     "308 Bilder geprüft und eingebaut",
+     "fertig",
+     "02.01. 02:45"
     ],
     [
      "Vorschau im Netz ja/nein",
@@ -140,17 +125,17 @@
      "wartet auf dich"
     ],
     [
-     "Weitere Rätsel in Akt 2 bis 5",
+     "Neuer Blindtest mit Bildern",
      "wartet",
      "danach"
     ],
     [
-     "Bilder prüfen und einbauen",
+     "Weitere Rätsel in Akt 2 bis 5",
      "wartet",
      "danach"
     ]
    ],
-   "ziel": "Ziel: alles malen, dann veröffentlichen",
+   "ziel": "Ziel: selbst durchspielen, dann veröffentlichen",
    "dashboard": "https://claude.ai/artifact/4qUcAw43BBYEXm5RJNGqFc",
    "datei": "junky-island.json"
   },
