@@ -2,7 +2,7 @@
  "chat": "Junky Island – Regie",
  "projekt": "Junky Island",
  "link": "https://claude.ai/code/session_018Ru99PeZhtJSMHS8KTE4ef",
- "aktualisiert": "2027-01-02T02:46:00+01:00",
+ "aktualisiert": "2027-01-02T09:24:00+01:00",
  "zustand": "wartet_auf_dich",
  "kennzahl": [
   "Spielbare Akte",
@@ -10,7 +10,7 @@
  ],
  "wecker": "kein Wecker",
  "wecker_zeit": "",
- "jetzt": "Alle 308 Bilder sind gemalt und im Spiel. Keine Platzhalter mehr. Alle Prüfungen grün. Nichts veröffentlicht, Original unberührt.",
+ "jetzt": "Die Vorschau ist online, alle Akte sind offen. Jetzt bist du dran: selbst spielen. main und die normale Junky-Island-Seite sind unverändert.",
  "schritte": [
   [
    "Vorgeschichte und Akt 1 bis 6, mit Ende",
@@ -33,7 +33,12 @@
    "02.01. 02:45"
   ],
   [
-   "Vorschau im Netz ja/nein",
+   "Vorschau im Netz",
+   "fertig",
+   "02.01."
+  ],
+  [
+   "Vorschau spielen und Feedback geben",
    "nutzer",
    "wartet auf dich"
   ],
